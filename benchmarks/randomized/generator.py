@@ -5,12 +5,11 @@ from __future__ import annotations
 import hashlib
 import json
 import random
+import tomllib
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass
 from decimal import Decimal
 from pathlib import Path
-
-import tomllib
 
 import numeralform
 from benchmarks.validation.oracle.num2words import oracle_locales

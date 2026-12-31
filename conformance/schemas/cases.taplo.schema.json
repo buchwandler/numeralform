@@ -4,50 +4,124 @@
   "type": "object",
   "required": ["test"],
   "properties": {
-    "defaults": {"type": "object", "properties": {
-      "operation": {"enum": ["numeral", "currency"]},
-      "input_kind": {"enum": ["integer", "decimal", "digits", "fraction"]},
-      "locale": {"type": "string"},
-      "form": {"enum": ["cardinal", "ordinal", "ordinal_num", "digits", "decimal", "fraction", "year"]},
-      "syntax": {"enum": ["standalone", "attributive", "substantive", "ordinal-adjectival", "counter"]},
-      "gender": {"enum": ["masculine", "feminine", "neuter", "common"]},
-      "case": {"type": "string"},
-      "animacy": {"type": "string"},
-      "grammatical_number": {"type": "string"},
-      "noun_class": {"type": "string"},
-      "definiteness": {"type": "string"},
-      "state": {"type": "string"},
-      "style": {"type": "string"},
-      "features": {"type": "object", "additionalProperties": {"oneOf": [{"type": "string"}, {"type": "boolean"}, {"type": "array", "items": {"type": "string"}}]}},
-      "currency": {"type": "string"},
-      "cents": {"type": "boolean"},
-      "separator": {"type": "string"},
-      "omit_zero_minor": {"type": "boolean"}
-    }, "additionalProperties": false},
-    "test": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["id", "input", "outputs"], "properties": {
-      "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
-      "input": {"type": "string", "minLength": 1},
-      "outputs": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
-      "note": {"type": "string"},
-      "operation": {"enum": ["numeral", "currency"]},
-      "input_kind": {"enum": ["integer", "decimal", "digits", "fraction"]},
-      "locale": {"type": "string"},
-      "form": {"enum": ["cardinal", "ordinal", "ordinal_num", "digits", "decimal", "fraction", "year"]},
-      "syntax": {"enum": ["standalone", "attributive", "substantive", "ordinal-adjectival", "counter"]},
-      "gender": {"enum": ["masculine", "feminine", "neuter", "common"]},
-      "case": {"type": "string"},
-      "animacy": {"type": "string"},
-      "grammatical_number": {"type": "string"},
-      "noun_class": {"type": "string"},
-      "definiteness": {"type": "string"},
-      "state": {"type": "string"},
-      "style": {"type": "string"},
-      "features": {"type": "object", "additionalProperties": {"oneOf": [{"type": "string"}, {"type": "boolean"}, {"type": "array", "items": {"type": "string"}}]}},
-      "currency": {"type": "string"},
-      "cents": {"type": "boolean"},
-      "separator": {"type": "string"},
-      "omit_zero_minor": {"type": "boolean"}
-    }, "additionalProperties": false}}
+    "defaults": {
+      "type": "object",
+      "properties": {
+        "operation": { "enum": ["numeral", "currency"] },
+        "input_kind": { "enum": ["integer", "decimal", "digits", "fraction"] },
+        "locale": { "type": "string" },
+        "form": {
+          "enum": [
+            "cardinal",
+            "ordinal",
+            "ordinal_num",
+            "digits",
+            "decimal",
+            "fraction",
+            "year"
+          ]
+        },
+        "syntax": {
+          "enum": [
+            "standalone",
+            "attributive",
+            "substantive",
+            "ordinal-adjectival",
+            "counter"
+          ]
+        },
+        "gender": { "enum": ["masculine", "feminine", "neuter", "common"] },
+        "case": { "type": "string" },
+        "animacy": { "type": "string" },
+        "grammatical_number": { "type": "string" },
+        "noun_class": { "type": "string" },
+        "definiteness": { "type": "string" },
+        "state": { "type": "string" },
+        "style": { "type": "string" },
+        "features": {
+          "type": "object",
+          "additionalProperties": {
+            "oneOf": [
+              { "type": "string" },
+              { "type": "boolean" },
+              { "type": "array", "items": { "type": "string" } }
+            ]
+          }
+        },
+        "currency": { "type": "string" },
+        "cents": { "type": "boolean" },
+        "separator": { "type": "string" },
+        "omit_zero_minor": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "test": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "input", "outputs"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+          "input": { "type": "string", "minLength": 1 },
+          "outputs": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "note": { "type": "string" },
+          "operation": { "enum": ["numeral", "currency"] },
+          "input_kind": {
+            "enum": ["integer", "decimal", "digits", "fraction"]
+          },
+          "locale": { "type": "string" },
+          "form": {
+            "enum": [
+              "cardinal",
+              "ordinal",
+              "ordinal_num",
+              "digits",
+              "decimal",
+              "fraction",
+              "year"
+            ]
+          },
+          "syntax": {
+            "enum": [
+              "standalone",
+              "attributive",
+              "substantive",
+              "ordinal-adjectival",
+              "counter"
+            ]
+          },
+          "gender": { "enum": ["masculine", "feminine", "neuter", "common"] },
+          "case": { "type": "string" },
+          "animacy": { "type": "string" },
+          "grammatical_number": { "type": "string" },
+          "noun_class": { "type": "string" },
+          "definiteness": { "type": "string" },
+          "state": { "type": "string" },
+          "style": { "type": "string" },
+          "features": {
+            "type": "object",
+            "additionalProperties": {
+              "oneOf": [
+                { "type": "string" },
+                { "type": "boolean" },
+                { "type": "array", "items": { "type": "string" } }
+              ]
+            }
+          },
+          "currency": { "type": "string" },
+          "cents": { "type": "boolean" },
+          "separator": { "type": "string" },
+          "omit_zero_minor": { "type": "boolean" }
+        },
+        "additionalProperties": false
+      }
+    }
   },
   "additionalProperties": false
 }

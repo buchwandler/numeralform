@@ -43,23 +43,23 @@ Defaults contain request properties only. Merge them shallowly; a test overrides
 
 ### Request fields
 
-| Field | Meaning |
-|---|---|
-| `operation` | `numeral` or `currency`. |
-| `input_kind` | `integer`, `decimal`, `digits` or `fraction`; independent of rendering form. |
-| `input` | Exact ASCII lexical value as a TOML string. |
-| `locale` | Explicit requested locale tag. Preserve region and script; do not replace it with a resolved fallback. Syntax is validated without asking the Python runtime which locales are installed. |
-| `form` | Required for numeral: `cardinal`, `ordinal`, `ordinal_num`, `digits`, `decimal`, `fraction` or `year`. It is not a currency option. |
-| `syntax` | Optional existing value: `standalone`, `attributive`, `substantive`, `ordinal-adjectival` or `counter`. Omission uses the existing API standalone default. |
-| `gender` | `masculine`, `feminine`, `neuter` or `common`. Locale grammar can restrict it. |
-| `case`, `animacy` | Nonempty canonical lowercase tokens; locale inventories validate declared scopes. |
-| `grammatical_number`, `noun_class`, `definiteness`, `state` | Optional existing morphology string properties. |
-| `style` | Optional nonempty locale-specific token. It is not globally enumerated. |
-| `features` | Optional mapping of string names to strings, booleans or arrays of strings. The adapter converts arrays to tuples. |
-| `currency` | Uppercase three-letter code, required for currency requests. Runtime currency support is checked by executing the case. |
-| `cents`, `separator`, `omit_zero_minor` | Optional supported `render_currency` options. Do not send numeral-only fields to currency. |
-| `outputs` | Nonempty unique array of exact accepted outputs. |
-| `note` | Optional explanation/source mapping; never passed to a renderer. |
+| Field                                                       | Meaning                                                                                                                                                                                   |
+| ----------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `operation`                                                 | `numeral` or `currency`.                                                                                                                                                                  |
+| `input_kind`                                                | `integer`, `decimal`, `digits` or `fraction`; independent of rendering form.                                                                                                              |
+| `input`                                                     | Exact ASCII lexical value as a TOML string.                                                                                                                                               |
+| `locale`                                                    | Explicit requested locale tag. Preserve region and script; do not replace it with a resolved fallback. Syntax is validated without asking the Python runtime which locales are installed. |
+| `form`                                                      | Required for numeral: `cardinal`, `ordinal`, `ordinal_num`, `digits`, `decimal`, `fraction` or `year`. It is not a currency option.                                                       |
+| `syntax`                                                    | Optional existing value: `standalone`, `attributive`, `substantive`, `ordinal-adjectival` or `counter`. Omission uses the existing API standalone default.                                |
+| `gender`                                                    | `masculine`, `feminine`, `neuter` or `common`. Locale grammar can restrict it.                                                                                                            |
+| `case`, `animacy`                                           | Nonempty canonical lowercase tokens; locale inventories validate declared scopes.                                                                                                         |
+| `grammatical_number`, `noun_class`, `definiteness`, `state` | Optional existing morphology string properties.                                                                                                                                           |
+| `style`                                                     | Optional nonempty locale-specific token. It is not globally enumerated.                                                                                                                   |
+| `features`                                                  | Optional mapping of string names to strings, booleans or arrays of strings. The adapter converts arrays to tuples.                                                                        |
+| `currency`                                                  | Uppercase three-letter code, required for currency requests. Runtime currency support is checked by executing the case.                                                                   |
+| `cents`, `separator`, `omit_zero_minor`                     | Optional supported `render_currency` options. Do not send numeral-only fields to currency.                                                                                                |
+| `outputs`                                                   | Nonempty unique array of exact accepted outputs.                                                                                                                                          |
+| `note`                                                      | Optional explanation/source mapping; never passed to a renderer.                                                                                                                          |
 
 The adapter explicitly allowlists numeral and currency arguments. It does not forward metadata or silently discard unknown options.
 
