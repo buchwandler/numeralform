@@ -1,0 +1,60 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[[test]]
+id = "en-us-usd-531-84"
+operation = "currency"
+input_kind = "decimal"
+input = "531.84"
+locale = "en-US"
+currency = "USD"
+outputs = ["five hundred thirty-one dollars and eighty-four cents"]
+note = "tests/test_english_regional.py:test_english_regional_currency_policy:1"
+
+[[test]]
+id = "en-gb-usd-531-84"
+operation = "currency"
+input_kind = "decimal"
+input = "531.84"
+locale = "en-GB"
+currency = "USD"
+outputs = ["five hundred and thirty-one dollars and eighty-four cents"]
+note = "tests/test_english_regional.py:test_english_regional_currency_policy:2"
+
+[[test]]
+id = "en-us-gbp-928-11"
+operation = "currency"
+input_kind = "decimal"
+input = "928.11"
+locale = "en-US"
+currency = "GBP"
+outputs = ["nine hundred twenty-eight pounds and eleven pence"]
+note = "tests/test_english_regional.py:test_english_regional_currency_policy:3"
+
+[[test]]
+id = "en-gb-gbp-928-11"
+operation = "currency"
+input_kind = "decimal"
+input = "928.11"
+locale = "en-GB"
+currency = "GBP"
+outputs = ["nine hundred and twenty-eight pounds and eleven pence"]
+note = "tests/test_english_regional.py:test_english_regional_currency_policy:4"
+
+[[test]]
+id = "en-in-usd-531-84"
+operation = "currency"
+input_kind = "decimal"
+input = "531.84"
+locale = "en-IN"
+currency = "USD"
+outputs = ["five hundred and thirty-one dollars and eighty-four cents"]
+note = "tests/test_english_regional.py:test_existing_english_regional_currency_behavior_is_not_changed:1"
+
+[[test]]
+id = "en-ng-usd-531-84"
+operation = "currency"
+input_kind = "decimal"
+input = "531.84"
+locale = "en-NG"
+currency = "USD"
+outputs = ["five hundred and thirty-one dollars and eighty-four cents"]
+note = "tests/test_english_regional.py:test_existing_english_regional_currency_behavior_is_not_changed:2"

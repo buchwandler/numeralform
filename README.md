@@ -61,11 +61,13 @@ The runtime adapter is deterministic and does not import upstream `num2words`. T
 
 ## Development tests
 
-The default suite contains only small Numeralform tests. It needs no benchmark data, network access, ICU, or external `num2words` package:
+The default suite runs Numeralform unit tests and stable portable conformance cases. It needs no benchmark data, network access, ICU, or external `num2words` package:
 
 ```bash
+python -m conformance.tooling.validate
 python -m pytest
 ```
+See the [portable conformance guide](conformance/README.md) for corpus validation and explicit development-case execution.
 
 Coverage, lint, formatting, and build checks are described in [the release procedure](docs/releasing.md).
 

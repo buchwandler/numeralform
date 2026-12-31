@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "manifest.schema.json",
+  "type": "object",
+  "required": ["schema_version", "locales"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "locales": {"type": "object", "minProperties": 1, "propertyNames": {"pattern": "^[a-z]{2,8}$"}, "additionalProperties": {"type": "object", "required": ["status", "required_files"], "properties": {
+      "status": {"enum": ["stable", "development", "planned"]},
+      "required_files": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+      "optional_files": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+      "required_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"}}
+    }, "additionalProperties": false}}
+  },
+  "additionalProperties": false
+}

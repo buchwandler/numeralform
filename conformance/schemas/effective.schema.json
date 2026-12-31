@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "effective.schema.json",
+  "type": "object",
+  "required": ["id", "input", "outputs", "operation", "input_kind", "locale"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "input": {"type": "string", "minLength": 1},
+    "outputs": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "note": {"type": "string"},
+    "operation": {"enum": ["numeral", "currency"]},
+    "input_kind": {"enum": ["integer", "decimal", "digits", "fraction"]},
+    "locale": {"type": "string", "pattern": "^[A-Za-z]{2,8}(?:-[A-Za-z0-9]{2,8})*$"},
+    "form": {"enum": ["cardinal", "ordinal", "ordinal_num", "digits", "decimal", "fraction", "year"]},
+    "syntax": {"enum": ["standalone", "attributive", "substantive", "ordinal-adjectival", "counter"]},
+    "gender": {"enum": ["masculine", "feminine", "neuter", "common"]},
+    "case": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
+    "animacy": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
+    "grammatical_number": {"type": "string", "minLength": 1},
+    "noun_class": {"type": "string", "minLength": 1},
+    "definiteness": {"type": "string", "minLength": 1},
+    "state": {"type": "string", "minLength": 1},
+    "style": {"type": "string", "minLength": 1},
+    "features": {"type": "object", "additionalProperties": {"oneOf": [{"type": "string"}, {"type": "boolean"}, {"type": "array", "items": {"type": "string"}}]}},
+    "currency": {"type": "string", "pattern": "^[A-Z]{3}$"},
+    "cents": {"type": "boolean"},
+    "separator": {"type": "string"},
+    "omit_zero_minor": {"type": "boolean"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"operation": {"const": "currency"}}, "required": ["operation"]},
+      "then": {
+        "required": ["currency"],
+        "not": {"anyOf": [
+          {"required": ["form"]}, {"required": ["syntax"]}, {"required": ["gender"]},
+          {"required": ["case"]}, {"required": ["animacy"]}, {"required": ["grammatical_number"]},
+          {"required": ["noun_class"]}, {"required": ["definiteness"]}, {"required": ["state"]},
+          {"required": ["style"]}, {"required": ["features"]}
+        ]}
+      }
+    },
+    {
+      "if": {"properties": {"operation": {"const": "numeral"}}, "required": ["operation"]},
+      "then": {
+        "required": ["form"],
+        "not": {"anyOf": [
+          {"required": ["currency"]}, {"required": ["cents"]},
+          {"required": ["separator"]}, {"required": ["omit_zero_minor"]}
+        ]}
+      }
+    }
+  ],
+  "additionalProperties": false
+}

@@ -36,6 +36,8 @@ test = [
     "pytest>=8",
     "coverage>=7",
     "mypy>=1.11",
+    "jsonschema>=4.18",
+    "tomli>=2; python_version < '3.11'",
 ]
 [tool.setuptools]
 [tool.setuptools.packages.find]

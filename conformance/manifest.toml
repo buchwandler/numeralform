@@ -1,0 +1,15 @@
+schema_version = 1
+
+[locales.en]
+status = "stable"
+required_files = ["regional.toml", "currency-regional.toml"]
+
+[locales.de]
+status = "development"
+required_files = ["cardinal-agreement.toml"]
+required_ids = [
+  "de-one-masculine-nominative", "de-one-feminine-nominative", "de-one-neuter-nominative",
+  "de-one-masculine-accusative", "de-one-feminine-accusative", "de-one-neuter-accusative",
+  "de-one-masculine-dative", "de-one-feminine-dative", "de-one-neuter-dative",
+  "de-one-masculine-genitive", "de-one-feminine-genitive", "de-one-neuter-genitive"
+]
