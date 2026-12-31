@@ -1,0 +1,444 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-de-cardinal-1-01a1bf6179"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "cardinal"
+input = "1"
+outputs = ["eins"]
+note = "tests/test_german_agreement.py::test_standalone_cardinal_and_ordinal_behavior_is_unchanged:221:row1; tests/test_regressions.py::test_german_currency_uses_attributive_terminal_ein:324:row1"
+
+[[test]]
+id = "p2-de-cardinal-1000000000000-10bde45bf9"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "cardinal"
+input = "1000000000000"
+outputs = ["eine Billion"]
+note = "tests/test_regressions.py::test_german_cardinal_scale_boundaries:497:row1"
+
+[[test]]
+id = "p2-de-cardinal-1000000000001-6074c6318c"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "cardinal"
+input = "1000000000001"
+outputs = ["eine Billion eins"]
+note = "tests/test_regressions.py::test_german_cardinal_scale_boundaries:498:row1"
+
+[[test]]
+id = "p2-de-cardinal-301-8b5ddf950a"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "cardinal"
+input = "301"
+outputs = ["dreihunderteins"]
+note = "tests/test_regressions.py::test_german_currency_uses_attributive_terminal_ein:325:row1"
+
+[[test]]
+id = "p2-de-digits-118-93500e2981"
+operation = "numeral"
+input_kind = "digits"
+locale = "de"
+form = "digits"
+input = "118"
+outputs = ["eins eins acht"]
+note = "tests/test_spokenform_contract.py::test_identifier_digit_contract:160:row1"
+
+[[test]]
+id = "p2-de-ordinal-1-0b3cdb3503"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "1"
+outputs = ["erste"]
+note = "tests/test_german_agreement.py::test_standalone_cardinal_and_ordinal_behavior_is_unchanged:222:row1; tests/test_regressions.py::test_german_ordinal_without_gender_is_unchanged:425:row1"
+
+[[test]]
+id = "p2-de-ordinal-1-3b8d20da71"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "1"
+gender = "neuter"
+outputs = ["erstes"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row3"
+
+[[test]]
+id = "p2-de-ordinal-1-855a6d4ad9"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "1"
+gender = "masculine"
+outputs = ["erster"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row1"
+
+[[test]]
+id = "p2-de-ordinal-1-ec9ce4820d"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "1"
+gender = "feminine"
+outputs = ["erste"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row2"
+
+[[test]]
+id = "p2-de-ordinal-100-24aac52645"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "100"
+outputs = ["einhundertste"]
+note = "tests/test_regressions.py::test_german_ordinal_without_gender_is_unchanged:425:row5; tests/test_regressions.py::test_01_todo_renderer_regressions:472:row1"
+
+[[test]]
+id = "p2-de-ordinal-100-b4ce413790"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "100"
+gender = "masculine"
+outputs = ["einhundertster"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row15"
+
+[[test]]
+id = "p2-de-ordinal-1000-daae402c33"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "1000"
+gender = "neuter"
+outputs = ["eintausendstes"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row17"
+
+[[test]]
+id = "p2-de-ordinal-11-90e65c30d3"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "11"
+outputs = ["elfte"]
+note = "tests/test_regressions.py::test_canonical_ordinal_stems_and_compounds:361:row1"
+
+[[test]]
+id = "p2-de-ordinal-119-840d651409"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "119"
+gender = "masculine"
+outputs = ["einhundertneunzehnter"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row16"
+
+[[test]]
+id = "p2-de-ordinal-119-a090c28ce1"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "119"
+outputs = ["einhundertneunzehnte"]
+note = "tests/test_regressions.py::test_german_ordinal_without_gender_is_unchanged:425:row6; tests/test_regressions.py::test_01_todo_renderer_regressions:468:row1"
+
+[[test]]
+id = "p2-de-ordinal-13-f10beaa3e4"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "13"
+outputs = ["dreizehnte"]
+note = "tests/test_regressions.py::test_canonical_ordinal_stems_and_compounds:362:row1"
+
+[[test]]
+id = "p2-de-ordinal-19-b6bf92270a"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "19"
+outputs = ["neunzehnte"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:466:row1"
+
+[[test]]
+id = "p2-de-ordinal-2-8271692130"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "2"
+gender = "masculine"
+outputs = ["zweiter"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row4"
+
+[[test]]
+id = "p2-de-ordinal-2-8420a46dbb"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "2"
+gender = "masculine"
+syntax = "standalone"
+outputs = ["zweiter"]
+note = "tests/test_regressions.py::test_german_gendered_ordinal_supports_existing_syntaxes:406:row1"
+
+[[test]]
+id = "p2-de-ordinal-2-a0b18b36f3"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "2"
+outputs = ["zweite"]
+note = "tests/test_regressions.py::test_german_ordinal_without_gender_is_unchanged:425:row2"
+
+[[test]]
+id = "p2-de-ordinal-2-a6d002b194"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "2"
+gender = "masculine"
+syntax = "ordinal-adjectival"
+outputs = ["zweiter"]
+note = "tests/test_regressions.py::test_german_gendered_ordinal_supports_existing_syntaxes:406:row2"
+
+[[test]]
+id = "p2-de-ordinal-2-c298633257"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "2"
+gender = "feminine"
+outputs = ["zweite"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row5"
+
+[[test]]
+id = "p2-de-ordinal-2-c4a94b76a9"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "2"
+gender = "neuter"
+outputs = ["zweites"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row6"
+
+[[test]]
+id = "p2-de-ordinal-20-da58660da8"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "20"
+gender = "masculine"
+outputs = ["zwanzigster"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row12"
+
+[[test]]
+id = "p2-de-ordinal-21-6d364a9690"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "21"
+outputs = ["einundzwanzigste"]
+note = "tests/test_regressions.py::test_german_ordinal_without_gender_is_unchanged:425:row4; tests/test_regressions.py::test_01_todo_renderer_regressions:467:row1"
+
+[[test]]
+id = "p2-de-ordinal-21-c1624d3ab0"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "21"
+gender = "neuter"
+outputs = ["einundzwanzigstes"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row14"
+
+[[test]]
+id = "p2-de-ordinal-21-cbbd7b0c2e"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "21"
+gender = "masculine"
+outputs = ["einundzwanzigster"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row13"
+
+[[test]]
+id = "p2-de-ordinal-3-1317b402bb"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "3"
+outputs = ["dritte"]
+note = "tests/test_regressions.py::test_german_ordinal_without_gender_is_unchanged:425:row3"
+
+[[test]]
+id = "p2-de-ordinal-3-45dc27ff61"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "3"
+gender = "feminine"
+outputs = ["dritte"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row8"
+
+[[test]]
+id = "p2-de-ordinal-3-562c40073d"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "3"
+gender = "masculine"
+outputs = ["dritter"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row7"
+
+[[test]]
+id = "p2-de-ordinal-3-6ede433ce2"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "3"
+gender = "neuter"
+outputs = ["drittes"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row9"
+
+[[test]]
+id = "p2-de-ordinal-5319-2942e68ce7"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "5319"
+outputs = ["fünftausenddreihundertneunzehnte"]
+note = "tests/test_regressions.py::test_german_ordinal_without_gender_is_unchanged:425:row7; tests/test_regressions.py::test_01_todo_renderer_regressions:469:row1"
+
+[[test]]
+id = "p2-de-ordinal-5319-bb90f1848d"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "5319"
+gender = "masculine"
+outputs = ["fünftausenddreihundertneunzehnter"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row18"
+
+[[test]]
+id = "p2-de-ordinal-7-3783472622"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "7"
+gender = "masculine"
+outputs = ["siebter"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row10"
+
+[[test]]
+id = "p2-de-ordinal-8-ed44c0a239"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "8"
+gender = "neuter"
+outputs = ["achtes"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row11"
+
+[[test]]
+id = "p2-de-ordinal-999999-2c227ec338"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "ordinal"
+input = "999999"
+gender = "masculine"
+outputs = ["neunhundertneunundneunzigtausendneunhundertneunundneunzigster"]
+note = "tests/test_regressions.py::test_german_ordinal_gender_agreement:401:row19"
+
+[[test]]
+id = "p2-de-year-1099-d4070273ac"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "year"
+input = "1099"
+outputs = ["eintausendneunundneunzig"]
+note = "tests/test_regressions.py::test_canonical_year_policies:443:row1"
+
+[[test]]
+id = "p2-de-year-1100-ad59a24443"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "year"
+input = "1100"
+outputs = ["elfhundert"]
+note = "tests/test_regressions.py::test_canonical_year_policies:444:row1"
+
+[[test]]
+id = "p2-de-year-1828-c52be74481"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "year"
+input = "1828"
+outputs = ["achtzehnhundertachtundzwanzig"]
+note = "tests/test_regressions.py::test_canonical_year_policies:442:row1"
+
+[[test]]
+id = "p2-de-year-1900-8d4700a871"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "year"
+input = "1900"
+outputs = ["neunzehnhundert"]
+note = "tests/test_regressions.py::test_canonical_year_policies:445:row1"
+
+[[test]]
+id = "p2-de-year-1999-7e3bdbbd3b"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "year"
+input = "1999"
+outputs = ["neunzehnhundertneunundneunzig"]
+note = "tests/test_regressions.py::test_canonical_year_policies:446:row1"
+
+[[test]]
+id = "p2-de-year-2000-87dd73d297"
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "year"
+input = "2000"
+outputs = ["zweitausend"]
+note = "tests/test_regressions.py::test_canonical_year_policies:447:row1"

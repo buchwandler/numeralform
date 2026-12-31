@@ -1,0 +1,110 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-es-currency-1-b59dab48ec"
+operation = "currency"
+input_kind = "integer"
+locale = "es"
+input = "1"
+currency = "GBP"
+omit_zero_minor = true
+outputs = ["una libra"]
+note = "tests/test_currency_api.py::test_spanish_currency_attributive_major_agreement:154:row1"
+
+[[test]]
+id = "p2-es-currency-1-ec753f444f"
+operation = "currency"
+input_kind = "integer"
+locale = "es"
+input = "1"
+currency = "EUR"
+omit_zero_minor = true
+outputs = ["un euro"]
+note = "tests/test_currency_api.py::test_spanish_currency_attributive_major_agreement:146:row1"
+
+[[test]]
+id = "p2-es-currency-992-00-ecfec48fb8"
+operation = "currency"
+input_kind = "decimal"
+locale = "es"
+input = "992.00"
+currency = "NOK"
+outputs = ["novecientas noventa y dos coronas noruegas con cero øre"]
+note = "tests/test_regressions.py::test_audited_currency_sign_gender_regional_and_attachment_fixes:569:row1"
+
+[[test]]
+id = "p2-es-mx-currency-1-9f90d8b87d"
+operation = "currency"
+input_kind = "integer"
+locale = "es-MX"
+input = "1"
+currency = "USD"
+omit_zero_minor = true
+outputs = ["un dólar"]
+note = "tests/test_currency_api.py::test_spanish_currency_attributive_major_agreement:150:row1"
+
+[[test]]
+id = "p2-es-mx-currency-1000000-082f2ccd01"
+operation = "currency"
+input_kind = "integer"
+locale = "es-MX"
+input = "1000000"
+currency = "VND"
+omit_zero_minor = true
+outputs = ["un millón de dongs"]
+note = "tests/test_currency_api.py::test_new_currency_morphology_and_support_matrix:172:row1; tests/test_regressions.py::test_currency_exact_million_joining_boundary:582:row1"
+
+[[test]]
+id = "p2-es-mx-currency-1000001-01e5d70459"
+operation = "currency"
+input_kind = "integer"
+locale = "es-MX"
+input = "1000001"
+currency = "VND"
+omit_zero_minor = true
+outputs = ["un millón un dongs"]
+note = "tests/test_regressions.py::test_currency_exact_million_joining_boundary:586:row1"
+
+[[test]]
+id = "p2-es-mx-currency-1250000-3ed0468260"
+operation = "currency"
+input_kind = "integer"
+locale = "es-MX"
+input = "1250000"
+currency = "MXN"
+omit_zero_minor = true
+outputs = ["un millón doscientos cincuenta mil pesos"]
+note = "tests/test_currency_api.py::test_new_currency_morphology_and_support_matrix:184:row1"
+
+[[test]]
+id = "p2-es-mx-currency-2000000-f6c5cd03c8"
+operation = "currency"
+input_kind = "integer"
+locale = "es-MX"
+input = "2000000"
+currency = "MXN"
+omit_zero_minor = true
+outputs = ["dos millones de pesos"]
+note = "tests/test_currency_api.py::test_new_currency_morphology_and_support_matrix:180:row1"
+
+[[test]]
+id = "p2-es-mx-currency-50000-36e279ea10"
+operation = "currency"
+input_kind = "integer"
+locale = "es-MX"
+input = "50000"
+currency = "KRW"
+omit_zero_minor = true
+outputs = ["cincuenta mil wones"]
+note = "tests/test_currency_api.py::test_new_currency_morphology_and_support_matrix:168:row1"
+
+[[test]]
+id = "p2-es-mx-currency-50000-b767303790"
+operation = "currency"
+input_kind = "integer"
+locale = "es-MX"
+input = "50000"
+currency = "MNT"
+omit_zero_minor = true
+outputs = ["cincuenta mil tugriks"]
+note = "tests/test_currency_api.py::test_new_currency_morphology_and_support_matrix:176:row1"

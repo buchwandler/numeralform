@@ -1,0 +1,81 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-pt-br-cardinal-1801-77aa391231"
+operation = "numeral"
+input_kind = "integer"
+locale = "pt-BR"
+form = "cardinal"
+input = "1801"
+outputs = ["mil oitocentos e um"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:488:row1"
+
+[[test]]
+id = "p2-pt-br-cardinal-684012070-5f7c648710"
+operation = "numeral"
+input_kind = "integer"
+locale = "pt-BR"
+form = "cardinal"
+input = "684012070"
+outputs = ["seiscentos e oitenta e quatro milhões e doze mil e setenta"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:605:row1"
+
+[[test]]
+id = "p2-pt-cardinal-1800-ecd1a7879a"
+operation = "numeral"
+input_kind = "integer"
+locale = "pt"
+form = "cardinal"
+input = "1800"
+outputs = ["mil e oitocentos"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:487:row1"
+
+[[test]]
+id = "p2-pt-cardinal-684012070-7336f0c4e1"
+operation = "numeral"
+input_kind = "integer"
+locale = "pt"
+form = "cardinal"
+input = "684012070"
+outputs = ["seiscentos e oitenta e quatro milhões e doze mil e setenta"]
+note = "tests/test_regressions.py::test_audited_scale_and_morphology_regressions:505:row1; tests/test_regressions.py::test_audited_locale_grammar_fixes:602:row1"
+
+[[test]]
+id = "p2-pt-cardinal-812000864-62664935e1"
+operation = "numeral"
+input_kind = "integer"
+locale = "pt"
+form = "cardinal"
+input = "812000864"
+outputs = ["oitocentos e doze milhões oitocentos e sessenta e quatro"]
+note = "tests/test_regressions.py::test_01_todo_runtime_examples:537:row1"
+
+[[test]]
+id = "p2-pt-cardinal-935100674-dc1adf2854"
+operation = "numeral"
+input_kind = "integer"
+locale = "pt"
+form = "cardinal"
+input = "935100674"
+outputs = ["novecentos e trinta e cinco milhões e cem mil seiscentos e setenta e quatro"]
+note = "tests/test_regressions.py::test_01_todo_runtime_examples:540:row1; tests/test_regressions.py::test_recursive_composition_reuses_reviewed_subnumbers:710:row3"
+
+[[test]]
+id = "p2-pt-ordinal-11-21f4d3bd07"
+operation = "numeral"
+input_kind = "integer"
+locale = "pt"
+form = "ordinal"
+input = "11"
+outputs = ["décimo primeiro"]
+note = "tests/test_regressions.py::test_canonical_ordinal_stems_and_compounds:367:row1"
+
+[[test]]
+id = "p2-pt-ordinal-1188-61b96d5ddd"
+operation = "numeral"
+input_kind = "integer"
+locale = "pt"
+form = "ordinal"
+input = "1188"
+outputs = ["milésimo centésimo octogésimo oitavo"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:483:row1"

@@ -1,0 +1,81 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-ko-cardinal-104253995-06fc450119"
+operation = "numeral"
+input_kind = "integer"
+locale = "ko"
+form = "cardinal"
+input = "104253995"
+outputs = ["일억 사백이십오만 삼천구백구십오"]
+note = "tests/test_regressions.py::test_audited_scale_and_morphology_regressions:509:row1"
+
+[[test]]
+id = "p2-ko-cardinal-578990689-4c4c1c83ff"
+operation = "numeral"
+input_kind = "integer"
+locale = "ko"
+form = "cardinal"
+input = "578990689"
+outputs = ["오억 칠천팔백구십구만 육백팔십구"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:489:row1"
+
+[[test]]
+id = "p2-ko-cardinal-negative-10000-fa9cdc5fdd"
+operation = "numeral"
+input_kind = "integer"
+locale = "ko"
+form = "cardinal"
+input = "-10000"
+outputs = ["마이너스 만"]
+note = "tests/test_regressions.py::test_audited_scale_and_morphology_regressions:508:row1"
+
+[[test]]
+id = "p2-ko-cardinal-negative-400000000-b318509bad"
+operation = "numeral"
+input_kind = "integer"
+locale = "ko"
+form = "cardinal"
+input = "-400000000"
+outputs = ["마이너스 사억"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:618:row1"
+
+[[test]]
+id = "p2-ko-ordinal-3-f29a845e06"
+operation = "numeral"
+input_kind = "integer"
+locale = "ko"
+form = "ordinal"
+input = "3"
+outputs = ["세 번째"]
+note = "tests/test_spokenform_contract.py::test_korean_word_and_numeric_ordinals_are_distinct:128:row1"
+
+[[test]]
+id = "p2-ko-ordinal-num-3-b5e2e5366b"
+operation = "numeral"
+input_kind = "integer"
+locale = "ko"
+form = "ordinal_num"
+input = "3"
+outputs = ["3번째"]
+note = "tests/test_spokenform_contract.py::test_korean_word_and_numeric_ordinals_are_distinct:129:row1"
+
+[[test]]
+id = "p2-ko-ordinal-num-5455-2bd71d8a0a"
+operation = "numeral"
+input_kind = "integer"
+locale = "ko"
+form = "ordinal_num"
+input = "5455"
+outputs = ["5455번째"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:490:row1"
+
+[[test]]
+id = "p2-ko-year-2024-8399a51de4"
+operation = "numeral"
+input_kind = "integer"
+locale = "ko"
+form = "year"
+input = "2024"
+outputs = ["이천이십사년"]
+note = "tests/test_regressions.py::test_canonical_year_policies:448:row1"

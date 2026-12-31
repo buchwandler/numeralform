@@ -1,0 +1,21 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-de-decimal-1-20-2c8c0a6cd1"
+operation = "numeral"
+input_kind = "decimal"
+locale = "de"
+form = "decimal"
+input = "1.20"
+outputs = ["eins Komma zwei null"]
+note = "tests/test_compatibility.py::test_canonical_decimal_localization_does_not_change_compatibility:224:row1; tests/test_decimal_localization.py::test_german_canonical_decimal_fallback_keeps_existing_spelling:9:row1"
+
+[[test]]
+id = "p2-de-decimal-negative-0-10-45096a47de"
+operation = "numeral"
+input_kind = "decimal"
+locale = "de"
+form = "decimal"
+input = "-0.10"
+outputs = ["minus null Komma eins null"]
+note = "tests/test_decimal_localization.py::test_german_decimal_sign_is_independent_of_integer_magnitude:19:row1"

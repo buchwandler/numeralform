@@ -1,0 +1,11 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-ru-currency-20-15-e2735a488a"
+operation = "currency"
+input_kind = "decimal"
+locale = "ru"
+input = "20.15"
+currency = "RUB"
+outputs = ["двадцать рублей и пятнадцать копеек"]
+note = "tests/test_regressions.py::test_audited_currency_sign_gender_regional_and_attachment_fixes:572:row1"

@@ -35,3 +35,16 @@ def pytest_generate_tests(metafunc) -> None:
     metafunc.parametrize(
         "conformance_case", records, ids=[record.id for record in records]
     )
+
+
+@pytest.fixture(scope="session")
+def conformance_expected_outputs() -> dict[str, tuple[str, ...]]:
+    try:
+        records = load_records(include_development=True)
+    except CorpusValidationError as exc:
+        raise pytest.UsageError(str(exc)) from exc
+    return {
+        record.id: tuple(record.values["outputs"])
+        for record in records
+        if "outputs" in record.values
+    }

@@ -1,0 +1,11 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-pl-cardinal-2000000-ac99ccccc5"
+operation = "numeral"
+input_kind = "integer"
+locale = "pl"
+form = "cardinal"
+input = "2000000"
+outputs = ["dwa miliony"]
+note = "tests/test_regressions.py::test_locale_owned_scale_forms:725:row4"

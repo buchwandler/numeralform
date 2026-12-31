@@ -1,0 +1,154 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-mn-cardinal-14-25a0da76bf"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "cardinal"
+input = "14"
+outputs = ["арван дөрөв"]
+output_predicates = [{ kind = "not_equals", value = "нэг дөрөв" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row20; tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:mn:14"
+
+[[test]]
+id = "p2-mn-cardinal-19-59afdfa906"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "cardinal"
+input = "19"
+outputs = ["арван ес"]
+output_predicates = [{ kind = "not_equals", value = "нэг ес" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row21; tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:mn:19"
+
+[[test]]
+id = "p2-mn-cardinal-42-ddc01e6555"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "cardinal"
+input = "42"
+outputs = ["дөчин хоёр"]
+output_predicates = [{ kind = "not_equals", value = "дөрөв хоёр" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row22; tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:mn:42"
+
+[[test]]
+id = "p2-mn-cardinal-99-6e60f797e4"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "cardinal"
+input = "99"
+outputs = ["ерэн ес"]
+output_predicates = [{ kind = "not_equals", value = "ес ес" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row23; tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:mn:99"
+
+[[test]]
+id = "p2-mn-cardinal-100-dac4e85fdc"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "cardinal"
+input = "100"
+outputs = ["зуу"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row24"
+
+[[test]]
+id = "p2-mn-cardinal-1234-e06ea7f4af"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "cardinal"
+input = "1234"
+outputs = ["нэг мянга хоёр зуун гучин дөрөв"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row25"
+
+[[test]]
+id = "p2-mn-cardinal-100000-3603bacd00"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "cardinal"
+input = "100000"
+outputs = ["зуун мянга"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row26"
+
+[[test]]
+id = "p2-mn-cardinal-123456-dc119b723d"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "cardinal"
+input = "123456"
+outputs = ["зуун хорин гурван мянга дөрвөн зуун тавин зургаа"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row27"
+
+[[test]]
+id = "p2-mn-cardinal-999999-67ecfc7fde"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "cardinal"
+input = "999999"
+outputs = ["есөн зуун ерэн есөн мянга есөн зуун ерэн ес"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row28"
+
+[[test]]
+id = "p2-mn-cardinal-386897916-7e7fa2491b"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "cardinal"
+input = "386897916"
+outputs = ["гурван зуун наян зургаан сая найман зуун ерэн долоон мянга есөн зуун арван зургаа"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row29"
+
+[[test]]
+id = "p2-mn-year-7845-1935985838"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "year"
+input = "7845"
+outputs = ["долоон мянга найман зуун дөчин таван он"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_years:153:row3; tests/test_seed109_locale_regressions.py::test_morphology_renderer_years_follow_cardinal_composition:298:row1"
+
+[[test]]
+id = "p2-mn-year-2000-4cecc8baf7"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "year"
+input = "2000"
+outputs = ["хоёр мянган он"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_years:153:row4"
+
+[[test]]
+id = "p2-mn-cardinal-not-digitwise-76"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "cardinal"
+input = "76"
+output_predicates = [{ kind = "not_equals", value = "долоо зургаа" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:mn:76"
+
+[[test]]
+id = "p2-mn-cardinal-not-digitwise-472"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "cardinal"
+input = "472"
+output_predicates = [{ kind = "not_equals", value = "дөрөв долоо хоёр" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:mn:472"
+[[test]]
+id = "p2-mn-ordinal-num-973-1a9ba214e0"
+operation = "numeral"
+input_kind = "integer"
+locale = "mn"
+form = "ordinal_num"
+input = "973"
+outputs = ["973-р"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row10"

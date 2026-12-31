@@ -1,0 +1,41 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-cy-cardinal-3000-294932c610"
+operation = "numeral"
+input_kind = "integer"
+locale = "cy"
+form = "cardinal"
+input = "3000"
+outputs = ["tair mil"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row39"
+
+[[test]]
+id = "p2-cy-cardinal-4000-b9e279dc9b"
+operation = "numeral"
+input_kind = "integer"
+locale = "cy"
+form = "cardinal"
+input = "4000"
+outputs = ["pedair mil"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row40"
+
+[[test]]
+id = "p2-cy-cardinal-2000000-961d694b66"
+operation = "numeral"
+input_kind = "integer"
+locale = "cy"
+form = "cardinal"
+input = "2000000"
+outputs = ["dau filiwn"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row41"
+
+[[test]]
+id = "p2-cy-cardinal-2345-c64432d7ad"
+operation = "numeral"
+input_kind = "integer"
+locale = "cy"
+form = "cardinal"
+input = "2345"
+outputs = ["dwy fil tri chant a phump a deugain"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row42"

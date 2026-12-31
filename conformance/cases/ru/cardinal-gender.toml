@@ -51,3 +51,132 @@ id = "ru-cardinal-1000-default"
 input = "1000"
 outputs = ["одна тысяча"]
 note = "tests/test_rendering.py:test_russian_gender:7"
+[[test]]
+id = "p2-ru-cardinal-1000000-3d23901ffa"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "cardinal"
+input = "1000000"
+outputs = ["один миллион"]
+note = "tests/test_regressions.py::test_russian_scale_plural_categories:196:row9"
+
+[[test]]
+id = "p2-ru-cardinal-11000-fdf69aba2a"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "cardinal"
+input = "11000"
+outputs = ["одиннадцать тысяч"]
+note = "tests/test_regressions.py::test_russian_scale_plural_categories:196:row5"
+
+[[test]]
+id = "p2-ru-cardinal-2000-dad9f55cbb"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "cardinal"
+input = "2000"
+outputs = ["две тысячи"]
+note = "tests/test_regressions.py::test_russian_scale_plural_categories:196:row2"
+
+[[test]]
+id = "p2-ru-cardinal-2000000-9d3a852f24"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "cardinal"
+input = "2000000"
+outputs = ["два миллиона"]
+note = "tests/test_regressions.py::test_russian_scale_plural_categories:196:row10"
+
+[[test]]
+id = "p2-ru-cardinal-21000-1f7e1b182c"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "cardinal"
+input = "21000"
+outputs = ["двадцать одна тысяча"]
+note = "tests/test_regressions.py::test_russian_scale_plural_categories:196:row6"
+
+[[test]]
+id = "p2-ru-cardinal-21000000-bc7c87e6ab"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "cardinal"
+input = "21000000"
+outputs = ["двадцать один миллион"]
+note = "tests/test_regressions.py::test_russian_scale_plural_categories:196:row12"
+
+[[test]]
+id = "p2-ru-cardinal-22000-aab08b432e"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "cardinal"
+input = "22000"
+outputs = ["двадцать две тысячи"]
+note = "tests/test_regressions.py::test_russian_scale_plural_categories:196:row7"
+
+[[test]]
+id = "p2-ru-cardinal-22000000-0b49b9a273"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "cardinal"
+input = "22000000"
+outputs = ["двадцать два миллиона"]
+note = "tests/test_regressions.py::test_russian_scale_plural_categories:196:row13"
+
+[[test]]
+id = "p2-ru-cardinal-25000-50d3ab5517"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "cardinal"
+input = "25000"
+outputs = ["двадцать пять тысяч"]
+note = "tests/test_regressions.py::test_russian_scale_plural_categories:196:row8"
+
+[[test]]
+id = "p2-ru-cardinal-25000000-66a4b71087"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "cardinal"
+input = "25000000"
+outputs = ["двадцать пять миллионов"]
+note = "tests/test_regressions.py::test_russian_scale_plural_categories:196:row14"
+
+[[test]]
+id = "p2-ru-cardinal-4000-7063e5bf6b"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "cardinal"
+input = "4000"
+outputs = ["четыре тысячи"]
+note = "tests/test_regressions.py::test_russian_scale_plural_categories:196:row3"
+
+[[test]]
+id = "p2-ru-cardinal-5000-db41273b64"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "cardinal"
+input = "5000"
+outputs = ["пять тысяч"]
+note = "tests/test_regressions.py::test_russian_scale_plural_categories:196:row4"
+
+[[test]]
+id = "p2-ru-cardinal-5000000-22ccc52723"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "cardinal"
+input = "5000000"
+outputs = ["пять миллионов"]
+note = "tests/test_regressions.py::test_russian_scale_plural_categories:196:row11"

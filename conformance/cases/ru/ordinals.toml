@@ -1,0 +1,41 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-ru-ordinal-103-8a46cde243"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "ordinal"
+input = "103"
+outputs = ["сто третий"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:617:row1"
+
+[[test]]
+id = "p2-ru-ordinal-23-736c19f5aa"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "ordinal"
+input = "23"
+outputs = ["двадцать третий"]
+note = "tests/test_regressions.py::test_canonical_ordinal_stems_and_compounds:368:row1"
+
+[[test]]
+id = "p2-ru-ordinal-30-7790120d14"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "ordinal"
+input = "30"
+outputs = ["тридцатый"]
+note = "tests/test_regressions.py::test_russian_ordinal_expands_beyond_initial_review_range:112:row1"
+
+[[test]]
+id = "p2-ru-ordinal-33-3bf163004d"
+operation = "numeral"
+input_kind = "integer"
+locale = "ru"
+form = "ordinal"
+input = "33"
+outputs = ["тридцать третий"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:616:row1"

@@ -1,0 +1,60 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-ce-decimal-12-50-da11e51885"
+operation = "numeral"
+input_kind = "decimal"
+locale = "ce"
+form = "decimal"
+input = "12.50"
+outputs = ["шийтта а пхиъ ноль"]
+note = "tests/test_seed109_locale_regressions.py::test_chechen_decimal_uses_native_conjunction:90:row1"
+
+[[test]]
+id = "p2-ce-decimal-negative-0-01-e0adfcf569"
+operation = "numeral"
+input_kind = "decimal"
+locale = "ce"
+form = "decimal"
+input = "-0.01"
+outputs = ["тӀехьара ноль а ноль цхьаъ"]
+note = "tests/test_seed109_locale_regressions.py::test_chechen_decimal_uses_native_conjunction:93:row1"
+
+[[test]]
+id = "p2-ce-cardinal-2000-6d3a1c82e5"
+operation = "numeral"
+input_kind = "integer"
+locale = "ce"
+form = "cardinal"
+input = "2000"
+outputs = ["ши эзар"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row43"
+
+[[test]]
+id = "p2-ce-cardinal-25000-fa6b8b8061"
+operation = "numeral"
+input_kind = "integer"
+locale = "ce"
+form = "cardinal"
+input = "25000"
+outputs = ["ткъе пхи эзар"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row44"
+
+[[test]]
+id = "p2-ce-cardinal-440000-a33dc1d5aa"
+operation = "numeral"
+input_kind = "integer"
+locale = "ce"
+form = "cardinal"
+input = "440000"
+outputs = ["ди бӀе шовзткъе эзар"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row45"
+[[test]]
+id = "p2-ce-ordinal-num-973-db99be0412"
+operation = "numeral"
+input_kind = "integer"
+locale = "ce"
+form = "ordinal_num"
+input = "973"
+outputs = ["973-й"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row5"

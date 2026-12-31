@@ -1,0 +1,41 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-sl-cardinal-2001-a931b78513"
+operation = "numeral"
+input_kind = "integer"
+locale = "sl"
+form = "cardinal"
+input = "2001"
+outputs = ["dva tisoč ena"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row12"
+
+[[test]]
+id = "p2-sl-cardinal-101000-0d67cc2f40"
+operation = "numeral"
+input_kind = "integer"
+locale = "sl"
+form = "cardinal"
+input = "101000"
+outputs = ["sto en tisoč"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row13"
+
+[[test]]
+id = "p2-sl-cardinal-3000000-f1ac9c9802"
+operation = "numeral"
+input_kind = "integer"
+locale = "sl"
+form = "cardinal"
+input = "3000000"
+outputs = ["trije milijoni"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row14"
+
+[[test]]
+id = "p2-sl-cardinal-2000000-fe70d12260"
+operation = "numeral"
+input_kind = "integer"
+locale = "sl"
+form = "cardinal"
+input = "2000000"
+outputs = ["dva milijona"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row15"

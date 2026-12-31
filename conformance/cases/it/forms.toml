@@ -1,0 +1,131 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-it-cardinal-118-e541f55976"
+operation = "numeral"
+input_kind = "integer"
+locale = "it"
+form = "cardinal"
+input = "118"
+outputs = ["centodiciotto"]
+note = "tests/test_spokenform_contract.py::test_italian_cardinal_and_identifier_digits_are_distinct:133:row1"
+
+[[test]]
+id = "p2-it-cardinal-123-0fa363667f"
+operation = "numeral"
+input_kind = "integer"
+locale = "it"
+form = "cardinal"
+input = "123"
+outputs = ["centoventitré"]
+note = "tests/test_spokenform_contract.py::test_corrected_italian_final_three_is_not_regressed:138:row1"
+
+[[test]]
+id = "p2-it-cardinal-23-3fb5bb8d5d"
+operation = "numeral"
+input_kind = "integer"
+locale = "it"
+form = "cardinal"
+input = "23"
+outputs = ["ventitré"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:477:row1"
+
+[[test]]
+id = "p2-it-cardinal-3163-700d11a7c9"
+operation = "numeral"
+input_kind = "integer"
+locale = "it"
+form = "cardinal"
+input = "3163"
+outputs = ["tremilacentosessantatré"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:478:row1"
+
+[[test]]
+id = "p2-it-cardinal-813-4b3a8e71b8"
+operation = "numeral"
+input_kind = "integer"
+locale = "it"
+form = "cardinal"
+input = "813"
+outputs = ["ottocentotredici"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:619:row1"
+
+[[test]]
+id = "p2-it-digits-02118-74c41cf3fa"
+operation = "numeral"
+input_kind = "digits"
+locale = "it"
+form = "digits"
+input = "02118"
+outputs = ["zero due uno uno otto"]
+note = "tests/test_spokenform_contract.py::test_digit_sequence_preserves_leading_zeroes:143:row1"
+
+[[test]]
+id = "p2-it-digits-118-a8db31d22d"
+operation = "numeral"
+input_kind = "digits"
+locale = "it"
+form = "digits"
+input = "118"
+outputs = ["uno uno otto"]
+note = "tests/test_spokenform_contract.py::test_italian_cardinal_and_identifier_digits_are_distinct:134:row1; tests/test_spokenform_contract.py::test_identifier_digit_contract:160:row5"
+
+[[test]]
+id = "p2-it-digits-123-bb35b8c923"
+operation = "numeral"
+input_kind = "digits"
+locale = "it"
+form = "digits"
+input = "123"
+outputs = ["uno due tre"]
+note = "tests/test_spokenform_contract.py::test_corrected_italian_final_three_is_not_regressed:139:row1"
+
+[[test]]
+id = "p2-it-ordinal-1001-9148be0458"
+operation = "numeral"
+input_kind = "integer"
+locale = "it"
+form = "ordinal"
+input = "1001"
+outputs = ["milleunesimo"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:621:row1"
+
+[[test]]
+id = "p2-it-ordinal-408-c562ef49f4"
+operation = "numeral"
+input_kind = "integer"
+locale = "it"
+form = "ordinal"
+input = "408"
+outputs = ["quattrocentottesimo"]
+note = "tests/test_regressions.py::test_audited_scale_and_morphology_regressions:515:row1"
+
+[[test]]
+id = "p2-it-ordinal-50-00318dad2a"
+operation = "numeral"
+input_kind = "integer"
+locale = "it"
+form = "ordinal"
+input = "50"
+outputs = ["cinquantesimo"]
+note = "tests/test_regressions.py::test_canonical_ordinal_stems_and_compounds:365:row1"
+
+[[test]]
+id = "p2-it-ordinal-57-eba08a4cf1"
+operation = "numeral"
+input_kind = "integer"
+locale = "it"
+form = "ordinal"
+input = "57"
+outputs = ["cinquantasettesimo"]
+note = "tests/test_regressions.py::test_canonical_ordinal_stems_and_compounds:366:row1"
+
+[[test]]
+id = "p2-it-ordinal-7245-d78875fe85"
+operation = "numeral"
+input_kind = "integer"
+locale = "it"
+form = "ordinal"
+input = "7245"
+outputs = ["settemiladuecentoquarantacinquesimo"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:479:row1"

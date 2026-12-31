@@ -1,0 +1,211 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-fi-cardinal-1-9b271ab28c"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "cardinal"
+input = "1"
+outputs = ["yksi"]
+note = "tests/test_regressions.py::test_finnish_capabilities_match_reviewed_domain:146:row1"
+
+[[test]]
+id = "p2-fi-cardinal-100-af1d5390c8"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "cardinal"
+input = "100"
+outputs = ["sata"]
+note = "tests/test_regressions.py::test_finnish_capabilities_match_reviewed_domain:149:row1"
+
+[[test]]
+id = "p2-fi-cardinal-1000-ba5214a118"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "cardinal"
+input = "1000"
+outputs = ["tuhat"]
+note = "tests/test_regressions.py::test_finnish_capabilities_match_reviewed_domain:150:row1; tests/test_regressions.py::test_finnish_large_scale_cardinals:453:row1"
+
+[[test]]
+id = "p2-fi-cardinal-10000-67e32bdbb0"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "cardinal"
+input = "10000"
+outputs = ["kymmenentuhatta"]
+note = "tests/test_regressions.py::test_finnish_capabilities_match_reviewed_domain:159:row1"
+
+[[test]]
+id = "p2-fi-cardinal-1000000-c1f8a1f27e"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "cardinal"
+input = "1000000"
+outputs = ["miljoona"]
+note = "tests/test_regressions.py::test_finnish_large_scale_cardinals:455:row1; tests/test_regressions.py::test_01_todo_runtime_examples:521:row1"
+
+[[test]]
+id = "p2-fi-cardinal-12-df92ec28a2"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "cardinal"
+input = "12"
+outputs = ["kaksitoista"]
+note = "tests/test_regressions.py::test_finnish_capabilities_match_reviewed_domain:147:row1"
+
+[[test]]
+id = "p2-fi-cardinal-2000-8803ceb674"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "cardinal"
+input = "2000"
+outputs = ["kaksituhatta"]
+note = "tests/test_regressions.py::test_finnish_large_scale_cardinals:454:row1"
+
+[[test]]
+id = "p2-fi-cardinal-2000000-875909ce9f"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "cardinal"
+input = "2000000"
+outputs = ["kaksi miljoonaa"]
+note = "tests/test_regressions.py::test_finnish_large_scale_cardinals:456:row1"
+
+[[test]]
+id = "p2-fi-cardinal-201-1bd03c1f5b"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "cardinal"
+input = "201"
+outputs = ["kaksisataayksi"]
+note = "tests/test_regressions.py::test_finnish_capabilities_match_reviewed_domain:152:row1"
+
+[[test]]
+id = "p2-fi-cardinal-21-cdf194da8f"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "cardinal"
+input = "21"
+outputs = ["kaksikymmentäyksi"]
+note = "tests/test_regressions.py::test_finnish_capabilities_match_reviewed_domain:151:row1"
+
+[[test]]
+id = "p2-fi-cardinal-31000000-eeefd38c8e"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "cardinal"
+input = "31000000"
+outputs = ["kolmekymmentäyksi miljoonaa"]
+note = "tests/test_regressions.py::test_finnish_large_scale_cardinals:457:row1"
+
+[[test]]
+id = "p2-fi-cardinal-386130945-17df41b9e9"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "cardinal"
+input = "386130945"
+outputs = ["kolmesataakahdeksankymmentäkuusi miljoonaa satakolmekymmentätuhatta yhdeksänsataaneljäkymmentäviisi"]
+note = "tests/test_regressions.py::test_finnish_large_scale_cardinals:458:row1"
+
+[[test]]
+id = "p2-fi-cardinal-42-ce11cd0335"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "cardinal"
+input = "42"
+outputs = ["neljäkymmentäkaksi"]
+note = "tests/test_regressions.py::test_finnish_capabilities_match_reviewed_domain:148:row1"
+
+[[test]]
+id = "p2-fi-cardinal-9999-495f607402"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "cardinal"
+input = "9999"
+outputs = ["yhdeksäntuhatta yhdeksänsataayhdeksänkymmentäyhdeksän"]
+note = "tests/test_regressions.py::test_finnish_capabilities_match_reviewed_domain:153:row1"
+
+[[test]]
+id = "p2-fi-ordinal-0-0ff5ad2f5f"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "ordinal"
+input = "0"
+outputs = ["nollas"]
+note = "tests/test_regressions.py::test_01_todo_runtime_examples:522:row1"
+
+[[test]]
+id = "p2-fi-ordinal-1000-4fb37d8296"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "ordinal"
+input = "1000"
+outputs = ["tuhannes"]
+note = "tests/test_regressions.py::test_finnish_ordinals_cover_hundreds_and_thousands:167:row1"
+
+[[test]]
+id = "p2-fi-ordinal-200-20e618038b"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "ordinal"
+input = "200"
+outputs = ["kahdessadas"]
+note = "tests/test_regressions.py::test_finnish_ordinals_cover_hundreds_and_thousands:163:row1"
+
+[[test]]
+id = "p2-fi-ordinal-2024-a680feb132"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "ordinal"
+input = "2024"
+outputs = ["kahdestuhannes kahdeskymmenesneljäs"]
+note = "tests/test_regressions.py::test_finnish_ordinals_cover_hundreds_and_thousands:168:row1"
+
+[[test]]
+id = "p2-fi-ordinal-88-3f522ba785"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "ordinal"
+input = "88"
+outputs = ["kahdeksaskymmeneskahdeksas"]
+note = "tests/test_regressions.py::test_canonical_ordinal_stems_and_compounds:363:row1"
+
+[[test]]
+id = "p2-fi-ordinal-999-0ff126f40b"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "ordinal"
+input = "999"
+outputs = ["yhdeksässadasyhdeksäskymmenesyhdeksäs"]
+note = "tests/test_regressions.py::test_finnish_ordinals_cover_hundreds_and_thousands:164:row1"
+
+[[test]]
+id = "p2-fi-ordinal-9999-96fd24970d"
+operation = "numeral"
+input_kind = "integer"
+locale = "fi"
+form = "ordinal"
+input = "9999"
+outputs = ["yhdeksästuhannes yhdeksässadasyhdeksäskymmenesyhdeksäs"]
+note = "tests/test_regressions.py::test_finnish_ordinals_cover_hundreds_and_thousands:171:row1"

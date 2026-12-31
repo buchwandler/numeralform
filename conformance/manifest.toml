@@ -4,50 +4,245 @@ schema_version = 1
 status = "stable"
 required_files = ["regional.toml", "currency-regional.toml", "baseline.toml", "forms.toml", "digits-decimals.toml"]
 required_ids = [
-  "en-baseline-0", "en-baseline-1", "en-baseline-2", "en-baseline-10", "en-baseline-11",
-  "en-baseline-19", "en-baseline-20", "en-baseline-21", "en-baseline-42", "en-baseline-99",
-  "en-baseline-100", "en-baseline-101", "en-baseline-115", "en-baseline-199", "en-baseline-200",
-  "en-baseline-999", "en-baseline-1000", "en-baseline-1001", "en-baseline-2024", "en-baseline-1000000",
-  "en-baseline-negative-42", "en-form-ordinal-42", "en-form-year-42", "en-form-fraction-2-3",
-  "en-form-style-british-and-105", "en-digits-0042", "en-decimal-1-200"
+  "en-baseline-0",
+  "en-baseline-1",
+  "en-baseline-10",
+  "en-baseline-100",
+  "en-baseline-1000",
+  "en-baseline-1000000",
+  "en-baseline-1001",
+  "en-baseline-101",
+  "en-baseline-11",
+  "en-baseline-115",
+  "en-baseline-19",
+  "en-baseline-199",
+  "en-baseline-2",
+  "en-baseline-20",
+  "en-baseline-200",
+  "en-baseline-2024",
+  "en-baseline-21",
+  "en-baseline-42",
+  "en-baseline-99",
+  "en-baseline-999",
+  "en-baseline-negative-42",
+  "en-cardinal-105",
+  "en-decimal-1-200",
+  "en-digits-0042",
+  "en-form-fraction-2-3",
+  "en-form-ordinal-42",
+  "en-form-style-british-and-105",
+  "en-form-year-42",
+  "en-gb-cardinal-100",
+  "en-gb-cardinal-1000",
+  "en-gb-cardinal-1000001",
+  "en-gb-cardinal-1001",
+  "en-gb-cardinal-105",
+  "en-gb-cardinal-110",
+  "en-gb-cardinal-1100",
+  "en-gb-cardinal-1101",
+  "en-gb-cardinal-40062400",
+  "en-gb-cardinal-98100",
+  "en-gb-decimal-582378-922",
+  "en-gb-decimal-98100-3",
+  "en-gb-gbp-928-11",
+  "en-gb-style-british-and-105",
+  "en-gb-style-default-105",
+  "en-gb-usd-531-84",
+  "en-gb-year-1000",
+  "en-gb-year-1001",
+  "en-gb-year-2001",
+  "en-gb-year-2009",
+  "en-in-usd-531-84",
+  "en-ng-usd-531-84",
+  "en-style-british-and-105",
+  "en-us-boundary-1001",
+  "en-us-cardinal-1000001",
+  "en-us-cardinal-1001",
+  "en-us-cardinal-101",
+  "en-us-cardinal-105",
+  "en-us-cardinal-40062400",
+  "en-us-decimal-582378-922",
+  "en-us-decimal-98100-3",
+  "en-us-gbp-928-11",
+  "en-us-style-british-and-105",
+  "en-us-usd-531-84",
+  "en-us-year-1000",
+  "en-us-year-2001",
+  "en-us-year-2009",
+  "en-year-1000",
+  "p2-en-currency-1-06692400d1",
+  "p2-en-currency-1-4-3ae5fe931a",
+  "p2-en-currency-1-b810cde458",
+  "p2-en-currency-usd-1-50",
+  "p2-en-decimal-1-20-39e051edb1",
+  "p2-en-fraction-1-2-902562e87b",
+  "p2-en-gb-ordinal-113-d3ed3def47",
+  "p2-en-gb-ordinal-3048-2ea82a99da",
+  "p2-en-gb-ordinal-4685-14a84d0286",
+  "p2-en-gb-year-3000-a3dcfff509",
+  "p2-en-in-cardinal-100000-e8e7ea6494",
+  "p2-en-in-cardinal-10000000-0d0601f761",
+  "p2-en-in-cardinal-1000001-c03bd25514",
+  "p2-en-ng-year-5000-9004d43145",
+  "p2-en-ordinal-num-5-41642eca6c",
+  "p2-en-us-digits-118-7d69bc29cf",
 ]
 
 [locales.es]
 status = "stable"
-required_files = ["baseline.toml", "digits.toml", "ordinal-boundaries.toml"]
+required_files = ["baseline.toml", "digits.toml", "ordinal-boundaries.toml", "currency.toml"]
 required_ids = [
-  "es-baseline-42", "es-baseline-100", "es-baseline-101", "es-baseline-1000", "es-baseline-21",
-  "es-baseline-21-masculine-attributive", "es-baseline-21-feminine-attributive",
-  "es-baseline-31-masculine-attributive", "es-baseline-1-feminine-attributive",
-  "es-digits-0042", "es-ordinal-20"
+  "es-baseline-1-feminine-attributive",
+  "es-baseline-100",
+  "es-baseline-1000",
+  "es-baseline-101",
+  "es-baseline-21",
+  "es-baseline-21-feminine-attributive",
+  "es-baseline-21-masculine-attributive",
+  "es-baseline-31-masculine-attributive",
+  "es-baseline-42",
+  "es-digits-0042",
+  "es-ordinal-20",
+  "p2-es-cardinal-1-f0d2b3c389",
+  "p2-es-cardinal-1001-10d0cb2912",
+  "p2-es-cardinal-101-64e6298c9d",
+  "p2-es-cardinal-1021-b9bc7d9d45",
+  "p2-es-cardinal-121-e1ccd11a24",
+  "p2-es-cardinal-131-1b54f0390d",
+  "p2-es-cardinal-221-2ee9f5aee6",
+  "p2-es-co-ordinal-21-f24d1b2de0",
+  "p2-es-co-ordinal-25-9bcc77589c",
+  "p2-es-cr-ordinal-21-12495a72a2",
+  "p2-es-cr-ordinal-25-d201fa9c6e",
+  "p2-es-currency-1-b59dab48ec",
+  "p2-es-currency-1-ec753f444f",
+  "p2-es-currency-992-00-ecfec48fb8",
+  "p2-es-gt-ordinal-21-20cb07b646",
+  "p2-es-gt-ordinal-25-b6e26e1067",
+  "p2-es-mx-cardinal-21-masculine-attributive",
+  "p2-es-mx-currency-1-9f90d8b87d",
+  "p2-es-mx-currency-1000000-082f2ccd01",
+  "p2-es-mx-currency-1000001-01e5d70459",
+  "p2-es-mx-currency-1250000-3ed0468260",
+  "p2-es-mx-currency-2000000-f6c5cd03c8",
+  "p2-es-mx-currency-50000-36e279ea10",
+  "p2-es-mx-currency-50000-b767303790",
+  "p2-es-mx-digits-118-72a9bd33e7",
+  "p2-es-mx-ordinal-21-93534b2617",
+  "p2-es-mx-ordinal-25-4ea7c88ec5",
+  "p2-es-ni-ordinal-21-88b76525fb",
+  "p2-es-ni-ordinal-25-c01b6a58d2",
+  "p2-es-ordinal-100-b60cd898df",
+  "p2-es-ordinal-1000-9837b29759",
+  "p2-es-ordinal-1000000-64e2f69fec",
+  "p2-es-ordinal-1001-04cd566c14",
+  "p2-es-ordinal-101-fb4d094905",
+  "p2-es-ordinal-121-19d741a87e",
+  "p2-es-ordinal-121-625a3349df",
+  "p2-es-ordinal-121-d64477386e",
+  "p2-es-ordinal-13-3d6fca133d",
+  "p2-es-ordinal-2-df2a23813e",
+  "p2-es-ordinal-20-f80e65f3ea",
+  "p2-es-ordinal-200-d9560ee572",
+  "p2-es-ordinal-2024-465c356123",
+  "p2-es-ordinal-2024-4bf12d4acf",
+  "p2-es-ordinal-21-12d0f2898e",
+  "p2-es-ordinal-21-2de92b73ce",
+  "p2-es-ordinal-21-b8c8ec8ffa",
+  "p2-es-ordinal-23-64c9c2ba83",
+  "p2-es-ordinal-25-bbfa0e629f",
+  "p2-es-ordinal-30-b61361583f",
+  "p2-es-ordinal-31-0da4cfb3b8",
+  "p2-es-ordinal-31-45ecc4768e",
+  "p2-es-ordinal-42-8ca101915d",
+  "p2-es-ordinal-99-51054969f1",
+  "p2-es-ordinal-999-6d4cf850f5",
+  "p2-es-ordinal-999999999-1277323a54",
+  "p2-es-ordinal-num-5-726c59bde4",
+  "p2-es-ve-ordinal-21-de4cac21e5",
+  "p2-es-ve-ordinal-25-46dde646ae",
 ]
 
 [locales.pt]
 status = "stable"
-required_files = ["tens-boundaries.toml", "decimal-localization.toml"]
+required_files = ["tens-boundaries.toml", "decimal-localization.toml", "forms.toml"]
 required_ids = [
-  "pt-br-tens-70", "pt-pt-tens-70", "pt-br-tens-79", "pt-pt-tens-79",
-  "pt-br-tens-80", "pt-pt-tens-80", "pt-br-tens-89", "pt-pt-tens-89",
-  "pt-br-tens-90", "pt-pt-tens-90", "pt-br-tens-99", "pt-pt-tens-99",
-  "pt-decimal-1-20", "pt-br-decimal-1-20", "pt-decimal-negative-1-20"
+  "p2-pt-br-cardinal-1801-77aa391231",
+  "p2-pt-br-cardinal-684012070-5f7c648710",
+  "p2-pt-cardinal-1800-ecd1a7879a",
+  "p2-pt-cardinal-684012070-7336f0c4e1",
+  "p2-pt-cardinal-812000864-62664935e1",
+  "p2-pt-cardinal-935100674-dc1adf2854",
+  "p2-pt-ordinal-11-21f4d3bd07",
+  "p2-pt-ordinal-1188-61b96d5ddd",
+  "pt-br-decimal-1-20",
+  "pt-br-tens-70",
+  "pt-br-tens-79",
+  "pt-br-tens-80",
+  "pt-br-tens-89",
+  "pt-br-tens-90",
+  "pt-br-tens-99",
+  "pt-decimal-1-20",
+  "pt-decimal-negative-1-20",
+  "pt-pt-tens-70",
+  "pt-pt-tens-79",
+  "pt-pt-tens-80",
+  "pt-pt-tens-89",
+  "pt-pt-tens-90",
+  "pt-pt-tens-99",
 ]
 
 [locales.sv]
 status = "stable"
 required_files = ["ordinal-teens.toml", "decimal-localization.toml"]
 required_ids = [
-  "sv-ordinal-10", "sv-ordinal-11", "sv-ordinal-12", "sv-ordinal-13", "sv-ordinal-14",
-  "sv-ordinal-15", "sv-ordinal-16", "sv-ordinal-17", "sv-ordinal-18", "sv-ordinal-19",
-  "sv-decimal-1-20"
+  "p2-sv-ordinal-42-ce2dfd1ef1",
+  "sv-decimal-1-20",
+  "sv-ordinal-10",
+  "sv-ordinal-11",
+  "sv-ordinal-12",
+  "sv-ordinal-13",
+  "sv-ordinal-14",
+  "sv-ordinal-15",
+  "sv-ordinal-16",
+  "sv-ordinal-17",
+  "sv-ordinal-18",
+  "sv-ordinal-19",
 ]
 
 [locales.ru]
 status = "stable"
-required_files = ["cardinal-gender.toml", "decimal-morphology.toml"]
+required_files = ["cardinal-gender.toml", "decimal-morphology.toml", "currency.toml", "ordinals.toml"]
 required_ids = [
-  "ru-cardinal-one-default", "ru-cardinal-one-feminine", "ru-cardinal-one-neuter",
-  "ru-cardinal-two-feminine", "ru-cardinal-21-feminine", "ru-cardinal-22-feminine",
-  "ru-cardinal-1000-default", "ru-decimal-negative-1-20", "ru-cardinal-genitive-2", "ru-ordinal-29"
+  "p2-ru-cardinal-1000000-3d23901ffa",
+  "p2-ru-cardinal-11000-fdf69aba2a",
+  "p2-ru-cardinal-2000-dad9f55cbb",
+  "p2-ru-cardinal-2000000-9d3a852f24",
+  "p2-ru-cardinal-21000-1f7e1b182c",
+  "p2-ru-cardinal-21000000-bc7c87e6ab",
+  "p2-ru-cardinal-22000-aab08b432e",
+  "p2-ru-cardinal-22000000-0b49b9a273",
+  "p2-ru-cardinal-25000-50d3ab5517",
+  "p2-ru-cardinal-25000000-66a4b71087",
+  "p2-ru-cardinal-4000-7063e5bf6b",
+  "p2-ru-cardinal-5000-db41273b64",
+  "p2-ru-cardinal-5000000-22ccc52723",
+  "p2-ru-currency-20-15-e2735a488a",
+  "p2-ru-decimal-32-11-aced4246bb",
+  "p2-ru-ordinal-103-8a46cde243",
+  "p2-ru-ordinal-23-736c19f5aa",
+  "p2-ru-ordinal-30-7790120d14",
+  "p2-ru-ordinal-33-3bf163004d",
+  "ru-cardinal-1000-default",
+  "ru-cardinal-21-feminine",
+  "ru-cardinal-22-feminine",
+  "ru-cardinal-genitive-2",
+  "ru-cardinal-one-default",
+  "ru-cardinal-one-feminine",
+  "ru-cardinal-one-neuter",
+  "ru-cardinal-two-feminine",
+  "ru-decimal-negative-1-20",
+  "ru-ordinal-29",
 ]
 
 [locales.bg]
@@ -117,18 +312,62 @@ required_ids = ["ur-count-1", "ur-count-2", "ur-count-3", "ur-count-4", "ur-coun
 
 [locales.fr]
 status = "stable"
-required_files = ["decimal-localization.toml"]
-required_ids = ["fr-decimal-1-20", "fr-be-decimal-1-20", "fr-decimal-negative-0-001"]
+required_files = ["decimal-localization.toml", "forms.toml"]
+required_ids = [
+  "fr-be-decimal-1-20",
+  "fr-decimal-1-20",
+  "fr-decimal-negative-0-001",
+  "p2-fr-be-cardinal-70-6df129070f",
+  "p2-fr-be-cardinal-90-13b082229a",
+  "p2-fr-be-ordinal-31-71ae5125b3",
+  "p2-fr-be-ordinal-871-69868c4638",
+  "p2-fr-cardinal-480000000-3f4d0b59c1",
+  "p2-fr-ch-cardinal-70-5ef18ffaf1",
+  "p2-fr-ch-cardinal-80-1759255894",
+  "p2-fr-ch-cardinal-90-36d76cbe2f",
+  "p2-fr-digits-118-acbb92cf4a",
+  "p2-fr-ordinal-101-b61affdba2",
+  "p2-fr-ordinal-2209-f3fa1b542a",
+  "p2-fr-ordinal-3-ff88818e0a",
+  "p2-fr-ordinal-54-4b2b968d0b",
+  "p2-fr-ordinal-76-864f7a4c3b",
+  "p2-fr-ordinal-77-7b2798f9dd",
+  "p2-fr-ordinal-84-0919c66f12",
+  "p2-fr-ordinal-9-1b9ce05982",
+  "p2-fr-ordinal-99-103e9958c3",
+  "p2-fr-ordinal-num-1-a1bebea0f2",
+  "p2-fr-ordinal-num-5-0ff40ebf35",
+]
 
 [locales.it]
 status = "stable"
-required_files = ["decimal-localization.toml"]
-required_ids = ["it-decimal-1-20", "it-ch-decimal-1-20", "it-decimal-0-10"]
+required_files = ["decimal-localization.toml", "currency.toml", "forms.toml"]
+required_ids = [
+  "it-ch-decimal-1-20",
+  "it-decimal-0-10",
+  "it-decimal-1-20",
+  "p2-it-cardinal-118-e541f55976",
+  "p2-it-cardinal-123-0fa363667f",
+  "p2-it-cardinal-23-3fb5bb8d5d",
+  "p2-it-cardinal-3163-700d11a7c9",
+  "p2-it-cardinal-813-4b3a8e71b8",
+  "p2-it-currency-1-50-047acb185c",
+  "p2-it-currency-1-50-370d9c133d",
+  "p2-it-currency-1-50-f62e558968",
+  "p2-it-digits-02118-74c41cf3fa",
+  "p2-it-digits-118-a8db31d22d",
+  "p2-it-digits-123-bb35b8c923",
+  "p2-it-ordinal-1001-9148be0458",
+  "p2-it-ordinal-408-c562ef49f4",
+  "p2-it-ordinal-50-00318dad2a",
+  "p2-it-ordinal-57-eba08a4cf1",
+  "p2-it-ordinal-7245-d78875fe85",
+]
 
 [locales.ja]
 status = "stable"
-required_files = ["decimal-localization.toml"]
-required_ids = ["ja-decimal-1-20"]
+required_files = ["decimal-localization.toml", "currency.toml", "forms.toml"]
+required_ids = ["ja-decimal-1-20", "p2-ja-currency-1-00-0c1839f922", "p2-ja-currency-negative-100-e1363c88c9", "p2-ja-year-2024-34a32ba60a"]
 
 [locales.zh]
 status = "stable"
@@ -140,10 +379,628 @@ required_ids = [
 
 [locales.de]
 status = "development"
-required_files = ["cardinal-agreement.toml"]
+required_files = ["cardinal-agreement.toml", "currency.toml", "decimal-localization.toml", "forms.toml"]
 required_ids = [
-  "de-one-masculine-nominative", "de-one-feminine-nominative", "de-one-neuter-nominative",
-  "de-one-masculine-accusative", "de-one-feminine-accusative", "de-one-neuter-accusative",
-  "de-one-masculine-dative", "de-one-feminine-dative", "de-one-neuter-dative",
-  "de-one-masculine-genitive", "de-one-feminine-genitive", "de-one-neuter-genitive"
+  "de-one-feminine-accusative",
+  "de-one-feminine-dative",
+  "de-one-feminine-genitive",
+  "de-one-feminine-nominative",
+  "de-one-masculine-accusative",
+  "de-one-masculine-dative",
+  "de-one-masculine-genitive",
+  "de-one-masculine-nominative",
+  "de-one-neuter-accusative",
+  "de-one-neuter-dative",
+  "de-one-neuter-genitive",
+  "de-one-neuter-nominative"
+]
+
+[locales.de.file_maturity]
+"currency.toml" = "stable"
+"decimal-localization.toml" = "stable"
+"forms.toml" = "stable"
+
+[locales.de.required_ids_by_file]
+"currency.toml" = [
+  "p2-de-currency-1341-01-3b5d471260",
+  "p2-de-currency-301-58-82ff53032b",
+  "p2-de-currency-1-01-0a0b7037d7",
+  "p2-de-currency-501-72-571b8c42a4",
+  "p2-de-currency-4216-01-db42da2478",
+  "p2-de-currency-negative-2-01-da163a6bb2",
+  "p2-de-currency-101-11-4d479f7ac9",
+  "p2-de-currency-21-21-f42e6d8163",
+  "p2-de-currency-6401-30-68e8ddd862",
+]
+"decimal-localization.toml" = ["p2-de-decimal-negative-0-10-45096a47de", "p2-de-decimal-1-20-2c8c0a6cd1"]
+"forms.toml" = [
+  "p2-de-ordinal-5319-bb90f1848d",
+  "p2-de-ordinal-8-ed44c0a239",
+  "p2-de-ordinal-999999-2c227ec338",
+  "p2-de-ordinal-3-1317b402bb",
+  "p2-de-year-2000-87dd73d297",
+  "p2-de-ordinal-2-a0b18b36f3",
+  "p2-de-ordinal-21-6d364a9690",
+  "p2-de-ordinal-119-a090c28ce1",
+  "p2-de-ordinal-13-f10beaa3e4",
+  "p2-de-ordinal-20-da58660da8",
+  "p2-de-ordinal-1-3b8d20da71",
+  "p2-de-ordinal-3-45dc27ff61",
+  "p2-de-ordinal-100-b4ce413790",
+  "p2-de-year-1999-7e3bdbbd3b",
+  "p2-de-ordinal-2-8420a46dbb",
+  "p2-de-ordinal-1000-daae402c33",
+  "p2-de-cardinal-301-8b5ddf950a",
+  "p2-de-ordinal-2-c298633257",
+  "p2-de-ordinal-11-90e65c30d3",
+  "p2-de-year-1828-c52be74481",
+  "p2-de-ordinal-1-0b3cdb3503",
+  "p2-de-ordinal-2-a6d002b194",
+  "p2-de-ordinal-1-855a6d4ad9",
+  "p2-de-digits-118-93500e2981",
+  "p2-de-cardinal-1000000000000-10bde45bf9",
+  "p2-de-ordinal-3-562c40073d",
+  "p2-de-cardinal-1-01a1bf6179",
+  "p2-de-ordinal-2-c4a94b76a9",
+  "p2-de-ordinal-100-24aac52645",
+  "p2-de-cardinal-1000000000001-6074c6318c",
+  "p2-de-ordinal-21-cbbd7b0c2e",
+  "p2-de-ordinal-3-6ede433ce2",
+  "p2-de-year-1100-ad59a24443",
+  "p2-de-ordinal-21-c1624d3ab0",
+  "p2-de-ordinal-19-b6bf92270a",
+  "p2-de-ordinal-2-8271692130",
+  "p2-de-ordinal-7-3783472622",
+  "p2-de-ordinal-5319-2942e68ce7",
+  "p2-de-year-1900-8d4700a871",
+  "p2-de-year-1099-d4070273ac",
+  "p2-de-ordinal-1-ec9ce4820d",
+  "p2-de-ordinal-119-840d651409",
+]
+
+[locales.am]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.am.file_maturity]
+"forms.toml" = "stable"
+
+[locales.am.required_ids_by_file]
+"forms.toml" = ["p2-am-decimal-negative-0-01-8c7a5557b8", "p2-am-ordinal-num-973-38eeaf553c"]
+
+[locales.ar]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.ar.file_maturity]
+"forms.toml" = "stable"
+
+[locales.ar.required_ids_by_file]
+"forms.toml" = [
+  "p2-ar-ordinal-num-973-0d292dce36",
+  "p2-ar-cardinal-1999-dd520ca583",
+  "p2-ar-cardinal-200000-50974fe16b",
+  "p2-ar-year-1999-653b9c8ef9",
+  "p2-ar-cardinal-2001-87d75fa987",
+  "p2-ar-cardinal-3000-2dd359ead6",
+  "p2-ar-cardinal-179409368-2bc06a93ef",
+]
+
+[locales.be]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.be.file_maturity]
+"forms.toml" = "stable"
+
+[locales.be.required_ids_by_file]
+"forms.toml" = ["p2-be-decimal-0-079-625efba9df", "p2-be-cardinal-2000000-011c47847d", "p2-be-decimal-1-20-160ee2191e", "p2-be-cardinal-21000000-5bd8d6e041", "p2-be-cardinal-21000-c1b7282eee"]
+
+[locales.bn]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.bn.file_maturity]
+"forms.toml" = "stable"
+
+[locales.bn.required_ids_by_file]
+"forms.toml" = ["p2-bn-cardinal-12345678-dfe310b94d", "p2-bn-ordinal-num-973-31fdcfd135", "p2-bn-cardinal-1002-5594e4750f"]
+
+[locales.ca]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.ca.file_maturity]
+"forms.toml" = "stable"
+
+[locales.ca.required_ids_by_file]
+"forms.toml" = ["p2-ca-cardinal-negative-1000-f0e027a3fb", "p2-ca-decimal-negative-1-5-5112d36a73", "p2-ca-cardinal-2000000-e6e0d697ca", "p2-ca-cardinal-negative-3-0705b614bb"]
+
+[locales.ce]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.ce.file_maturity]
+"forms.toml" = "stable"
+
+[locales.ce.required_ids_by_file]
+"forms.toml" = [
+  "p2-ce-cardinal-440000-a33dc1d5aa",
+  "p2-ce-cardinal-2000-6d3a1c82e5",
+  "p2-ce-decimal-12-50-da11e51885",
+  "p2-ce-cardinal-25000-fa6b8b8061",
+  "p2-ce-ordinal-num-973-db99be0412",
+  "p2-ce-decimal-negative-0-01-e0adfcf569",
+]
+
+[locales.cs]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.cs.file_maturity]
+"forms.toml" = "stable"
+
+[locales.cs.required_ids_by_file]
+"forms.toml" = ["p2-cs-cardinal-31000000-5ea44e32f3", "p2-cs-cardinal-1000000-1b43e41fda", "p2-cs-decimal-negative-0-75-bb596b5c2a", "p2-cs-decimal-1-20-2fffb9306b"]
+
+[locales.cy]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.cy.file_maturity]
+"forms.toml" = "stable"
+
+[locales.cy.required_ids_by_file]
+"forms.toml" = ["p2-cy-cardinal-4000-b9e279dc9b", "p2-cy-cardinal-3000-294932c610", "p2-cy-cardinal-2345-c64432d7ad", "p2-cy-cardinal-2000000-961d694b66"]
+
+[locales.da]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.da.file_maturity]
+"forms.toml" = "stable"
+
+[locales.da.required_ids_by_file]
+"forms.toml" = [
+  "p2-da-cardinal-1000-dedb26bf8d",
+  "p2-da-ordinal-num-973-cb7c2011e8",
+  "p2-da-cardinal-278482-af27a85f64",
+  "p2-da-cardinal-2000000-d3ce169119",
+  "p2-da-cardinal-1001-3e2bc45075",
+  "p2-da-cardinal-25000-086e5d8fcb",
+  "p2-da-cardinal-2034-30f5dc4a12",
+]
+
+[locales.fa]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.fa.file_maturity]
+"forms.toml" = "stable"
+
+[locales.fa.required_ids_by_file]
+"forms.toml" = ["p2-fa-cardinal-451278482-16ee96eb35", "p2-fa-cardinal-99876-4d6bea8af3"]
+
+[locales.he]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.he.file_maturity]
+"forms.toml" = "stable"
+
+[locales.he.required_ids_by_file]
+"forms.toml" = ["p2-he-cardinal-3000-b06ed6ee5d", "p2-he-cardinal-2001-97cfa34b53", "p2-he-cardinal-3000000-8948ccc24f"]
+
+[locales.hi]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.hi.file_maturity]
+"forms.toml" = "stable"
+
+[locales.hi.required_ids_by_file]
+"forms.toml" = [
+  "p2-hi-cardinal-1000-55bd54725b",
+  "p2-hi-cardinal-42-426aa08a56",
+  "p2-hi-cardinal-not-digitwise-76",
+  "p2-hi-cardinal-10000000-72aaf454dd",
+  "p2-hi-cardinal-100-c5b33461e3",
+  "p2-hi-cardinal-14-dea796ed86",
+  "p2-hi-cardinal-not-digitwise-472",
+  "p2-hi-cardinal-99-711b0a13c0",
+  "p2-hi-cardinal-292284101-f54cf7a28a",
+  "p2-hi-ordinal-num-973-8c5017d568",
+  "p2-hi-year-1635-0113123c4f",
+  "p2-hi-cardinal-19-64c37d4d9e",
+  "p2-hi-cardinal-1999-050bee2755",
+  "p2-hi-cardinal-100000-c5d4508fe0",
+]
+
+[locales.hu]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.hu.file_maturity]
+"forms.toml" = "stable"
+
+[locales.hu.required_ids_by_file]
+"forms.toml" = [
+  "p2-hu-cardinal-1002-950fac76dc",
+  "p2-hu-cardinal-2000-d4cb909fef",
+  "p2-hu-cardinal-2000000-c2023d9c1c",
+  "p2-hu-cardinal-2001-510f855f89",
+  "p2-hu-decimal-negative-0-75-e023e98841",
+  "p2-hu-decimal-0-067-5910d1dc15",
+  "p2-hu-decimal-1-20-f335b6e04c",
+  "p2-hu-cardinal-95193-65c8b775e1",
+]
+
+[locales.hy]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.hy.file_maturity]
+"forms.toml" = "stable"
+
+[locales.hy.required_ids_by_file]
+"forms.toml" = [
+  "p2-hy-cardinal-1000000-831822893d",
+  "p2-hy-cardinal-100-a944835b9f",
+  "p2-hy-cardinal-99-4f35f39b34",
+  "p2-hy-cardinal-123456-457bbc5648",
+  "p2-hy-cardinal-19-9bd3220eae",
+  "p2-hy-year-1450-225403739f",
+  "p2-hy-cardinal-not-digitwise-76",
+  "p2-hy-cardinal-1000-aab844d694",
+  "p2-hy-ordinal-num-973-c199d4793d",
+  "p2-hy-cardinal-42-bf5c025fbf",
+  "p2-hy-cardinal-999-bccc925883",
+  "p2-hy-cardinal-not-digitwise-472",
+  "p2-hy-cardinal-14-c96d699001",
+]
+
+[locales.id]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.id.file_maturity]
+"forms.toml" = "stable"
+
+[locales.id.required_ids_by_file]
+"forms.toml" = [
+  "p2-id-cardinal-1000000-12b01c0f61",
+  "p2-id-cardinal-123456789-60253f1bdc",
+  "p2-id-cardinal-693101356-0b8964c81d",
+  "p2-id-cardinal-21000-f54d5e4dba",
+  "p2-id-cardinal-negative-1000-b598d90158",
+  "p2-id-cardinal-1001-b75137b871",
+  "p2-id-year-1899-ce43f6eede",
+  "p2-id-cardinal-1001000-499e7f853e",
+  "p2-id-decimal-negative-2-5-a20dec69c5",
+  "p2-id-cardinal-1000-e82593daa6",
+  "p2-id-cardinal-1100-fd1438ca5d",
+  "p2-id-cardinal-1100000-93918741b1",
+  "p2-id-cardinal-1005-f8a506a437",
+  "p2-id-cardinal-2000-ee64d1ae1c",
+  "p2-id-cardinal-549001460-6f87e6abdf",
+]
+
+[locales.is]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.is.file_maturity]
+"forms.toml" = "stable"
+
+[locales.is.required_ids_by_file]
+"forms.toml" = ["p2-is-cardinal-21000-23af1830e3", "p2-is-cardinal-2001-fc99b07848", "p2-is-cardinal-3000-0e38474459", "p2-is-cardinal-2000000-af2b2f66a5"]
+
+[locales.kn]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.kn.file_maturity]
+"forms.toml" = "stable"
+
+[locales.kn.required_ids_by_file]
+"forms.toml" = [
+  "p2-kn-cardinal-1000-ddac3b7f39",
+  "p2-kn-year-1074-d03163ac30",
+  "p2-kn-cardinal-100001-52b9849cae",
+  "p2-kn-cardinal-1074-7fb8721e0c",
+  "p2-kn-cardinal-2001-e08a401d2c",
+  "p2-kn-ordinal-num-973-5e156171e8",
+]
+
+[locales.lt]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.lt.file_maturity]
+"forms.toml" = "stable"
+
+[locales.lt.required_ids_by_file]
+"forms.toml" = ["p2-lt-decimal-0-10-c616ce681e", "p2-lt-cardinal-21000-c31557cbd3", "p2-lt-cardinal-100000-78e133ac74"]
+
+[locales.lv]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.lv.file_maturity]
+"forms.toml" = "stable"
+
+[locales.lv.required_ids_by_file]
+"forms.toml" = ["p2-lv-cardinal-110-0c48f9410a", "p2-lv-cardinal-21000-9d4ee05850", "p2-lv-cardinal-101-073ced3d7e", "p2-lv-decimal-99-99-4e53a29596"]
+
+[locales.mn]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.mn.file_maturity]
+"forms.toml" = "stable"
+
+[locales.mn.required_ids_by_file]
+"forms.toml" = [
+  "p2-mn-cardinal-not-digitwise-76",
+  "p2-mn-cardinal-999999-67ecfc7fde",
+  "p2-mn-year-7845-1935985838",
+  "p2-mn-cardinal-42-ddc01e6555",
+  "p2-mn-cardinal-100000-3603bacd00",
+  "p2-mn-cardinal-14-25a0da76bf",
+  "p2-mn-cardinal-386897916-7e7fa2491b",
+  "p2-mn-ordinal-num-973-1a9ba214e0",
+  "p2-mn-cardinal-19-59afdfa906",
+  "p2-mn-cardinal-not-digitwise-472",
+  "p2-mn-year-2000-4cecc8baf7",
+  "p2-mn-cardinal-100-dac4e85fdc",
+  "p2-mn-cardinal-1234-e06ea7f4af",
+  "p2-mn-cardinal-99-6e60f797e4",
+  "p2-mn-cardinal-123456-dc119b723d",
+]
+
+[locales.nl]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.nl.file_maturity]
+"forms.toml" = "stable"
+
+[locales.nl.required_ids_by_file]
+"forms.toml" = ["p2-nl-ordinal-num-973-96c27574a4", "p2-nl-cardinal-2000000-5bb1b2e31a", "p2-nl-cardinal-451278482-01a1a58665"]
+
+[locales.no]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.no.file_maturity]
+"forms.toml" = "stable"
+
+[locales.no.required_ids_by_file]
+"forms.toml" = ["p2-no-cardinal-3001-98e9c3a292", "p2-no-cardinal-2000000-17a30bfbf0", "p2-no-cardinal-99876-60c7fac7e5"]
+
+[locales.ro]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.ro.file_maturity]
+"forms.toml" = "stable"
+
+[locales.ro.required_ids_by_file]
+"forms.toml" = ["p2-ro-cardinal-1000-f2219dbc8b", "p2-ro-cardinal-100000-74852eaaf1", "p2-ro-cardinal-21000-d7398d27f5", "p2-ro-cardinal-2000000-02974b5148", "p2-ro-ordinal-num-1-bb503d3bc0"]
+
+[locales.sk]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.sk.file_maturity]
+"forms.toml" = "stable"
+
+[locales.sk.required_ids_by_file]
+"forms.toml" = [
+  "p2-sk-cardinal-23000000-4f594ce27e",
+  "p2-sk-cardinal-3000-488df6cae1",
+  "p2-sk-decimal-9-99-6fc27a1a1e",
+  "p2-sk-cardinal-22000-ff83651681",
+  "p2-sk-cardinal-2000000-420542565f",
+  "p2-sk-decimal-1-10-52207ef455",
+]
+
+[locales.sl]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.sl.file_maturity]
+"forms.toml" = "stable"
+
+[locales.sl.required_ids_by_file]
+"forms.toml" = ["p2-sl-cardinal-101000-0d67cc2f40", "p2-sl-cardinal-2000000-fe70d12260", "p2-sl-cardinal-3000000-f1ac9c9802", "p2-sl-cardinal-2001-a931b78513"]
+
+[locales.sr]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.sr.file_maturity]
+"forms.toml" = "stable"
+
+[locales.sr.required_ids_by_file]
+"forms.toml" = ["p2-sr-cardinal-21000-cddb261471", "p2-sr-cardinal-101000000-f2082b15ee"]
+
+[locales.te]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.te.file_maturity]
+"forms.toml" = "stable"
+
+[locales.te.required_ids_by_file]
+"forms.toml" = ["p2-te-cardinal-10000000-9c903d3834", "p2-te-cardinal-3001-9aa05e9d08", "p2-te-ordinal-num-973-4ff4c9859c", "p2-te-cardinal-100001-d4cb6ce2b6"]
+
+[locales.tet]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.tet.file_maturity]
+"forms.toml" = "stable"
+
+[locales.tet.required_ids_by_file]
+"forms.toml" = ["p2-tet-cardinal-1005-b1ffa4b124", "p2-tet-cardinal-15001-57e3783756", "p2-tet-cardinal-5000-4f7676ab04", "p2-tet-ordinal-num-973-c0ee01596d", "p2-tet-cardinal-2000000-df95a56970"]
+
+[locales.tg]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.tg.file_maturity]
+"forms.toml" = "stable"
+
+[locales.tg.required_ids_by_file]
+"forms.toml" = ["p2-tg-cardinal-451278482-52e7b9e1f3", "p2-tg-cardinal-99876-b35e219f9d", "p2-tg-cardinal-8100-201352dc60", "p2-tg-ordinal-num-973-8907e5848f"]
+
+[locales.uk]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.uk.file_maturity]
+"forms.toml" = "stable"
+
+[locales.uk.required_ids_by_file]
+"forms.toml" = ["p2-uk-cardinal-2000000-acf1f3041e", "p2-uk-cardinal-101000000-69b202dff9", "p2-uk-cardinal-22000-c606f85e23"]
+
+[locales.tr]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.tr.file_maturity]
+"forms.toml" = "stable"
+
+[locales.tr.required_ids_by_file]
+"forms.toml" = ["p2-tr-ordinal-num-973-1e8bf1f2bd"]
+
+[locales.eo]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.eo.file_maturity]
+"forms.toml" = "stable"
+
+[locales.eo.required_ids_by_file]
+"forms.toml" = ["p2-eo-cardinal-2000000-c8f33191f1"]
+
+[locales.pl]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.pl.file_maturity]
+"forms.toml" = "stable"
+
+[locales.pl.required_ids_by_file]
+"forms.toml" = ["p2-pl-cardinal-2000000-ac99ccccc5"]
+
+[locales.az]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.az.file_maturity]
+"forms.toml" = "stable"
+
+[locales.az.required_ids_by_file]
+"forms.toml" = ["p2-az-ordinal-num-974-ad5e1580c0", "p2-az-cardinal-254658183-0742473d48"]
+
+[locales.vi]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.vi.file_maturity]
+"forms.toml" = "stable"
+
+[locales.vi.required_ids_by_file]
+"forms.toml" = ["p2-vi-cardinal-1050-474d674046", "p2-vi-cardinal-101-ee5679d0ad"]
+
+[locales.ko]
+status = "development"
+required_files = ["currency.toml", "forms.toml"]
+required_ids = []
+
+[locales.ko.file_maturity]
+"currency.toml" = "stable"
+"forms.toml" = "stable"
+
+[locales.ko.required_ids_by_file]
+"currency.toml" = ["p2-ko-currency-1-20-59e1055891", "p2-ko-currency-negative-99-00-1daad30f9a"]
+"forms.toml" = [
+  "p2-ko-cardinal-negative-400000000-b318509bad",
+  "p2-ko-year-2024-8399a51de4",
+  "p2-ko-ordinal-num-5455-2bd71d8a0a",
+  "p2-ko-ordinal-num-3-b5e2e5366b",
+  "p2-ko-cardinal-578990689-4c4c1c83ff",
+  "p2-ko-ordinal-3-f29a845e06",
+  "p2-ko-cardinal-negative-10000-fa9cdc5fdd",
+  "p2-ko-cardinal-104253995-06fc450119",
+]
+
+[locales.fi]
+status = "development"
+required_files = ["forms.toml"]
+required_ids = []
+
+[locales.fi.file_maturity]
+"forms.toml" = "stable"
+
+[locales.fi.required_ids_by_file]
+"forms.toml" = [
+  "p2-fi-cardinal-1000000-c1f8a1f27e",
+  "p2-fi-ordinal-2024-a680feb132",
+  "p2-fi-cardinal-31000000-eeefd38c8e",
+  "p2-fi-cardinal-1000-ba5214a118",
+  "p2-fi-cardinal-42-ce11cd0335",
+  "p2-fi-cardinal-2000000-875909ce9f",
+  "p2-fi-cardinal-2000-8803ceb674",
+  "p2-fi-cardinal-10000-67e32bdbb0",
+  "p2-fi-cardinal-1-9b271ab28c",
+  "p2-fi-ordinal-200-20e618038b",
+  "p2-fi-cardinal-100-af1d5390c8",
+  "p2-fi-cardinal-201-1bd03c1f5b",
+  "p2-fi-cardinal-9999-495f607402",
+  "p2-fi-cardinal-21-cdf194da8f",
+  "p2-fi-ordinal-1000-4fb37d8296",
+  "p2-fi-ordinal-88-3f522ba785",
+  "p2-fi-ordinal-9999-96fd24970d",
+  "p2-fi-cardinal-12-df92ec28a2",
+  "p2-fi-cardinal-386130945-17df41b9e9",
+  "p2-fi-ordinal-0-0ff5ad2f5f",
+  "p2-fi-ordinal-999-0ff126f40b",
 ]

@@ -8,7 +8,7 @@ from decimal import Decimal
 
 import pytest
 
-from numeralform import render, render_currency
+from numeralform import render_currency
 from numeralform.compat import num2words
 
 
@@ -121,17 +121,7 @@ def test_english_regional_canonical_dialects_do_not_change_compatibility():
 
 
 def test_indian_english_uses_lakh_and_crore():
-    assert render(100_000, locale="en-IN") == "one lakh"
-    assert render(10_000_000, locale="en-IN") == "one crore"
     assert num2words(100_000, lang="en-IN") == "one lakh"
-
-
-def test_belgian_and_swiss_french_have_regional_tens():
-    assert render(70, locale="fr-BE") == "septante"
-    assert render(90, locale="fr-BE") == "nonante"
-    assert render(70, locale="fr-CH") == "septante"
-    assert render(80, locale="fr-CH") == "huitante"
-    assert render(90, locale="fr-CH") == "nonante"
 
 
 def test_float_decimal_and_scientific_string_inputs():
@@ -221,7 +211,4 @@ def test_pinned_compatibility_regression_fixtures():
 
 
 def test_canonical_decimal_localization_does_not_change_compatibility() -> None:
-    assert render(Decimal("1.20"), locale="de", form="decimal") == (
-        "eins Komma zwei null"
-    )
     assert "point" in num2words(Decimal("1.20"), lang="de")

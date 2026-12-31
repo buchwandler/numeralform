@@ -1,0 +1,30 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-nl-cardinal-2000000-5bb1b2e31a"
+operation = "numeral"
+input_kind = "integer"
+locale = "nl"
+form = "cardinal"
+input = "2000000"
+outputs = ["twee miljoen"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row17"
+
+[[test]]
+id = "p2-nl-cardinal-451278482-01a1a58665"
+operation = "numeral"
+input_kind = "integer"
+locale = "nl"
+form = "cardinal"
+input = "451278482"
+outputs = ["vierhonderdeenenvijftig miljoen tweehonderdachtenzeventigduizendvierhonderdtweeëntachtig"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row18"
+[[test]]
+id = "p2-nl-ordinal-num-973-96c27574a4"
+operation = "numeral"
+input_kind = "integer"
+locale = "nl"
+form = "ordinal_num"
+input = "973"
+outputs = ["973e"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row11"

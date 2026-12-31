@@ -44,7 +44,7 @@ def test_cli_main_covers_rendering_modes(capsys):
     assert capsys.readouterr().out
 
 
-def test_cli_german_ordinal_gender(capsys):
+def test_cli_german_ordinal_gender(capsys, conformance_expected_outputs):
     assert (
         main(
             [
@@ -59,10 +59,14 @@ def test_cli_german_ordinal_gender(capsys):
         )
         == 0
     )
-    assert capsys.readouterr().out == "zweiter\n"
+    assert capsys.readouterr().out == (
+        f"{conformance_expected_outputs['p2-de-ordinal-2-8420a46dbb'][0]}\n"
+    )
 
 
-def test_cli_german_attributive_cardinal_agreement(capsys):
+def test_cli_german_attributive_cardinal_agreement(
+    capsys, conformance_expected_outputs
+):
     assert (
         main(
             [
@@ -81,7 +85,9 @@ def test_cli_german_attributive_cardinal_agreement(capsys):
         )
         == 0
     )
-    assert capsys.readouterr().out == "einer\n"
+    assert capsys.readouterr().out == (
+        f"{conformance_expected_outputs['de-one-feminine-dative'][0]}\n"
+    )
 
 
 def test_generic_baseline_renderer_preserves_typed_values():
@@ -369,9 +375,9 @@ def test_finnish_inflection_table_paths():
         assert FinnishRenderer._inflect("sata", case, True)
 
 
-def test_public_request_and_registry_error_paths():
+def test_public_request_and_registry_error_paths(conformance_expected_outputs):
     request = NumeralRequest(1, "en")
-    assert render_request(request) == "one"
+    assert render_request(request) == conformance_expected_outputs["en-baseline-1"][0]
     with pytest.raises(Exception):
         realize(request, locale="en")
     with pytest.raises(Exception):

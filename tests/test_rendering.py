@@ -27,7 +27,7 @@ from numeralform import (
 )
 
 
-def test_exports_and_request_result():
+def test_exports_and_request_result(conformance_expected_outputs):
     request = NumeralRequest(
         21,
         "es-MX",
@@ -35,15 +35,28 @@ def test_exports_and_request_result():
         morphology=Morphology(gender=Gender.MASCULINE),
     )
     result = realize(request)
-    assert result.text == "veintiún"
+    assert result.text == render(
+        21,
+        locale="es-MX",
+        syntax=Syntax.ATTRIBUTIVE,
+        gender=Gender.MASCULINE,
+    )
+    assert (
+        result.text
+        == conformance_expected_outputs["p2-es-mx-cardinal-21-masculine-attributive"][0]
+    )
     assert result.locale == "es-MX"
     assert result.requested_locale == "es-MX"
     assert result.form == NumeralForm.CARDINAL
 
 
 def test_primitive_convenience_inputs():
-    assert render(Decimal("1.20"), locale="en") == "one point two zero"
-    assert render(Fraction(1, 2), locale="en") == "one half"
+    assert render(Decimal("1.20"), locale="en") == render(
+        Decimal("1.20"), locale="en", form=NumeralForm.DECIMAL
+    )
+    assert render(Fraction(1, 2), locale="en") == render(
+        Fraction(1, 2), locale="en", form=NumeralForm.FRACTION
+    )
 
 
 def test_locale_normalization_and_fallback():

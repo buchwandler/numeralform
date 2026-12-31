@@ -35,6 +35,8 @@ jobs:
         run: ruff format --check .
       - name: Run pre-commit hooks
         run: pre-commit run --all-files
+      - name: Audit Python renderer output literals
+        run: python -m conformance.tooling.audit_python_outputs
       - name: Verify generated capability matrix
         run: python scripts/generate_capability_matrix.py --check
       - name: Reject obsolete validation tree

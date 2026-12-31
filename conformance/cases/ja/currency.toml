@@ -1,0 +1,21 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-ja-currency-1-00-0c1839f922"
+operation = "currency"
+input_kind = "decimal"
+locale = "ja"
+input = "1.00"
+currency = "JPY"
+outputs = ["一円"]
+note = "tests/test_regressions.py::test_audited_currency_sign_gender_regional_and_attachment_fixes:576:row1"
+
+[[test]]
+id = "p2-ja-currency-negative-100-e1363c88c9"
+operation = "currency"
+input_kind = "integer"
+locale = "ja"
+input = "-100"
+currency = "JPY"
+outputs = ["マイナス百円"]
+note = "tests/test_regressions.py::test_01_todo_runtime_examples:536:row1"

@@ -1,0 +1,70 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-ar-cardinal-3000-2dd359ead6"
+operation = "numeral"
+input_kind = "integer"
+locale = "ar"
+form = "cardinal"
+input = "3000"
+outputs = ["ثلاثة آلاف"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row1"
+
+[[test]]
+id = "p2-ar-cardinal-2001-87d75fa987"
+operation = "numeral"
+input_kind = "integer"
+locale = "ar"
+form = "cardinal"
+input = "2001"
+outputs = ["ألفان و واحد"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row2"
+
+[[test]]
+id = "p2-ar-cardinal-1999-dd520ca583"
+operation = "numeral"
+input_kind = "integer"
+locale = "ar"
+form = "cardinal"
+input = "1999"
+outputs = ["ألف و تسعمائة و تسعة و تسعون"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row3"
+
+[[test]]
+id = "p2-ar-cardinal-179409368-2bc06a93ef"
+operation = "numeral"
+input_kind = "integer"
+locale = "ar"
+form = "cardinal"
+input = "179409368"
+outputs = ["مائة و تسعة و سبعون مليوناً و أربعمائة و تسعة ألفاً و ثلاثمائة و ثمانية و ستون"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row4"
+
+[[test]]
+id = "p2-ar-cardinal-200000-50974fe16b"
+operation = "numeral"
+input_kind = "integer"
+locale = "ar"
+form = "cardinal"
+input = "200000"
+outputs = ["مئتا ألف"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row5"
+
+[[test]]
+id = "p2-ar-year-1999-653b9c8ef9"
+operation = "numeral"
+input_kind = "integer"
+locale = "ar"
+form = "year"
+input = "1999"
+outputs = ["ألف و تسعمائة و تسعة و تسعون"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_years_follow_cardinal_composition:297:row1"
+[[test]]
+id = "p2-ar-ordinal-num-973-0d292dce36"
+operation = "numeral"
+input_kind = "integer"
+locale = "ar"
+form = "ordinal_num"
+input = "973"
+outputs = ["973."]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row2"

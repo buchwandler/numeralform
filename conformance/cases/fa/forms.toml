@@ -1,0 +1,21 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-fa-cardinal-99876-4d6bea8af3"
+operation = "numeral"
+input_kind = "integer"
+locale = "fa"
+form = "cardinal"
+input = "99876"
+outputs = ["نود و نه هزار و هشتصد و هفتاد و شش"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row19"
+
+[[test]]
+id = "p2-fa-cardinal-451278482-16ee96eb35"
+operation = "numeral"
+input_kind = "integer"
+locale = "fa"
+form = "cardinal"
+input = "451278482"
+outputs = ["چهارصد و پنجاه و یک میلیون و دویست و هفتاد و هشت هزار و چهارصد و هشتاد و دو"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row20"

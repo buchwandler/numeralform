@@ -1,0 +1,31 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-no-cardinal-3001-98e9c3a292"
+operation = "numeral"
+input_kind = "integer"
+locale = "no"
+form = "cardinal"
+input = "3001"
+outputs = ["tre tusen og en"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row7"
+
+[[test]]
+id = "p2-no-cardinal-99876-60c7fac7e5"
+operation = "numeral"
+input_kind = "integer"
+locale = "no"
+form = "cardinal"
+input = "99876"
+outputs = ["nittini tusen åtte hundre og syttiseks"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row8"
+
+[[test]]
+id = "p2-no-cardinal-2000000-17a30bfbf0"
+operation = "numeral"
+input_kind = "integer"
+locale = "no"
+form = "cardinal"
+input = "2000000"
+outputs = ["to million"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row9"

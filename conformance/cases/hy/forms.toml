@@ -1,0 +1,134 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-hy-cardinal-14-c96d699001"
+operation = "numeral"
+input_kind = "integer"
+locale = "hy"
+form = "cardinal"
+input = "14"
+outputs = ["տասնչորս"]
+output_predicates = [{ kind = "not_equals", value = "մեկ չորս" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row11; tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:hy:14"
+
+[[test]]
+id = "p2-hy-cardinal-19-9bd3220eae"
+operation = "numeral"
+input_kind = "integer"
+locale = "hy"
+form = "cardinal"
+input = "19"
+outputs = ["տասնինը"]
+output_predicates = [{ kind = "not_equals", value = "մեկ ինը" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row12; tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:hy:19"
+
+[[test]]
+id = "p2-hy-cardinal-42-bf5c025fbf"
+operation = "numeral"
+input_kind = "integer"
+locale = "hy"
+form = "cardinal"
+input = "42"
+outputs = ["քառասուներկու"]
+output_predicates = [{ kind = "not_equals", value = "չորս երկու" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row13; tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:hy:42"
+
+[[test]]
+id = "p2-hy-cardinal-99-4f35f39b34"
+operation = "numeral"
+input_kind = "integer"
+locale = "hy"
+form = "cardinal"
+input = "99"
+outputs = ["իննսուն ինը"]
+output_predicates = [{ kind = "not_equals", value = "ինը ինը" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row14; tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:hy:99"
+
+[[test]]
+id = "p2-hy-cardinal-100-a944835b9f"
+operation = "numeral"
+input_kind = "integer"
+locale = "hy"
+form = "cardinal"
+input = "100"
+outputs = ["հարյուր"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row15"
+
+[[test]]
+id = "p2-hy-cardinal-1000-aab844d694"
+operation = "numeral"
+input_kind = "integer"
+locale = "hy"
+form = "cardinal"
+input = "1000"
+outputs = ["հազար"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row16"
+
+[[test]]
+id = "p2-hy-cardinal-1000000-831822893d"
+operation = "numeral"
+input_kind = "integer"
+locale = "hy"
+form = "cardinal"
+input = "1000000"
+outputs = ["մեկ միլիոն"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row17"
+
+[[test]]
+id = "p2-hy-cardinal-999-bccc925883"
+operation = "numeral"
+input_kind = "integer"
+locale = "hy"
+form = "cardinal"
+input = "999"
+outputs = ["ինը հարյուր իննսուն ինը"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row18"
+
+[[test]]
+id = "p2-hy-cardinal-123456-457bbc5648"
+operation = "numeral"
+input_kind = "integer"
+locale = "hy"
+form = "cardinal"
+input = "123456"
+outputs = ["հարյուր քսաներեք հազար չորս հարյուր հիսունվեց"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row19"
+
+[[test]]
+id = "p2-hy-year-1450-225403739f"
+operation = "numeral"
+input_kind = "integer"
+locale = "hy"
+form = "year"
+input = "1450"
+outputs = ["հազար չորս հարյուր հիսուն թվական"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_years:153:row2"
+
+[[test]]
+id = "p2-hy-cardinal-not-digitwise-76"
+operation = "numeral"
+input_kind = "integer"
+locale = "hy"
+form = "cardinal"
+input = "76"
+output_predicates = [{ kind = "not_equals", value = "յոթ վեց" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:hy:76"
+
+[[test]]
+id = "p2-hy-cardinal-not-digitwise-472"
+operation = "numeral"
+input_kind = "integer"
+locale = "hy"
+form = "cardinal"
+input = "472"
+output_predicates = [{ kind = "not_equals", value = "չորս յոթ երկու" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:hy:472"
+[[test]]
+id = "p2-hy-ordinal-num-973-c199d4793d"
+operation = "numeral"
+input_kind = "integer"
+locale = "hy"
+form = "ordinal_num"
+input = "973"
+outputs = ["973-րդ"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row8"

@@ -1,0 +1,31 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-lt-cardinal-21000-c31557cbd3"
+operation = "numeral"
+input_kind = "integer"
+locale = "lt"
+form = "cardinal"
+input = "21000"
+outputs = ["dvidešimt vienas tūkstantis"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row16"
+
+[[test]]
+id = "p2-lt-cardinal-100000-78e133ac74"
+operation = "numeral"
+input_kind = "integer"
+locale = "lt"
+form = "cardinal"
+input = "100000"
+outputs = ["vienas šimtas tūkstančių"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row17"
+
+[[test]]
+id = "p2-lt-decimal-0-10-c616ce681e"
+operation = "numeral"
+input_kind = "decimal"
+locale = "lt"
+form = "decimal"
+input = "0.10"
+outputs = ["nulis kablelis dešimt"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_decimals:293:row9"

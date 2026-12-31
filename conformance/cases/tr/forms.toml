@@ -1,0 +1,11 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-tr-ordinal-num-973-1e8bf1f2bd"
+operation = "numeral"
+input_kind = "integer"
+locale = "tr"
+form = "ordinal_num"
+input = "973"
+outputs = ["973üncü"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row16"

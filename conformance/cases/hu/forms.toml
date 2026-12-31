@@ -1,0 +1,81 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-hu-cardinal-2000-d4cb909fef"
+operation = "numeral"
+input_kind = "integer"
+locale = "hu"
+form = "cardinal"
+input = "2000"
+outputs = ["kétezer"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row46"
+
+[[test]]
+id = "p2-hu-cardinal-2001-510f855f89"
+operation = "numeral"
+input_kind = "integer"
+locale = "hu"
+form = "cardinal"
+input = "2001"
+outputs = ["kétezer-egy"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row47"
+
+[[test]]
+id = "p2-hu-cardinal-95193-65c8b775e1"
+operation = "numeral"
+input_kind = "integer"
+locale = "hu"
+form = "cardinal"
+input = "95193"
+outputs = ["kilencvenötezer-százkilencvenhárom"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row48"
+
+[[test]]
+id = "p2-hu-cardinal-2000000-c2023d9c1c"
+operation = "numeral"
+input_kind = "integer"
+locale = "hu"
+form = "cardinal"
+input = "2000000"
+outputs = ["kétmillió"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row49"
+
+[[test]]
+id = "p2-hu-cardinal-1002-950fac76dc"
+operation = "numeral"
+input_kind = "integer"
+locale = "hu"
+form = "cardinal"
+input = "1002"
+outputs = ["ezerkét"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row50"
+
+[[test]]
+id = "p2-hu-decimal-1-20-f335b6e04c"
+operation = "numeral"
+input_kind = "decimal"
+locale = "hu"
+form = "decimal"
+input = "1.20"
+outputs = ["egy egész húsz század"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_decimals:293:row1"
+
+[[test]]
+id = "p2-hu-decimal-negative-0-75-e023e98841"
+operation = "numeral"
+input_kind = "decimal"
+locale = "hu"
+form = "decimal"
+input = "-0.75"
+outputs = ["mínusz nulla egész hetvenöt század"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_decimals:293:row2"
+
+[[test]]
+id = "p2-hu-decimal-0-067-5910d1dc15"
+operation = "numeral"
+input_kind = "decimal"
+locale = "hu"
+form = "decimal"
+input = "0.067"
+outputs = ["nulla egész hatvanhét ezred"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_decimals:293:row3"

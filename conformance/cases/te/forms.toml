@@ -1,0 +1,40 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-te-cardinal-3001-9aa05e9d08"
+operation = "numeral"
+input_kind = "integer"
+locale = "te"
+form = "cardinal"
+input = "3001"
+outputs = ["మూడు వేయిల ఒకటి"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row36"
+
+[[test]]
+id = "p2-te-cardinal-100001-d4cb6ce2b6"
+operation = "numeral"
+input_kind = "integer"
+locale = "te"
+form = "cardinal"
+input = "100001"
+outputs = ["ఒకటి లక్షల ఒకటి"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row37"
+
+[[test]]
+id = "p2-te-cardinal-10000000-9c903d3834"
+operation = "numeral"
+input_kind = "integer"
+locale = "te"
+form = "cardinal"
+input = "10000000"
+outputs = ["ఒకటి కోట్ల"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row38"
+[[test]]
+id = "p2-te-ordinal-num-973-4ff4c9859c"
+operation = "numeral"
+input_kind = "integer"
+locale = "te"
+form = "ordinal_num"
+input = "973"
+outputs = ["973వ"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row13"

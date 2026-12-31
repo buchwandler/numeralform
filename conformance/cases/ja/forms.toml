@@ -1,0 +1,11 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-ja-year-2024-34a32ba60a"
+operation = "numeral"
+input_kind = "integer"
+locale = "ja"
+form = "year"
+input = "2024"
+outputs = ["二千二十四年"]
+note = "tests/test_regressions.py::test_canonical_year_policies:449:row1"

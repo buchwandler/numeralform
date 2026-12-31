@@ -1,0 +1,41 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-is-cardinal-3000-0e38474459"
+operation = "numeral"
+input_kind = "integer"
+locale = "is"
+form = "cardinal"
+input = "3000"
+outputs = ["þrjú þúsund"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row32"
+
+[[test]]
+id = "p2-is-cardinal-21000-23af1830e3"
+operation = "numeral"
+input_kind = "integer"
+locale = "is"
+form = "cardinal"
+input = "21000"
+outputs = ["tuttugu og eitt þúsund"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row33"
+
+[[test]]
+id = "p2-is-cardinal-2001-fc99b07848"
+operation = "numeral"
+input_kind = "integer"
+locale = "is"
+form = "cardinal"
+input = "2001"
+outputs = ["tvö þúsund og einn"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row34"
+
+[[test]]
+id = "p2-is-cardinal-2000000-af2b2f66a5"
+operation = "numeral"
+input_kind = "integer"
+locale = "is"
+form = "cardinal"
+input = "2000000"
+outputs = ["tvær milljónir"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row35"

@@ -8,7 +8,7 @@ from pathlib import Path
 import pytest
 
 from conformance.tooling import python_adapter
-from conformance.tooling.loader import CorpusValidationError, load_records
+from conformance.tooling.loader import load_records
 from conformance.tooling.python_adapter import assert_conformant, decode_value, execute
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -110,12 +110,14 @@ def test_loader_defaults_to_stable_and_development_is_explicit() -> None:
     stable = load_records()
     all_cases = load_records(include_development=True)
     german = load_records(locales={"de"}, include_development=True)
-    assert len(stable) == 257
+    assert len(stable) == 657
     assert {record.status for record in stable} == {"stable"}
-    assert len(all_cases) == 269
-    assert len(german) == 12
-    with pytest.raises(CorpusValidationError, match="no executable"):
-        load_records(locales={"de"})
+    assert len(all_cases) == 669
+    assert len(german) == 65
+    german_stable = load_records(locales={"de"})
+    assert len(german_stable) == 53
+    assert {record.status for record in german_stable} == {"stable"}
+    assert sum(record.status == "development" for record in german) == 12
 
 
 def test_empty_pytest_selection_is_a_collection_error() -> None:
@@ -136,3 +138,43 @@ def test_empty_pytest_selection_is_a_collection_error() -> None:
     )
     assert result.returncode != 0
     assert "no cases selected" in result.stdout + result.stderr
+
+
+def test_output_predicates_preserve_each_original_comparison() -> None:
+    record = {
+        "id": "predicate-case",
+        "output_predicates": (
+            {"kind": "prefix", "value": "eine"},
+            {"kind": "suffix", "value": "café"},
+            {"kind": "contains", "value": "schöne Frau"},
+            {"kind": "not_contains", "value": "Mann"},
+            {"kind": "not_equals", "value": "Frau"},
+            {"kind": "nfc"},
+        ),
+    }
+    assert_conformant(record, "eine schöne Frau café")
+
+    with pytest.raises(AssertionError, match="output predicate not_contains"):
+        assert_conformant(
+            {
+                "id": "predicate-case",
+                "output_predicates": ({"kind": "not_contains", "value": "Frau"},),
+            },
+            "eine Frau",
+        )
+    with pytest.raises(AssertionError, match="output predicate NFC"):
+        assert_conformant(
+            {"id": "nfc-case", "output_predicates": ({"kind": "nfc"},)},
+            "cafe\u0301",
+        )
+
+
+def test_exact_outputs_and_predicates_are_combined() -> None:
+    record = {
+        "id": "combined-case",
+        "outputs": ("one dollar",),
+        "output_predicates": ({"kind": "contains", "value": "dollar"},),
+    }
+    assert_conformant(record, "one dollar")
+    with pytest.raises(AssertionError, match="expected alternatives"):
+        assert_conformant(record, "two dollars")
