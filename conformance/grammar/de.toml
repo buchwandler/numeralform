@@ -1,0 +1,15 @@
+locale = "de"
+scope = "partial"
+
+[[profile]]
+form = "cardinal"
+syntax = "attributive"
+gender = ["masculine", "feminine", "neuter"]
+case = ["nominative", "accusative", "dative", "genitive"]
+required = ["gender", "case"]
+exhaustive = true
+
+[profile.domain]
+minimum = 1
+maximum = 1
+allow_negative = false

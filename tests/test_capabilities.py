@@ -31,11 +31,17 @@ def test_supported_locales_have_executable_profiles(locale):
         if isinstance(value, int) and value < minimum:
             value = minimum
         syntax = next(iter(profile.syntaxes))
+        morphology = {}
+        if profile.genders:
+            morphology["gender"] = next(iter(profile.genders))
+        if profile.cases:
+            morphology["case"] = next(iter(profile.cases))
         assert supports(
             locale,
             form=profile.form,
             syntax=syntax,
             value=value,
+            morphology=morphology,
         )
 
 

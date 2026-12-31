@@ -1,0 +1,149 @@
+schema_version = 1
+
+[locales.en]
+status = "stable"
+required_files = ["regional.toml", "currency-regional.toml", "baseline.toml", "forms.toml", "digits-decimals.toml"]
+required_ids = [
+  "en-baseline-0", "en-baseline-1", "en-baseline-2", "en-baseline-10", "en-baseline-11",
+  "en-baseline-19", "en-baseline-20", "en-baseline-21", "en-baseline-42", "en-baseline-99",
+  "en-baseline-100", "en-baseline-101", "en-baseline-115", "en-baseline-199", "en-baseline-200",
+  "en-baseline-999", "en-baseline-1000", "en-baseline-1001", "en-baseline-2024", "en-baseline-1000000",
+  "en-baseline-negative-42", "en-form-ordinal-42", "en-form-year-42", "en-form-fraction-2-3",
+  "en-form-style-british-and-105", "en-digits-0042", "en-decimal-1-200"
+]
+
+[locales.es]
+status = "stable"
+required_files = ["baseline.toml", "digits.toml", "ordinal-boundaries.toml"]
+required_ids = [
+  "es-baseline-42", "es-baseline-100", "es-baseline-101", "es-baseline-1000", "es-baseline-21",
+  "es-baseline-21-masculine-attributive", "es-baseline-21-feminine-attributive",
+  "es-baseline-31-masculine-attributive", "es-baseline-1-feminine-attributive",
+  "es-digits-0042", "es-ordinal-20"
+]
+
+[locales.pt]
+status = "stable"
+required_files = ["tens-boundaries.toml", "decimal-localization.toml"]
+required_ids = [
+  "pt-br-tens-70", "pt-pt-tens-70", "pt-br-tens-79", "pt-pt-tens-79",
+  "pt-br-tens-80", "pt-pt-tens-80", "pt-br-tens-89", "pt-pt-tens-89",
+  "pt-br-tens-90", "pt-pt-tens-90", "pt-br-tens-99", "pt-pt-tens-99",
+  "pt-decimal-1-20", "pt-br-decimal-1-20", "pt-decimal-negative-1-20"
+]
+
+[locales.sv]
+status = "stable"
+required_files = ["ordinal-teens.toml", "decimal-localization.toml"]
+required_ids = [
+  "sv-ordinal-10", "sv-ordinal-11", "sv-ordinal-12", "sv-ordinal-13", "sv-ordinal-14",
+  "sv-ordinal-15", "sv-ordinal-16", "sv-ordinal-17", "sv-ordinal-18", "sv-ordinal-19",
+  "sv-decimal-1-20"
+]
+
+[locales.ru]
+status = "stable"
+required_files = ["cardinal-gender.toml", "decimal-morphology.toml"]
+required_ids = [
+  "ru-cardinal-one-default", "ru-cardinal-one-feminine", "ru-cardinal-one-neuter",
+  "ru-cardinal-two-feminine", "ru-cardinal-21-feminine", "ru-cardinal-22-feminine",
+  "ru-cardinal-1000-default", "ru-decimal-negative-1-20", "ru-cardinal-genitive-2", "ru-ordinal-29"
+]
+
+[locales.bg]
+status = "stable"
+required_files = ["count-words.toml"]
+required_ids = ["bg-count-1", "bg-count-2", "bg-count-3", "bg-count-4", "bg-count-5", "bg-count-6", "bg-count-7", "bg-count-8", "bg-count-9", "bg-count-10"]
+
+[locales.el]
+status = "stable"
+required_files = ["count-words.toml"]
+required_ids = ["el-count-1", "el-count-2", "el-count-3", "el-count-4", "el-count-5", "el-count-6", "el-count-7", "el-count-8", "el-count-9", "el-count-10"]
+
+[locales.et]
+status = "stable"
+required_files = ["count-words.toml"]
+required_ids = ["et-count-1", "et-count-2", "et-count-3", "et-count-4", "et-count-5", "et-count-6", "et-count-7", "et-count-8", "et-count-9", "et-count-10"]
+
+[locales.eu]
+status = "stable"
+required_files = ["count-words.toml"]
+required_ids = ["eu-count-1", "eu-count-2", "eu-count-3", "eu-count-4", "eu-count-5", "eu-count-6", "eu-count-7", "eu-count-8", "eu-count-9", "eu-count-10"]
+
+[locales.ka]
+status = "stable"
+required_files = ["count-words.toml"]
+required_ids = ["ka-count-1", "ka-count-2", "ka-count-3", "ka-count-4", "ka-count-5", "ka-count-6", "ka-count-7", "ka-count-8", "ka-count-9", "ka-count-10"]
+
+[locales.ku]
+status = "stable"
+required_files = ["count-words.toml"]
+required_ids = ["ku-count-1", "ku-count-2", "ku-count-3", "ku-count-4", "ku-count-5", "ku-count-6", "ku-count-7", "ku-count-8", "ku-count-9", "ku-count-10"]
+
+[locales.lb]
+status = "stable"
+required_files = ["count-words.toml"]
+required_ids = ["lb-count-1", "lb-count-2", "lb-count-3", "lb-count-4", "lb-count-5", "lb-count-6", "lb-count-7", "lb-count-8", "lb-count-9", "lb-count-10"]
+
+[locales.ml]
+status = "stable"
+required_files = ["count-words.toml"]
+required_ids = ["ml-count-1", "ml-count-2", "ml-count-3", "ml-count-4", "ml-count-5", "ml-count-6", "ml-count-7", "ml-count-8", "ml-count-9", "ml-count-10"]
+
+[locales.mr]
+status = "stable"
+required_files = ["count-words.toml"]
+required_ids = ["mr-count-1", "mr-count-2", "mr-count-3", "mr-count-4", "mr-count-5", "mr-count-6", "mr-count-7", "mr-count-8", "mr-count-9", "mr-count-10"]
+
+[locales.ne]
+status = "stable"
+required_files = ["count-words.toml"]
+required_ids = ["ne-count-1", "ne-count-2", "ne-count-3", "ne-count-4", "ne-count-5", "ne-count-6", "ne-count-7", "ne-count-8", "ne-count-9", "ne-count-10"]
+
+[locales.sq]
+status = "stable"
+required_files = ["count-words.toml"]
+required_ids = ["sq-count-1", "sq-count-2", "sq-count-3", "sq-count-4", "sq-count-5", "sq-count-6", "sq-count-7", "sq-count-8", "sq-count-9", "sq-count-10"]
+
+[locales.sw]
+status = "stable"
+required_files = ["count-words.toml"]
+required_ids = ["sw-count-1", "sw-count-2", "sw-count-3", "sw-count-4", "sw-count-5", "sw-count-6", "sw-count-7", "sw-count-8", "sw-count-9", "sw-count-10"]
+
+[locales.ur]
+status = "stable"
+required_files = ["count-words.toml"]
+required_ids = ["ur-count-1", "ur-count-2", "ur-count-3", "ur-count-4", "ur-count-5", "ur-count-6", "ur-count-7", "ur-count-8", "ur-count-9", "ur-count-10"]
+
+[locales.fr]
+status = "stable"
+required_files = ["decimal-localization.toml"]
+required_ids = ["fr-decimal-1-20", "fr-be-decimal-1-20", "fr-decimal-negative-0-001"]
+
+[locales.it]
+status = "stable"
+required_files = ["decimal-localization.toml"]
+required_ids = ["it-decimal-1-20", "it-ch-decimal-1-20", "it-decimal-0-10"]
+
+[locales.ja]
+status = "stable"
+required_files = ["decimal-localization.toml"]
+required_ids = ["ja-decimal-1-20"]
+
+[locales.zh]
+status = "stable"
+required_files = ["decimal-and-year-regional.toml", "ordinal-leakage.toml"]
+required_ids = [
+  "zh-decimal-1-20", "zh-cn-cardinal-10005", "zh-hk-cardinal-10005",
+  "zh-cn-year-415", "zh-hk-year-415", "zh-tw-year-415", "zh-ordinal-1001"
+]
+
+[locales.de]
+status = "development"
+required_files = ["cardinal-agreement.toml"]
+required_ids = [
+  "de-one-masculine-nominative", "de-one-feminine-nominative", "de-one-neuter-nominative",
+  "de-one-masculine-accusative", "de-one-feminine-accusative", "de-one-neuter-accusative",
+  "de-one-masculine-dative", "de-one-feminine-dative", "de-one-neuter-dative",
+  "de-one-masculine-genitive", "de-one-feminine-genitive", "de-one-neuter-genitive"
+]

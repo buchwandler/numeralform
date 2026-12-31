@@ -1,0 +1,132 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "en"
+input_kind = "integer"
+form = "cardinal"
+
+[[test]]
+id = "en-baseline-0"
+input = "0"
+outputs = ["zero"]
+note = "tests/test_rendering.py:test_english_baseline:1"
+
+[[test]]
+id = "en-baseline-1"
+input = "1"
+outputs = ["one"]
+note = "tests/test_rendering.py:test_english_baseline:2"
+
+[[test]]
+id = "en-baseline-2"
+input = "2"
+outputs = ["two"]
+note = "tests/test_rendering.py:test_english_baseline:3"
+
+[[test]]
+id = "en-baseline-10"
+input = "10"
+outputs = ["ten"]
+note = "tests/test_rendering.py:test_english_baseline:4"
+
+[[test]]
+id = "en-baseline-11"
+input = "11"
+outputs = ["eleven"]
+note = "tests/test_rendering.py:test_english_baseline:5"
+
+[[test]]
+id = "en-baseline-19"
+input = "19"
+outputs = ["nineteen"]
+note = "tests/test_rendering.py:test_english_baseline:6"
+
+[[test]]
+id = "en-baseline-20"
+input = "20"
+outputs = ["twenty"]
+note = "tests/test_rendering.py:test_english_baseline:7"
+
+[[test]]
+id = "en-baseline-21"
+input = "21"
+outputs = ["twenty-one"]
+note = "tests/test_rendering.py:test_english_baseline:8"
+
+[[test]]
+id = "en-baseline-42"
+input = "42"
+outputs = ["forty-two"]
+note = "tests/test_rendering.py:test_english_baseline:9"
+
+[[test]]
+id = "en-baseline-99"
+input = "99"
+outputs = ["ninety-nine"]
+note = "tests/test_rendering.py:test_english_baseline:10"
+
+[[test]]
+id = "en-baseline-100"
+input = "100"
+outputs = ["one hundred"]
+note = "tests/test_rendering.py:test_english_baseline:11"
+
+[[test]]
+id = "en-baseline-101"
+input = "101"
+outputs = ["one hundred one"]
+note = "tests/test_rendering.py:test_english_baseline:12"
+
+[[test]]
+id = "en-baseline-115"
+input = "115"
+outputs = ["one hundred fifteen"]
+note = "tests/test_rendering.py:test_english_baseline:13"
+
+[[test]]
+id = "en-baseline-199"
+input = "199"
+outputs = ["one hundred ninety-nine"]
+note = "tests/test_rendering.py:test_english_baseline:14"
+
+[[test]]
+id = "en-baseline-200"
+input = "200"
+outputs = ["two hundred"]
+note = "tests/test_rendering.py:test_english_baseline:15"
+
+[[test]]
+id = "en-baseline-999"
+input = "999"
+outputs = ["nine hundred ninety-nine"]
+note = "tests/test_rendering.py:test_english_baseline:16"
+
+[[test]]
+id = "en-baseline-1000"
+input = "1000"
+outputs = ["one thousand"]
+note = "tests/test_rendering.py:test_english_baseline:17"
+
+[[test]]
+id = "en-baseline-1001"
+input = "1001"
+outputs = ["one thousand one"]
+note = "tests/test_rendering.py:test_english_baseline:18"
+
+[[test]]
+id = "en-baseline-2024"
+input = "2024"
+outputs = ["two thousand twenty-four"]
+note = "tests/test_rendering.py:test_english_baseline:19"
+
+[[test]]
+id = "en-baseline-1000000"
+input = "1000000"
+outputs = ["one million"]
+note = "tests/test_rendering.py:test_english_baseline:20"
+
+[[test]]
+id = "en-baseline-negative-42"
+input = "-42"
+outputs = ["minus forty-two"]
+note = "tests/test_rendering.py:test_english_baseline:21"

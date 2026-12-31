@@ -10,4 +10,6 @@ Numeralform exposes executable canonical forms for the 62 Spokenform base langua
 
 `en-GB` `en-IN` `en-NG` `en-US`, `es-CO` `es-CR` `es-GT` `es-MX` `es-NI` `es-VE`, `fr-BE` `fr-CH` `fr-DZ`, `pt-BR`, and `zh-CN` `zh-HK` `zh-TW`. Numeralform also retains native `pt-PT`.
 
+The scoped German cardinal agreement contract is documented in [de.md](de.md).
+
 See [the generated capability matrix](capability-matrix.md) and the per-locale documents in this directory.

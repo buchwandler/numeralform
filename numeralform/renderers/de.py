@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-from ..errors import InvalidValueError
+from ..errors import InvalidValueError, UnsupportedMorphologyError
 from ..locale import CapabilityProfile, LocaleCapabilities, NumericDomain
-from ..model import Gender, NumeralForm, NumeralRequest, NumeralResult, Syntax
+from ..model import Case, Gender, NumeralForm, NumeralRequest, NumeralResult, Syntax
 from .base import require_int, validate_request
 
 _UNITS = (
@@ -65,6 +65,22 @@ _ORDINALS = {
     18: "achtzehnte",
     19: "neunzehnte",
 }
+
+
+_ATTRIBUTIVE_ONE = {
+    (Gender.MASCULINE, Case.NOMINATIVE): "ein",
+    (Gender.FEMININE, Case.NOMINATIVE): "eine",
+    (Gender.NEUTER, Case.NOMINATIVE): "ein",
+    (Gender.MASCULINE, Case.ACCUSATIVE): "einen",
+    (Gender.FEMININE, Case.ACCUSATIVE): "eine",
+    (Gender.NEUTER, Case.ACCUSATIVE): "ein",
+    (Gender.MASCULINE, Case.DATIVE): "einem",
+    (Gender.FEMININE, Case.DATIVE): "einer",
+    (Gender.NEUTER, Case.DATIVE): "einem",
+    (Gender.MASCULINE, Case.GENITIVE): "eines",
+    (Gender.FEMININE, Case.GENITIVE): "einer",
+    (Gender.NEUTER, Case.GENITIVE): "eines",
+}
 _SCALES = [
     (1_000_000_000_000, "Billion", "Billionen"),
     (1_000_000_000, "Milliarde", "Milliarden"),
@@ -87,6 +103,22 @@ class GermanRenderer:
                 CapabilityProfile(
                     NumeralForm.CARDINAL,
                     domain=NumericDomain(maximum=_MAX_CARDINAL),
+                ),
+                CapabilityProfile(
+                    NumeralForm.CARDINAL,
+                    syntaxes=frozenset({Syntax.ATTRIBUTIVE}),
+                    genders=frozenset(
+                        {Gender.MASCULINE, Gender.FEMININE, Gender.NEUTER}
+                    ),
+                    cases=frozenset(
+                        {
+                            Case.NOMINATIVE,
+                            Case.ACCUSATIVE,
+                            Case.DATIVE,
+                            Case.GENITIVE,
+                        }
+                    ),
+                    domain=NumericDomain(minimum=1, maximum=1, allow_negative=False),
                 ),
                 CapabilityProfile(
                     NumeralForm.ORDINAL,
@@ -131,11 +163,26 @@ class GermanRenderer:
             )
         elif request.form is NumeralForm.YEAR:
             text = self._year(require_int(value))
+        elif (
+            request.form is NumeralForm.CARDINAL
+            and request.syntax is Syntax.ATTRIBUTIVE
+        ):
+            text = self._attributive_one(request)
         else:
             text = self._cardinal(require_int(value))
         return NumeralResult(
             text, request.locale, request.form, request.style, request.morphology
         )
+
+    @staticmethod
+    def _attributive_one(request: NumeralRequest) -> str:
+        gender = request.morphology.gender
+        case = request.morphology.case
+        if gender is None or case is None:
+            raise UnsupportedMorphologyError(
+                "German attributive cardinal one requires both gender and case"
+            )
+        return _ATTRIBUTIVE_ONE[(Gender.coerce(gender), Case.coerce(case))]
 
     def _cardinal(self, value: int) -> str:
         if not isinstance(value, int) or isinstance(value, bool):

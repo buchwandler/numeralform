@@ -1,0 +1,66 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "el"
+input_kind = "integer"
+form = "cardinal"
+
+[[test]]
+id = "el-count-1"
+input = "1"
+outputs = ["ένα"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:el:1"
+
+[[test]]
+id = "el-count-2"
+input = "2"
+outputs = ["δύο"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:el:2"
+
+[[test]]
+id = "el-count-3"
+input = "3"
+outputs = ["τρία"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:el:3"
+
+[[test]]
+id = "el-count-4"
+input = "4"
+outputs = ["τέσσερα"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:el:4"
+
+[[test]]
+id = "el-count-5"
+input = "5"
+outputs = ["πέντε"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:el:5"
+
+[[test]]
+id = "el-count-6"
+input = "6"
+outputs = ["έξι"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:el:6"
+
+[[test]]
+id = "el-count-7"
+input = "7"
+outputs = ["επτά"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:el:7"
+
+[[test]]
+id = "el-count-8"
+input = "8"
+outputs = ["οκτώ"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:el:8"
+
+[[test]]
+id = "el-count-9"
+input = "9"
+outputs = ["εννέα"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:el:9"
+
+[[test]]
+id = "el-count-10"
+input = "10"
+outputs = ["δέκα"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:el:10"

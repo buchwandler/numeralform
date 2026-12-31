@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "grammar.schema.json",
+  "type": "object",
+  "required": ["locale", "scope", "profile"],
+  "properties": {
+    "locale": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,8}(?:-[A-Za-z0-9]{2,8})*$"
+    },
+    "scope": { "enum": ["partial", "complete"] },
+    "profile": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["form", "syntax", "required", "exhaustive"],
+        "properties": {
+          "form": {
+            "enum": [
+              "cardinal",
+              "ordinal",
+              "ordinal_num",
+              "digits",
+              "decimal",
+              "fraction",
+              "year"
+            ]
+          },
+          "syntax": {
+            "enum": [
+              "standalone",
+              "attributive",
+              "substantive",
+              "ordinal-adjectival",
+              "counter"
+            ]
+          },
+          "gender": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "enum": ["masculine", "feminine", "neuter", "common"] }
+          },
+          "case": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" }
+          },
+          "animacy": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" }
+          },
+          "grammatical_number": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "noun_class": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "definiteness": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "state": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "required": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "gender",
+                "case",
+                "animacy",
+                "grammatical_number",
+                "noun_class",
+                "definiteness",
+                "state"
+              ]
+            }
+          },
+          "exhaustive": { "type": "boolean" },
+          "domain": {
+            "type": "object",
+            "properties": {
+              "minimum": { "type": "integer" },
+              "maximum": { "type": "integer" },
+              "allow_negative": { "type": "boolean" }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

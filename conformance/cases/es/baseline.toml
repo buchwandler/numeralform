@@ -1,0 +1,68 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "es"
+input_kind = "integer"
+form = "cardinal"
+
+[[test]]
+id = "es-baseline-42"
+input = "42"
+outputs = ["cuarenta y dos"]
+note = "tests/test_rendering.py:test_spanish_baseline_and_morphology:1"
+
+[[test]]
+id = "es-baseline-100"
+input = "100"
+outputs = ["cien"]
+note = "tests/test_rendering.py:test_spanish_baseline_and_morphology:2"
+
+[[test]]
+id = "es-baseline-101"
+input = "101"
+outputs = ["ciento uno"]
+note = "tests/test_rendering.py:test_spanish_baseline_and_morphology:3"
+
+[[test]]
+id = "es-baseline-1000"
+input = "1000"
+outputs = ["mil"]
+note = "tests/test_rendering.py:test_spanish_baseline_and_morphology:4"
+
+[[test]]
+id = "es-baseline-21"
+input = "21"
+outputs = ["veintiuno"]
+note = "tests/test_rendering.py:test_spanish_baseline_and_morphology:5"
+
+[[test]]
+id = "es-baseline-21-masculine-attributive"
+input = "21"
+syntax = "attributive"
+gender = "masculine"
+outputs = ["veintiún"]
+note = "tests/test_rendering.py:test_spanish_baseline_and_morphology:6"
+
+[[test]]
+id = "es-baseline-21-feminine-attributive"
+input = "21"
+syntax = "attributive"
+gender = "feminine"
+outputs = ["veintiuna"]
+note = "tests/test_rendering.py:test_spanish_baseline_and_morphology:7"
+
+[[test]]
+id = "es-baseline-31-masculine-attributive"
+input = "31"
+syntax = "attributive"
+gender = "masculine"
+outputs = ["treinta y un"]
+note = "tests/test_rendering.py:test_spanish_baseline_and_morphology:8"
+
+[[test]]
+id = "es-baseline-1-feminine-attributive"
+input = "1"
+syntax = "attributive"
+gender = "feminine"
+outputs = ["una"]
+note = "tests/test_rendering.py:test_spanish_baseline_and_morphology:9"

@@ -1,0 +1,12 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "sv"
+input_kind = "decimal"
+form = "decimal"
+
+[[test]]
+id = "sv-decimal-1-20"
+input = "1.20"
+outputs = ["ett komma två noll"]
+note = "tests/test_decimal_localization.py:test_canonical_decimal_fallback_uses_locale_separator:5"

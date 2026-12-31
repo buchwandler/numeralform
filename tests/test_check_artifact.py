@@ -59,6 +59,7 @@ def _create_sdist(dist: Path, version: str, *, filename: str | None = None) -> N
             (f"{root}/README.md", "readme"),
             (f"{root}/pyproject.toml", "[project]"),
             (f"{root}/numeralform/__init__.py", ""),
+            (f"{root}/conformance/manifest.toml", "schema_version = 1\n"),
         ):
             info = tarfile.TarInfo(name)
             info.size = len(content.encode())

@@ -64,6 +64,7 @@ def main() -> int:
         assert any(name.endswith("numeralform/py.typed") for name in names)
         assert not any(name.startswith("benchmarks/") for name in names)
         assert not any(name.startswith(".ledger/") for name in names)
+        assert not any(name.startswith("conformance/") for name in names)
 
         if expected_version is not None:
             actual_version = metadata["Version"]
@@ -90,6 +91,7 @@ def main() -> int:
         assert any(name.endswith("/pyproject.toml") for name in names)
         assert any("/numeralform/__init__.py" in name for name in names)
 
+        assert any("/conformance/manifest.toml" in name for name in names)
         if expected_version is not None:
             expected_root = f"numeralform-{expected_version}"
             roots = {name.split("/", 1)[0] for name in names if name}

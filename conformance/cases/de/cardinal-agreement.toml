@@ -1,0 +1,91 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+input_kind = "integer"
+locale = "de"
+form = "cardinal"
+syntax = "attributive"
+
+[[test]]
+id = "de-one-masculine-nominative"
+input = "1"
+gender = "masculine"
+case = "nominative"
+outputs = ["ein"]
+
+[[test]]
+id = "de-one-feminine-nominative"
+input = "1"
+gender = "feminine"
+case = "nominative"
+outputs = ["eine"]
+
+[[test]]
+id = "de-one-neuter-nominative"
+input = "1"
+gender = "neuter"
+case = "nominative"
+outputs = ["ein"]
+
+[[test]]
+id = "de-one-masculine-accusative"
+input = "1"
+gender = "masculine"
+case = "accusative"
+outputs = ["einen"]
+
+[[test]]
+id = "de-one-feminine-accusative"
+input = "1"
+gender = "feminine"
+case = "accusative"
+outputs = ["eine"]
+
+[[test]]
+id = "de-one-neuter-accusative"
+input = "1"
+gender = "neuter"
+case = "accusative"
+outputs = ["ein"]
+
+[[test]]
+id = "de-one-masculine-dative"
+input = "1"
+gender = "masculine"
+case = "dative"
+outputs = ["einem"]
+
+[[test]]
+id = "de-one-feminine-dative"
+input = "1"
+gender = "feminine"
+case = "dative"
+outputs = ["einer"]
+
+[[test]]
+id = "de-one-neuter-dative"
+input = "1"
+gender = "neuter"
+case = "dative"
+outputs = ["einem"]
+
+[[test]]
+id = "de-one-masculine-genitive"
+input = "1"
+gender = "masculine"
+case = "genitive"
+outputs = ["eines"]
+
+[[test]]
+id = "de-one-feminine-genitive"
+input = "1"
+gender = "feminine"
+case = "genitive"
+outputs = ["einer"]
+
+[[test]]
+id = "de-one-neuter-genitive"
+input = "1"
+gender = "neuter"
+case = "genitive"
+outputs = ["eines"]

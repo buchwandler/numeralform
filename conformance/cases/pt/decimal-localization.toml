@@ -1,0 +1,26 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+input_kind = "decimal"
+form = "decimal"
+
+[[test]]
+id = "pt-decimal-1-20"
+input = "1.20"
+locale = "pt"
+outputs = ["um vírgula dois zero"]
+note = "tests/test_decimal_localization.py:test_canonical_decimal_fallback_uses_locale_separator:4"
+
+[[test]]
+id = "pt-br-decimal-1-20"
+input = "1.20"
+locale = "pt-BR"
+outputs = ["um vírgula dois zero"]
+note = "tests/test_decimal_localization.py:test_regional_decimal_fallback_uses_base_locale:3"
+
+[[test]]
+id = "pt-decimal-negative-1-20"
+input = "-1.20"
+locale = "pt"
+outputs = ["menos um vírgula dois zero"]
+note = "tests/test_decimal_localization.py:test_decimal_sign_is_independent_of_integer_magnitude:3"

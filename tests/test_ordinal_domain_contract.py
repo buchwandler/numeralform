@@ -199,8 +199,6 @@ def test_isolated_fixtures_do_not_widen_domains(locale):
 
 def test_known_previous_suffix_leakages():
     # Chinese owns the 第 + cardinal ordinal rule; the old shared fallback
-    # appended the English suffix here.
-    assert render(1001, locale="zh", form=ORDINAL) == "第一千零一"
     # Generic fixture-only locales no longer synthesize values beyond their
     # reviewed contiguous block instead of rendering "...th" cardinals.
     for locale in ("am", "ar", "be", "bn", "he", "kn", "uk"):

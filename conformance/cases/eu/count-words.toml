@@ -1,0 +1,66 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "eu"
+input_kind = "integer"
+form = "cardinal"
+
+[[test]]
+id = "eu-count-1"
+input = "1"
+outputs = ["bat"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:eu:1"
+
+[[test]]
+id = "eu-count-2"
+input = "2"
+outputs = ["bi"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:eu:2"
+
+[[test]]
+id = "eu-count-3"
+input = "3"
+outputs = ["hiru"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:eu:3"
+
+[[test]]
+id = "eu-count-4"
+input = "4"
+outputs = ["lau"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:eu:4"
+
+[[test]]
+id = "eu-count-5"
+input = "5"
+outputs = ["bost"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:eu:5"
+
+[[test]]
+id = "eu-count-6"
+input = "6"
+outputs = ["sei"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:eu:6"
+
+[[test]]
+id = "eu-count-7"
+input = "7"
+outputs = ["zazpi"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:eu:7"
+
+[[test]]
+id = "eu-count-8"
+input = "8"
+outputs = ["zortzi"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:eu:8"
+
+[[test]]
+id = "eu-count-9"
+input = "9"
+outputs = ["bederatzi"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:eu:9"
+
+[[test]]
+id = "eu-count-10"
+input = "10"
+outputs = ["hamar"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:eu:10"

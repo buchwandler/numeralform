@@ -1,0 +1,12 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "ja"
+input_kind = "decimal"
+form = "decimal"
+
+[[test]]
+id = "ja-decimal-1-20"
+input = "1.20"
+outputs = ["一点二零"]
+note = "tests/test_decimal_localization.py:test_script_decimal_policy_avoids_inserted_spaces:1"

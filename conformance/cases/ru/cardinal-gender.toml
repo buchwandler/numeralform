@@ -1,0 +1,53 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "ru"
+input_kind = "integer"
+form = "cardinal"
+
+[[test]]
+id = "ru-cardinal-one-default"
+input = "1"
+outputs = ["один"]
+note = "tests/test_rendering.py:test_russian_gender:1"
+
+[[test]]
+id = "ru-cardinal-one-feminine"
+input = "1"
+gender = "feminine"
+outputs = ["одна"]
+note = "tests/test_rendering.py:test_russian_gender:2"
+
+[[test]]
+id = "ru-cardinal-one-neuter"
+input = "1"
+gender = "neuter"
+outputs = ["одно"]
+note = "tests/test_rendering.py:test_russian_gender:3"
+
+[[test]]
+id = "ru-cardinal-two-feminine"
+input = "2"
+gender = "feminine"
+outputs = ["две"]
+note = "tests/test_rendering.py:test_russian_gender:4"
+
+[[test]]
+id = "ru-cardinal-21-feminine"
+input = "21"
+gender = "feminine"
+outputs = ["двадцать одна"]
+note = "tests/test_rendering.py:test_russian_gender:5"
+
+[[test]]
+id = "ru-cardinal-22-feminine"
+input = "22"
+gender = "feminine"
+outputs = ["двадцать две"]
+note = "tests/test_rendering.py:test_russian_gender:6"
+
+[[test]]
+id = "ru-cardinal-1000-default"
+input = "1000"
+outputs = ["одна тысяча"]
+note = "tests/test_rendering.py:test_russian_gender:7"

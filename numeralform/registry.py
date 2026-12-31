@@ -349,30 +349,47 @@ def supports(
         from .model import DecimalNumber, DigitSequence, FractionNumber
         from .renderers.base import validate_request
 
+        normalized_syntax = Syntax.coerce(syntax)
+        matching_profiles = [
+            candidate
+            for candidate in capabilities.profiles
+            if candidate.form is normalized_form
+            and normalized_syntax in candidate.syntaxes
+            and (style or "default") in candidate.styles
+        ]
+        profile = matching_profiles[0] if len(matching_profiles) == 1 else None
+        default_sample = {
+            NumeralForm.DECIMAL: DecimalNumber("0", "0"),
+            NumeralForm.FRACTION: FractionNumber(0, 1),
+            NumeralForm.DIGITS: DigitSequence("0"),
+        }.get(normalized_form)
+        if (
+            default_sample is None
+            and profile is not None
+            and profile.domain.minimum is not None
+        ):
+            default_sample = profile.domain.minimum
         sample: NumericValue = (
             coerce_value(value)
             if value is not None
-            else cast(
-                NumericValue,
-                {
-                    NumeralForm.DECIMAL: DecimalNumber("0", "0"),
-                    NumeralForm.FRACTION: FractionNumber(0, 1),
-                    NumeralForm.DIGITS: DigitSequence("0"),
-                }.get(normalized_form, 0),
-            )
+            else cast(NumericValue, default_sample if default_sample is not None else 0)
         )
         request = NumeralRequest(
             sample,
             locale_tag,
             normalized_form,
-            Syntax.coerce(syntax),
+            normalized_syntax,
             Morphology(**morphology)
             if isinstance(morphology, dict)
             else morphology or Morphology(),
             style,
         )
         validate_request(request, capabilities)
-        if value is not None:
+        if (
+            value is not None
+            or request.syntax is not Syntax.STANDALONE
+            or request.morphology != Morphology()
+        ):
             renderer.render(request)
         return True
     except (
