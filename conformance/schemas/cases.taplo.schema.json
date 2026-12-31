@@ -81,7 +81,16 @@
               "type": "object",
               "required": ["kind"],
               "properties": {
-                "kind": { "enum": ["prefix", "suffix", "contains", "not_contains", "not_equals", "nfc"] },
+                "kind": {
+                  "enum": [
+                    "prefix",
+                    "suffix",
+                    "contains",
+                    "not_contains",
+                    "not_equals",
+                    "nfc"
+                  ]
+                },
                 "value": { "type": "string", "minLength": 1 }
               },
               "additionalProperties": false

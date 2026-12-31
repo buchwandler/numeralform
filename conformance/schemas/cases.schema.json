@@ -99,26 +99,43 @@
         }
       ],
       "unevaluatedProperties": false
-    }
-,
+    },
     "output_predicate": {
       "type": "object",
       "required": ["kind"],
       "properties": {
         "kind": {
-          "enum": ["prefix", "suffix", "contains", "not_contains", "not_equals", "nfc"]
+          "enum": [
+            "prefix",
+            "suffix",
+            "contains",
+            "not_contains",
+            "not_equals",
+            "nfc"
+          ]
         },
         "value": { "type": "string", "minLength": 1 }
       },
       "allOf": [
         {
-          "if": { "properties": { "kind": { "const": "nfc" } }, "required": ["kind"] },
+          "if": {
+            "properties": { "kind": { "const": "nfc" } },
+            "required": ["kind"]
+          },
           "then": { "not": { "required": ["value"] } }
         },
         {
           "if": {
             "properties": {
-              "kind": { "enum": ["prefix", "suffix", "contains", "not_contains", "not_equals"] }
+              "kind": {
+                "enum": [
+                  "prefix",
+                  "suffix",
+                  "contains",
+                  "not_contains",
+                  "not_equals"
+                ]
+              }
             },
             "required": ["kind"]
           },
