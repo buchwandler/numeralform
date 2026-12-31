@@ -1,0 +1,57 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "zh"
+input_kind = "decimal"
+form = "decimal"
+
+[[test]]
+id = "zh-decimal-1-20"
+input = "1.20"
+outputs = ["一點二零"]
+note = "tests/test_decimal_localization.py:test_script_decimal_policy_avoids_inserted_spaces:2"
+
+[[test]]
+id = "zh-cn-cardinal-10005"
+input = "10005"
+input_kind = "integer"
+form = "cardinal"
+locale = "zh-CN"
+outputs = ["一万零五"]
+note = "tests/test_decimal_localization.py:test_chinese_regional_policy_controls_script_and_years:1"
+
+[[test]]
+id = "zh-hk-cardinal-10005"
+input = "10005"
+input_kind = "integer"
+form = "cardinal"
+locale = "zh-HK"
+outputs = ["一萬零五"]
+note = "tests/test_decimal_localization.py:test_chinese_regional_policy_controls_script_and_years:2"
+
+[[test]]
+id = "zh-cn-year-415"
+input = "415"
+input_kind = "integer"
+form = "year"
+locale = "zh-CN"
+outputs = ["四一五"]
+note = "tests/test_decimal_localization.py:test_chinese_regional_policy_controls_script_and_years:3"
+
+[[test]]
+id = "zh-hk-year-415"
+input = "415"
+input_kind = "integer"
+form = "year"
+locale = "zh-HK"
+outputs = ["四一五年"]
+note = "tests/test_decimal_localization.py:test_chinese_regional_policy_controls_script_and_years:4"
+
+[[test]]
+id = "zh-tw-year-415"
+input = "415"
+input_kind = "integer"
+form = "year"
+locale = "zh-TW"
+outputs = ["四一五年"]
+note = "tests/test_decimal_localization.py:test_chinese_regional_policy_controls_script_and_years:5"

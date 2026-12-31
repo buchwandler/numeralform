@@ -1,0 +1,29 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "ru"
+
+[[test]]
+id = "ru-decimal-negative-1-20"
+input = "-1.20"
+input_kind = "decimal"
+form = "decimal"
+outputs = ["минус одна целая двадцать сотых"]
+note = "tests/test_rendering.py:test_digits_and_precision:4"
+
+[[test]]
+id = "ru-cardinal-genitive-2"
+input = "2"
+input_kind = "integer"
+form = "cardinal"
+case = "genitive"
+outputs = ["двух"]
+note = "tests/test_rendering.py:test_unsupported_morphology_is_strict:2"
+
+[[test]]
+id = "ru-ordinal-29"
+input = "29"
+input_kind = "integer"
+form = "ordinal"
+outputs = ["двадцать девятый"]
+note = "tests/test_rendering.py:test_reviewed_ordinal_boundaries:2"

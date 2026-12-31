@@ -1,0 +1,66 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "ku"
+input_kind = "integer"
+form = "cardinal"
+
+[[test]]
+id = "ku-count-1"
+input = "1"
+outputs = ["yek"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ku:1"
+
+[[test]]
+id = "ku-count-2"
+input = "2"
+outputs = ["du"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ku:2"
+
+[[test]]
+id = "ku-count-3"
+input = "3"
+outputs = ["sê"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ku:3"
+
+[[test]]
+id = "ku-count-4"
+input = "4"
+outputs = ["çar"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ku:4"
+
+[[test]]
+id = "ku-count-5"
+input = "5"
+outputs = ["pênc"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ku:5"
+
+[[test]]
+id = "ku-count-6"
+input = "6"
+outputs = ["şeş"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ku:6"
+
+[[test]]
+id = "ku-count-7"
+input = "7"
+outputs = ["heft"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ku:7"
+
+[[test]]
+id = "ku-count-8"
+input = "8"
+outputs = ["heşt"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ku:8"
+
+[[test]]
+id = "ku-count-9"
+input = "9"
+outputs = ["neh"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ku:9"
+
+[[test]]
+id = "ku-count-10"
+input = "10"
+outputs = ["deh"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ku:10"

@@ -1,0 +1,12 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "es"
+input_kind = "integer"
+form = "ordinal"
+
+[[test]]
+id = "es-ordinal-20"
+input = "20"
+outputs = ["vigésimo"]
+note = "tests/test_rendering.py:test_reviewed_ordinal_boundaries:1"

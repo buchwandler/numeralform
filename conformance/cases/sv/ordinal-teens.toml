@@ -1,0 +1,66 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "sv"
+input_kind = "integer"
+form = "ordinal"
+
+[[test]]
+id = "sv-ordinal-10"
+input = "10"
+outputs = ["tionde"]
+note = "tests/test_rendering.py:test_swedish_ordinal_teens:1"
+
+[[test]]
+id = "sv-ordinal-11"
+input = "11"
+outputs = ["elfte"]
+note = "tests/test_rendering.py:test_swedish_ordinal_teens:2"
+
+[[test]]
+id = "sv-ordinal-12"
+input = "12"
+outputs = ["tolfte"]
+note = "tests/test_rendering.py:test_swedish_ordinal_teens:3"
+
+[[test]]
+id = "sv-ordinal-13"
+input = "13"
+outputs = ["trettonde"]
+note = "tests/test_rendering.py:test_swedish_ordinal_teens:4"
+
+[[test]]
+id = "sv-ordinal-14"
+input = "14"
+outputs = ["fjortonde"]
+note = "tests/test_rendering.py:test_swedish_ordinal_teens:5"
+
+[[test]]
+id = "sv-ordinal-15"
+input = "15"
+outputs = ["femtonde"]
+note = "tests/test_rendering.py:test_swedish_ordinal_teens:6"
+
+[[test]]
+id = "sv-ordinal-16"
+input = "16"
+outputs = ["sextonde"]
+note = "tests/test_rendering.py:test_swedish_ordinal_teens:7"
+
+[[test]]
+id = "sv-ordinal-17"
+input = "17"
+outputs = ["sjuttonde"]
+note = "tests/test_rendering.py:test_swedish_ordinal_teens:8"
+
+[[test]]
+id = "sv-ordinal-18"
+input = "18"
+outputs = ["artonde"]
+note = "tests/test_rendering.py:test_swedish_ordinal_teens:9"
+
+[[test]]
+id = "sv-ordinal-19"
+input = "19"
+outputs = ["nittonde"]
+note = "tests/test_rendering.py:test_swedish_ordinal_teens:10"

@@ -1,0 +1,66 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "ne"
+input_kind = "integer"
+form = "cardinal"
+
+[[test]]
+id = "ne-count-1"
+input = "1"
+outputs = ["एक"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ne:1"
+
+[[test]]
+id = "ne-count-2"
+input = "2"
+outputs = ["दुई"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ne:2"
+
+[[test]]
+id = "ne-count-3"
+input = "3"
+outputs = ["तिन"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ne:3"
+
+[[test]]
+id = "ne-count-4"
+input = "4"
+outputs = ["चार"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ne:4"
+
+[[test]]
+id = "ne-count-5"
+input = "5"
+outputs = ["पाँच"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ne:5"
+
+[[test]]
+id = "ne-count-6"
+input = "6"
+outputs = ["छ"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ne:6"
+
+[[test]]
+id = "ne-count-7"
+input = "7"
+outputs = ["सात"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ne:7"
+
+[[test]]
+id = "ne-count-8"
+input = "8"
+outputs = ["आठ"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ne:8"
+
+[[test]]
+id = "ne-count-9"
+input = "9"
+outputs = ["नौ"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ne:9"
+
+[[test]]
+id = "ne-count-10"
+input = "10"
+outputs = ["दस"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ne:10"

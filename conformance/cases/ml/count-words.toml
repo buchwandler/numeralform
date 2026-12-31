@@ -1,0 +1,66 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "ml"
+input_kind = "integer"
+form = "cardinal"
+
+[[test]]
+id = "ml-count-1"
+input = "1"
+outputs = ["ഒന്ന്"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ml:1"
+
+[[test]]
+id = "ml-count-2"
+input = "2"
+outputs = ["രണ്ട്"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ml:2"
+
+[[test]]
+id = "ml-count-3"
+input = "3"
+outputs = ["മൂന്ന്"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ml:3"
+
+[[test]]
+id = "ml-count-4"
+input = "4"
+outputs = ["നാല്"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ml:4"
+
+[[test]]
+id = "ml-count-5"
+input = "5"
+outputs = ["അഞ്ച്"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ml:5"
+
+[[test]]
+id = "ml-count-6"
+input = "6"
+outputs = ["ആറ്"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ml:6"
+
+[[test]]
+id = "ml-count-7"
+input = "7"
+outputs = ["ഏഴ്"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ml:7"
+
+[[test]]
+id = "ml-count-8"
+input = "8"
+outputs = ["എട്ട്"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ml:8"
+
+[[test]]
+id = "ml-count-9"
+input = "9"
+outputs = ["ഒൻപത്"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ml:9"
+
+[[test]]
+id = "ml-count-10"
+input = "10"
+outputs = ["പത്ത്"]
+note = "tests/test_new_spokenform_foundation_locales.py:test_reviewed_count_words:ml:10"

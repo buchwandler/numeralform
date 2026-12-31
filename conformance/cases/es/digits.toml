@@ -1,0 +1,12 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "es"
+input_kind = "digits"
+form = "digits"
+
+[[test]]
+id = "es-digits-0042"
+input = "0042"
+outputs = ["cero cero cuatro dos"]
+note = "tests/test_rendering.py:test_digits_and_precision:2"

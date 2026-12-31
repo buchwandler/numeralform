@@ -110,9 +110,9 @@ def test_loader_defaults_to_stable_and_development_is_explicit() -> None:
     stable = load_records()
     all_cases = load_records(include_development=True)
     german = load_records(locales={"de"}, include_development=True)
-    assert len(stable) == 39
+    assert len(stable) == 257
     assert {record.status for record in stable} == {"stable"}
-    assert len(all_cases) == 51
+    assert len(all_cases) == 269
     assert len(german) == 12
     with pytest.raises(CorpusValidationError, match="no executable"):
         load_records(locales={"de"})

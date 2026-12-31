@@ -1,0 +1,20 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "en"
+
+[[test]]
+id = "en-digits-0042"
+input = "0042"
+input_kind = "digits"
+form = "digits"
+outputs = ["zero zero four two"]
+note = "tests/test_rendering.py:test_digits_and_precision:1"
+
+[[test]]
+id = "en-decimal-1-200"
+input = "1.200"
+input_kind = "decimal"
+form = "decimal"
+outputs = ["one point two zero zero"]
+note = "tests/test_rendering.py:test_digits_and_precision:3"

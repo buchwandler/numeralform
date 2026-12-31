@@ -47,8 +47,8 @@ def test_committed_corpus_validates_and_defaults_are_immutable() -> None:
     report = validate_corpus()
     assert report.errors == ()
     assert report.gaps == ()
-    assert report.by_status == {"stable": 1, "development": 1, "planned": 0}
-    assert report.case_count == 51
+    assert report.by_status == {"stable": 22, "development": 1, "planned": 0}
+    assert report.case_count == 269
     assert (
         len(
             [
@@ -68,6 +68,52 @@ def test_committed_corpus_validates_and_defaults_are_immutable() -> None:
         pass
     else:
         raise AssertionError("normalized case record must be immutable")
+
+
+def test_each_missing_german_matrix_cell_fails_validation(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    shutil.copytree(ROOT / "conformance", root / "conformance")
+    manifest_path = root / "conformance/manifest.toml"
+    manifest = manifest_path.read_text(encoding="utf-8")
+    manifest_path.write_text(
+        manifest.replace(
+            '[locales.de]\nstatus = "development"',
+            '[locales.de]\nstatus = "stable"',
+        ),
+        encoding="utf-8",
+    )
+
+    case_path = root / "conformance/cases/de/cardinal-agreement.toml"
+    original = case_path.read_text(encoding="utf-8")
+    prefix, *blocks = original.split("\n[[test]]\n")
+    assert len(blocks) == 12
+    case_ids = [
+        "de-one-masculine-nominative",
+        "de-one-feminine-nominative",
+        "de-one-neuter-nominative",
+        "de-one-masculine-accusative",
+        "de-one-feminine-accusative",
+        "de-one-neuter-accusative",
+        "de-one-masculine-dative",
+        "de-one-feminine-dative",
+        "de-one-neuter-dative",
+        "de-one-masculine-genitive",
+        "de-one-feminine-genitive",
+        "de-one-neuter-genitive",
+    ]
+
+    for case_id in case_ids:
+        remaining = [block for block in blocks if f'id = "{case_id}"' not in block]
+        assert len(remaining) == 11
+        case_path.write_text(
+            prefix + "\n[[test]]\n" + "\n[[test]]\n".join(remaining),
+            encoding="utf-8",
+        )
+        report = validate_corpus(root, {"de"})
+        assert any(
+            "missing required test IDs" in error and case_id in error
+            for error in report.errors
+        )
 
 
 def test_unknown_defaults_and_test_keys_are_rejected(tmp_path: Path) -> None:
@@ -302,4 +348,4 @@ def test_validator_cli_resolves_root_from_another_working_directory(
         check=False,
     )
     assert result.returncode == 0, result.stderr
-    assert json.loads(result.stdout)["case_count"] == 51
+    assert json.loads(result.stdout)["case_count"] == 269

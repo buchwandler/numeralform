@@ -1,0 +1,84 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "pt-BR"
+input_kind = "integer"
+form = "cardinal"
+
+[[test]]
+id = "pt-br-tens-70"
+input = "70"
+outputs = ["setenta"]
+note = "tests/test_rendering.py:test_portuguese_tens_boundaries:1:pt-BR"
+
+[[test]]
+id = "pt-pt-tens-70"
+input = "70"
+locale = "pt-PT"
+outputs = ["setenta"]
+note = "tests/test_rendering.py:test_portuguese_tens_boundaries:1:pt-PT"
+
+[[test]]
+id = "pt-br-tens-79"
+input = "79"
+outputs = ["setenta e nove"]
+note = "tests/test_rendering.py:test_portuguese_tens_boundaries:2:pt-BR"
+
+[[test]]
+id = "pt-pt-tens-79"
+input = "79"
+locale = "pt-PT"
+outputs = ["setenta e nove"]
+note = "tests/test_rendering.py:test_portuguese_tens_boundaries:2:pt-PT"
+
+[[test]]
+id = "pt-br-tens-80"
+input = "80"
+outputs = ["oitenta"]
+note = "tests/test_rendering.py:test_portuguese_tens_boundaries:3:pt-BR"
+
+[[test]]
+id = "pt-pt-tens-80"
+input = "80"
+locale = "pt-PT"
+outputs = ["oitenta"]
+note = "tests/test_rendering.py:test_portuguese_tens_boundaries:3:pt-PT"
+
+[[test]]
+id = "pt-br-tens-89"
+input = "89"
+outputs = ["oitenta e nove"]
+note = "tests/test_rendering.py:test_portuguese_tens_boundaries:4:pt-BR"
+
+[[test]]
+id = "pt-pt-tens-89"
+input = "89"
+locale = "pt-PT"
+outputs = ["oitenta e nove"]
+note = "tests/test_rendering.py:test_portuguese_tens_boundaries:4:pt-PT"
+
+[[test]]
+id = "pt-br-tens-90"
+input = "90"
+outputs = ["noventa"]
+note = "tests/test_rendering.py:test_portuguese_tens_boundaries:5:pt-BR"
+
+[[test]]
+id = "pt-pt-tens-90"
+input = "90"
+locale = "pt-PT"
+outputs = ["noventa"]
+note = "tests/test_rendering.py:test_portuguese_tens_boundaries:5:pt-PT"
+
+[[test]]
+id = "pt-br-tens-99"
+input = "99"
+outputs = ["noventa e nove"]
+note = "tests/test_rendering.py:test_portuguese_tens_boundaries:6:pt-BR"
+
+[[test]]
+id = "pt-pt-tens-99"
+input = "99"
+locale = "pt-PT"
+outputs = ["noventa e nove"]
+note = "tests/test_rendering.py:test_portuguese_tens_boundaries:6:pt-PT"

@@ -155,7 +155,7 @@ input = "105"
 locale = "en"
 style = "british-and"
 outputs = ["one hundred and five"]
-note = "tests/test_english_regional.py:test_english_regional_boundaries_and_styles:11"
+note = "migration-duplicate:en-style-british-and-105; source=tests/test_english_regional.py:test_english_regional_boundaries_and_styles:11,tests/test_rendering.py:test_forms:4"
 
 [[test]]
 id = "en-us-style-british-and-105"

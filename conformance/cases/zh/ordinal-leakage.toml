@@ -1,0 +1,12 @@
+#:schema ../../schemas/cases.taplo.schema.json
+[defaults]
+operation = "numeral"
+locale = "zh"
+input_kind = "integer"
+form = "ordinal"
+
+[[test]]
+id = "zh-ordinal-1001"
+input = "1001"
+outputs = ["第一千零一"]
+note = "tests/test_ordinal_domain_contract.py:test_known_previous_suffix_leakages:1"
