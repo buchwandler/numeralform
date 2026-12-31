@@ -28,6 +28,23 @@
             "type": "array",
             "uniqueItems": true,
             "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" }
+          },
+          "file_maturity": {
+            "type": "object",
+            "propertyNames": { "pattern": "^[^/]+\\.toml$" },
+            "additionalProperties": {
+              "enum": ["stable", "development", "planned"]
+            }
+          },
+          "required_ids_by_file": {
+            "type": "object",
+            "propertyNames": { "pattern": "^[^/]+\\.toml$" },
+            "additionalProperties": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" }
+            }
           }
         },
         "additionalProperties": false

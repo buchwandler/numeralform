@@ -197,10 +197,7 @@ def _semantic_errors(record: dict[str, Any], source: str) -> list[str]:
     kind = record.get("input_kind")
     form = record.get("form")
     raw = record.get("input")
-    if not all(
-        key in record
-        for key in ("operation", "input_kind", "locale", "input", "outputs")
-    ):
+    if not all(key in record for key in ("operation", "input_kind", "locale", "input")):
         return errors
     if operation == "numeral":
         if any(key in record for key in CURRENCY_ONLY):
@@ -387,7 +384,7 @@ def validate_corpus(
         if directory.name not in declared_locale_dirs:
             errors.append(f"unlisted locale directory: {directory.relative_to(root)}")
     global_ids: dict[str, str] = {}
-    request_seen: dict[str, tuple[tuple[str, ...], str | None, str]] = {}
+    request_seen: dict[str, tuple[str, str | None, str]] = {}
     for locale, config in sorted(locales_manifest.items()):
         if not isinstance(config, dict):
             errors.append(f"manifest locale {locale}: entry must be a table")
@@ -399,6 +396,26 @@ def validate_corpus(
         required_files = config.get("required_files", [])
         optional_files = config.get("optional_files", [])
         required_ids = config.get("required_ids", [])
+        file_maturity = config.get("file_maturity", {})
+        required_ids_by_file = config.get("required_ids_by_file", {})
+        if not isinstance(file_maturity, dict) or not all(
+            isinstance(filename, str) and isinstance(file_status, str)
+            for filename, file_status in file_maturity.items()
+        ):
+            errors.append(
+                f"manifest locale {locale}: file_maturity must map filenames to statuses"
+            )
+            file_maturity = {}
+        if not isinstance(required_ids_by_file, dict) or not all(
+            isinstance(filename, str)
+            and isinstance(ids, list)
+            and all(isinstance(case_id, str) for case_id in ids)
+            for filename, ids in required_ids_by_file.items()
+        ):
+            errors.append(
+                f"manifest locale {locale}: required_ids_by_file must map filenames to ID lists"
+            )
+            required_ids_by_file = {}
         if not all(
             isinstance(items, list) and all(isinstance(item, str) for item in items)
             for items in (required_files, optional_files, required_ids)
@@ -411,6 +428,36 @@ def validate_corpus(
         if len(listed) != len(set(listed)):
             errors.append(f"manifest locale {locale}: duplicate corpus path")
         paths: dict[str, Path] = {}
+        for relative in file_maturity:
+            if relative not in required_files:
+                errors.append(
+                    f"manifest locale {locale}: file_maturity override must name a required file: {relative}"
+                )
+        for relative in required_ids_by_file:
+            if relative not in required_files:
+                errors.append(
+                    f"manifest locale {locale}: required_ids_by_file must name a required file: {relative}"
+                )
+        for relative, file_status in file_maturity.items():
+            if file_status == "stable" and relative not in required_ids_by_file:
+                errors.append(
+                    f"manifest locale {locale}: stable file override requires file-scoped required IDs: {relative}"
+                )
+        mapped_ids = [
+            case_id
+            for ids in required_ids_by_file.values()
+            if isinstance(ids, list)
+            for case_id in ids
+            if isinstance(case_id, str)
+        ]
+        if len(mapped_ids) != len(set(mapped_ids)):
+            errors.append(
+                f"manifest locale {locale}: duplicate file-scoped required ID"
+            )
+        if set(mapped_ids) & set(required_ids):
+            errors.append(
+                f"manifest locale {locale}: file-scoped IDs must not repeat required_ids"
+            )
         for relative in listed:
             path, problem = _safe_relative_path(relative, locale, root)
             if problem:
@@ -425,11 +472,12 @@ def validate_corpus(
                 message = (
                     f"missing required file: conformance/cases/{locale}/{relative}"
                 )
-                if status == "stable":
+                if file_maturity.get(relative, status) == "stable":
                     errors.append(message)
                 else:
                     gaps.append(message)
         for relative, path in sorted(paths.items()):
+            file_status = file_maturity.get(relative, status)
             if not path.is_file():
                 continue
             source = path.relative_to(conformance).as_posix()
@@ -471,13 +519,15 @@ def validate_corpus(
                         f"{record_source} locale: requested locale family {language!r} does not match directory {locale!r}"
                     )
                 grammar = grammar_by_language.get(language)
-                if grammar and isinstance(effective.get("outputs"), list):
+                if grammar:
                     errors.extend(_profile_errors(effective, grammar, record_source))
-                if "outputs" in effective and "input" in effective:
+                if "input" in effective and (
+                    "outputs" in effective or "output_predicates" in effective
+                ):
                     normalized = {
                         key: value
                         for key, value in effective.items()
-                        if key not in {"id", "outputs", "note"}
+                        if key not in {"id", "outputs", "output_predicates", "note"}
                     }
                     signature = json.dumps(
                         normalized,
@@ -486,14 +536,23 @@ def validate_corpus(
                         separators=(",", ":"),
                         default=str,
                     )
-                    outputs = tuple(effective["outputs"])
+                    expectation = json.dumps(
+                        {
+                            "outputs": effective.get("outputs"),
+                            "output_predicates": effective.get("output_predicates", []),
+                        },
+                        ensure_ascii=False,
+                        sort_keys=True,
+                        separators=(",", ":"),
+                        default=str,
+                    )
                     duplicate = request_seen.get(signature)
                     note = effective.get("note")
                     if duplicate:
-                        old_outputs, old_note, old_source = duplicate
-                        if outputs != old_outputs:
+                        old_expectation, old_note, old_source = duplicate
+                        if expectation != old_expectation:
                             errors.append(
-                                f"duplicate effective request has conflicting outputs: {old_source} and {record_source}"
+                                f"duplicate effective request has conflicting outputs or predicates: {old_source} and {record_source}"
                             )
                         elif not (
                             isinstance(note, str)
@@ -504,8 +563,10 @@ def validate_corpus(
                                 f"duplicate effective request needs a shared migration-duplicate note: {old_source} and {record_source}"
                             )
                     else:
-                        request_seen[signature] = (outputs, note, record_source)
-                record = CaseRecord(case_id, source, index, status, _freeze(effective))
+                        request_seen[signature] = (expectation, note, record_source)
+                record = CaseRecord(
+                    case_id, source, index, file_status, _freeze(effective)
+                )
                 locale_records.setdefault(locale, []).append(record)
                 if locales is None or any(
                     selected.casefold() == language
@@ -514,6 +575,33 @@ def validate_corpus(
                     for selected in locales
                 ):
                     records.append(record)
+        for relative, expected_ids in required_ids_by_file.items():
+            if not isinstance(expected_ids, list) or not all(
+                isinstance(case_id, str) for case_id in expected_ids
+            ):
+                continue
+            source = f"cases/{locale}/{relative}"
+            present_file_ids = {
+                record.id
+                for record in locale_records.get(locale, [])
+                if record.source == source
+            }
+            missing_file_ids = sorted(set(expected_ids) - present_file_ids)
+            unregistered_ids = sorted(present_file_ids - set(expected_ids))
+            if file_maturity.get(relative, status) == "stable" and unregistered_ids:
+                errors.append(
+                    f"manifest locale {locale}: stable file {relative} has unregistered test IDs: "
+                    f"{', '.join(unregistered_ids)}"
+                )
+            if missing_file_ids:
+                message = (
+                    f"manifest locale {locale}: missing required test IDs in {relative}: "
+                    f"{', '.join(missing_file_ids)}"
+                )
+                if file_maturity.get(relative, status) == "stable":
+                    errors.append(message)
+                else:
+                    gaps.append(message)
         required_id_set = set(required_ids)
         present_ids = {record.id for record in locale_records.get(locale, [])}
         missing_ids = sorted(required_id_set - present_ids)
@@ -528,12 +616,20 @@ def validate_corpus(
         errors.append(f"unlisted corpus file: {path.relative_to(root)}")
     if sum(status_counts.values()) == 0:
         errors.append("manifest declares no locales")
-    if status_counts["stable"] and not any(
+    has_stable_declaration = status_counts["stable"] or any(
         isinstance(config, dict)
-        and config.get("status") == "stable"
-        and locale_records.get(locale)
-        for locale, config in locales_manifest.items()
-    ):
+        and isinstance(config.get("file_maturity", {}), dict)
+        and any(
+            status == "stable" for status in config.get("file_maturity", {}).values()
+        )
+        for config in locales_manifest.values()
+    )
+    has_stable_records = any(
+        record.status == "stable"
+        for locale_records_for_locale in locale_records.values()
+        for record in locale_records_for_locale
+    )
+    if has_stable_declaration and not has_stable_records:
         errors.append("stable corpus is empty")
     if locales is not None and not records:
         errors.append(f"no cases selected for locales: {', '.join(sorted(locales))}")

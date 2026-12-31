@@ -75,7 +75,11 @@
         { "$ref": "#/$defs/request" },
         {
           "type": "object",
-          "required": ["id", "input", "outputs"],
+          "required": ["id", "input"],
+          "anyOf": [
+            { "required": ["outputs"] },
+            { "required": ["output_predicates"] }
+          ],
           "properties": {
             "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
             "input": { "type": "string", "minLength": 1 },
@@ -85,11 +89,43 @@
               "uniqueItems": true,
               "items": { "type": "string", "minLength": 1 }
             },
+            "output_predicates": {
+              "type": "array",
+              "minItems": 1,
+              "items": { "$ref": "#/$defs/output_predicate" }
+            },
             "note": { "type": "string" }
           }
         }
       ],
       "unevaluatedProperties": false
+    }
+,
+    "output_predicate": {
+      "type": "object",
+      "required": ["kind"],
+      "properties": {
+        "kind": {
+          "enum": ["prefix", "suffix", "contains", "not_contains", "not_equals", "nfc"]
+        },
+        "value": { "type": "string", "minLength": 1 }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "kind": { "const": "nfc" } }, "required": ["kind"] },
+          "then": { "not": { "required": ["value"] } }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": { "enum": ["prefix", "suffix", "contains", "not_contains", "not_equals"] }
+            },
+            "required": ["kind"]
+          },
+          "then": { "required": ["value"] }
+        }
+      ],
+      "additionalProperties": false
     }
   }
 }
