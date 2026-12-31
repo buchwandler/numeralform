@@ -76,6 +76,10 @@ jobs:
         run: python -m conformance.tooling.validate
       - name: Run unit tests
         run: python -m pytest
+      - name: Run German agreement conformance matrix
+        run: >-
+          python -m pytest -q tests/test_conformance.py
+          --conformance-development --conformance-locale de
       - name: Verify runtime isolation
         run: >-
           python -c "import sys; import numeralform;

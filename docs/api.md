@@ -52,6 +52,9 @@ features; non-mapping containers and unsupported values raise
   `CapabilityProfile` records.
 - `supports(locale, form=..., syntax=..., morphology=..., style=..., value=...)`
   checks whether the complete request can execute.
+  When `value` is omitted, an unambiguous matching profile's finite lower bound is
+  used as a representative integer when available; pass a value to check an exact
+  domain point.
 - `NumericDomain` describes integer bounds and decimal/fraction support.
 - `FeatureSpec` describes an allowed feature and its values.
 - `CapabilityProfile` describes one form's syntax, morphology, styles, features,

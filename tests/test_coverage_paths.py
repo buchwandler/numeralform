@@ -62,6 +62,28 @@ def test_cli_german_ordinal_gender(capsys):
     assert capsys.readouterr().out == "zweiter\n"
 
 
+def test_cli_german_attributive_cardinal_agreement(capsys):
+    assert (
+        main(
+            [
+                "1",
+                "--locale",
+                "de",
+                "--form",
+                "cardinal",
+                "--syntax",
+                "attributive",
+                "--gender",
+                "feminine",
+                "--case",
+                "dative",
+            ]
+        )
+        == 0
+    )
+    assert capsys.readouterr().out == "einer\n"
+
+
 def test_generic_baseline_renderer_preserves_typed_values():
     renderer = GenericLocaleRenderer("xx")
     assert renderer.render(NumeralRequest(42, "xx")).text == "42"

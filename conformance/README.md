@@ -14,7 +14,7 @@ python -m pytest -q
 
 The commands below run from the repository root. The CLI derives its default corpus root from its own file, so invoking `python /absolute/path/to/conformance/tooling/validate.py` also works from another working directory. It validates every listed file and all manifest/schema completeness, even when `--locale` filters the returned case set. JSON output is available with `--json`.
 
-The default pytest integration executes stable corpus cases. Development cases require explicit opt-in:
+The default pytest integration executes stable corpus cases. The German agreement matrix remains a development obligation, so ordinary local runs require explicit opt-in; CI runs that matrix explicitly. Development cases require explicit opt-in:
 
 ```bash
 python -m pytest -q tests/test_conformance.py --conformance-development --conformance-locale de

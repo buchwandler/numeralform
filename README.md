@@ -38,6 +38,20 @@ result = realize(42, locale="en-US")
 # result.locale == "en-US", result.requested_locale == "en-US"
 ```
 
+German attributive cardinal `1` accepts explicit gender and case:
+
+```python
+from numeralform import render
+
+frau = render(
+    1, locale="de", syntax="attributive", gender="feminine", case="nominative"
+)
+mann = render(
+    1, locale="de", syntax="attributive", gender="masculine", case="nominative"
+)
+assert f"{frau} Frau und {mann} Mann" == "eine Frau und ein Mann"
+```
+
 ## Why Numeralform
 
 | Capability           | Numeralform                     | Legacy `num2words` style |
@@ -67,6 +81,7 @@ The default suite runs Numeralform unit tests and stable portable conformance ca
 python -m conformance.tooling.validate
 python -m pytest
 ```
+
 See the [portable conformance guide](conformance/README.md) for corpus validation and explicit development-case execution.
 
 Coverage, lint, formatting, and build checks are described in [the release procedure](docs/releasing.md).
