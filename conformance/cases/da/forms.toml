@@ -1,0 +1,70 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-da-cardinal-1000-dedb26bf8d"
+operation = "numeral"
+input_kind = "integer"
+locale = "da"
+form = "cardinal"
+input = "1000"
+outputs = ["ettusind"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row1"
+
+[[test]]
+id = "p2-da-cardinal-1001-3e2bc45075"
+operation = "numeral"
+input_kind = "integer"
+locale = "da"
+form = "cardinal"
+input = "1001"
+outputs = ["ettusinde og et"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row2"
+
+[[test]]
+id = "p2-da-cardinal-2034-30f5dc4a12"
+operation = "numeral"
+input_kind = "integer"
+locale = "da"
+form = "cardinal"
+input = "2034"
+outputs = ["totusinde og fireogtredive"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row3"
+
+[[test]]
+id = "p2-da-cardinal-25000-086e5d8fcb"
+operation = "numeral"
+input_kind = "integer"
+locale = "da"
+form = "cardinal"
+input = "25000"
+outputs = ["femogtyvetusind"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row4"
+
+[[test]]
+id = "p2-da-cardinal-278482-af27a85f64"
+operation = "numeral"
+input_kind = "integer"
+locale = "da"
+form = "cardinal"
+input = "278482"
+outputs = ["tohundrede og otteoghalvfjerdstusindfirehundrede og toogfirs"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row5"
+
+[[test]]
+id = "p2-da-cardinal-2000000-d3ce169119"
+operation = "numeral"
+input_kind = "integer"
+locale = "da"
+form = "cardinal"
+input = "2000000"
+outputs = ["to millioner"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row6"
+[[test]]
+id = "p2-da-ordinal-num-973-cb7c2011e8"
+operation = "numeral"
+input_kind = "integer"
+locale = "da"
+form = "ordinal_num"
+input = "973"
+outputs = ["973ende"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row6"

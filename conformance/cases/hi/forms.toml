@@ -1,0 +1,145 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-hi-cardinal-14-dea796ed86"
+operation = "numeral"
+input_kind = "integer"
+locale = "hi"
+form = "cardinal"
+input = "14"
+outputs = ["चौदह"]
+output_predicates = [{ kind = "not_equals", value = "एक चार" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row1; tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:hi:14"
+
+[[test]]
+id = "p2-hi-cardinal-19-64c37d4d9e"
+operation = "numeral"
+input_kind = "integer"
+locale = "hi"
+form = "cardinal"
+input = "19"
+outputs = ["उन्नीस"]
+output_predicates = [{ kind = "not_equals", value = "एक नौ" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row2; tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:hi:19"
+
+[[test]]
+id = "p2-hi-cardinal-42-426aa08a56"
+operation = "numeral"
+input_kind = "integer"
+locale = "hi"
+form = "cardinal"
+input = "42"
+outputs = ["बयालीस"]
+output_predicates = [{ kind = "not_equals", value = "चार दो" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row3; tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:hi:42"
+
+[[test]]
+id = "p2-hi-cardinal-99-711b0a13c0"
+operation = "numeral"
+input_kind = "integer"
+locale = "hi"
+form = "cardinal"
+input = "99"
+outputs = ["निन्यानवे"]
+output_predicates = [{ kind = "not_equals", value = "नौ नौ" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row4; tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:hi:99"
+
+[[test]]
+id = "p2-hi-cardinal-100-c5b33461e3"
+operation = "numeral"
+input_kind = "integer"
+locale = "hi"
+form = "cardinal"
+input = "100"
+outputs = ["एक सौ"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row5"
+
+[[test]]
+id = "p2-hi-cardinal-1000-55bd54725b"
+operation = "numeral"
+input_kind = "integer"
+locale = "hi"
+form = "cardinal"
+input = "1000"
+outputs = ["एक हज़ार"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row6"
+
+[[test]]
+id = "p2-hi-cardinal-1999-050bee2755"
+operation = "numeral"
+input_kind = "integer"
+locale = "hi"
+form = "cardinal"
+input = "1999"
+outputs = ["एक हज़ार नौ सौ निन्यानवे"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row7"
+
+[[test]]
+id = "p2-hi-cardinal-100000-c5d4508fe0"
+operation = "numeral"
+input_kind = "integer"
+locale = "hi"
+form = "cardinal"
+input = "100000"
+outputs = ["एक लाख"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row8"
+
+[[test]]
+id = "p2-hi-cardinal-10000000-72aaf454dd"
+operation = "numeral"
+input_kind = "integer"
+locale = "hi"
+form = "cardinal"
+input = "10000000"
+outputs = ["एक करोड़"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row9"
+
+[[test]]
+id = "p2-hi-cardinal-292284101-f54cf7a28a"
+operation = "numeral"
+input_kind = "integer"
+locale = "hi"
+form = "cardinal"
+input = "292284101"
+outputs = ["उनतीस करोड़ बाईस लाख चौरासी हज़ार एक सौ एक"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_cardinals:140:row10"
+
+[[test]]
+id = "p2-hi-year-1635-0113123c4f"
+operation = "numeral"
+input_kind = "integer"
+locale = "hi"
+form = "year"
+input = "1635"
+outputs = ["एक हज़ार छः सौ पैंतीस"]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderer_years:153:row1"
+
+
+[[test]]
+id = "p2-hi-cardinal-not-digitwise-76"
+operation = "numeral"
+input_kind = "integer"
+locale = "hi"
+form = "cardinal"
+input = "76"
+output_predicates = [{ kind = "not_equals", value = "सात छः" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:hi:76"
+
+[[test]]
+id = "p2-hi-cardinal-not-digitwise-472"
+operation = "numeral"
+input_kind = "integer"
+locale = "hi"
+form = "cardinal"
+input = "472"
+output_predicates = [{ kind = "not_equals", value = "चार सात दो" }]
+note = "tests/test_seed109_locale_regressions.py::test_sparse_renderers_never_spell_cardinals_digit_by_digit:164:hi:472"
+[[test]]
+id = "p2-hi-ordinal-num-973-8c5017d568"
+operation = "numeral"
+input_kind = "integer"
+locale = "hi"
+form = "ordinal_num"
+input = "973"
+outputs = ["९७३वाँ"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row7"

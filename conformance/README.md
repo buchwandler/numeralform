@@ -24,20 +24,20 @@ python -m pytest -q tests/test_conformance.py --conformance-development --confor
 
 ## Layout and maturity
 
-- `manifest.toml` lists every locale family, maturity, required and optional case files, and optional required test IDs.
+- `manifest.toml` lists every locale family, maturity, required and optional case files, optional required test IDs, and backward-compatible per-file maturity overrides with file-scoped required IDs.
 - `schemas/` contains the authoritative Draft 2020-12 raw case, merged effective case, manifest, and grammar schemas. `cases.taplo.schema.json` is a Draft 4 editor projection only.
 - `cases/<family>/` contains TOML files. Every case file must be listed in its locale manifest entry.
 - `grammar/<locale>.toml` contains portable grammar declarations. It is intentionally partial unless `scope = "complete"` is explicit.
 - `tooling/` contains validation, loading and the Python adapter.
 - `migrations/` records source mapping when existing Python assertions move to the corpus.
 
-`stable` means the listed corpus obligations are required and run by default. `development` means the data is validated, but absent required files or IDs are reported as gaps; execution is opt-in. `planned` declares future work and does not require execution. These statuses describe corpus maturity, not overall runtime locale maturity. No corpus-wide percentage claims linguistic completeness.
+`stable` means the listed corpus obligations are required and run by default. `development` means the data is validated, but absent required files or IDs are reported as gaps; execution is opt-in. `planned` declares future work and does not require execution. Each record inherits its locale status unless its required file has a `file_maturity` override. An override may be `stable`, `development` or `planned`. A stable override must name every case ID in `required_ids_by_file` for that file. Missing files or IDs, and unregistered IDs added to the file, are errors even when the locale is otherwise development. Existing manifests without these optional fields keep their current behavior. These statuses describe corpus maturity, not overall runtime locale maturity. No corpus-wide percentage claims linguistic completeness.
 
 Unknown locale directories, unlisted files, path traversal, absolute paths and symlink escapes are errors. Stable required files and required IDs must exist. Optional files may be absent. All present files, including development and planned files, are structurally and semantically validated.
 
 ## Case format
 
-A file contains an optional `[defaults]` table and a nonempty `[[test]]` array. The canonical record key is `test`. Each test requires `id`, `input` and `outputs`. IDs are globally unique lowercase ASCII slugs and are not generated from array position. Put `operation`, `input_kind` and `locale` explicitly on the test or in defaults. Numeral operations also require an effective `form`.
+A file contains an optional `[defaults]` table and a nonempty `[[test]]` array. The canonical record key is `test`. Each test requires `id` and `input`, plus at least one of `outputs` or `output_predicates`. IDs are globally unique lowercase ASCII slugs and are not generated from array position. Put `operation`, `input_kind` and `locale` explicitly on the test or in defaults. Numeral operations also require an effective `form`.
 
 Defaults contain request properties only. Merge them shallowly; a test overrides a default. `features` replaces the whole mapping and is not deep-merged. There are no implicit filename-based defaults and TOML `null` is not used. If a migrated API call relied on inferred form, save its effective form in the corpus and keep an API inference test in Python.
 
@@ -58,7 +58,8 @@ Defaults contain request properties only. Merge them shallowly; a test overrides
 | `features`                                                  | Optional mapping of string names to strings, booleans or arrays of strings. The adapter converts arrays to tuples.                                                                        |
 | `currency`                                                  | Uppercase three-letter code, required for currency requests. Runtime currency support is checked by executing the case.                                                                   |
 | `cents`, `separator`, `omit_zero_minor`                     | Optional supported `render_currency` options. Do not send numeral-only fields to currency.                                                                                                |
-| `outputs`                                                   | Nonempty unique array of exact accepted outputs.                                                                                                                                          |
+| `outputs`                                                   | Optional nonempty unique array of exact accepted outputs. Every output must also satisfy `output_predicates` when both are present.                                                                                                                     |
+| `output_predicates`                                         | Optional nonempty array of portable output predicates. All listed predicates must hold. Use it alone to preserve a predicate-only assertion, or together with `outputs` to retain both constraints. |
 | `note`                                                      | Optional explanation/source mapping; never passed to a renderer.                                                                                                                          |
 
 The adapter explicitly allowlists numeral and currency arguments. It does not forward metadata or silently discard unknown options.
@@ -76,7 +77,10 @@ The lexical string is decoded into an `int`, `Decimal`, `DigitSequence` or `Frac
 
 ### Exact outputs
 
-A returned value conforms only when `actual in outputs` using exact Unicode string equality. Do not trim, normalize, case-fold, collapse spaces, remove punctuation or compare fuzzily. One output expresses a deterministic regression. Multiple outputs mean any one exact value is accepted; `render` still returns one string, not a list. Do not add a linguistically plausible alternative without approving that policy.
+When `outputs` is present, a returned value must be in that array using exact Unicode string equality. Do not trim, normalize, case-fold, collapse spaces, remove punctuation or compare fuzzily. One output expresses a deterministic regression. Multiple outputs mean any one exact value is accepted; `render` still returns one string, not a list. Do not add a linguistically plausible alternative without approving that policy.
+
+
+`output_predicates` are conjunctive. `prefix`, `suffix`, `contains` and `not_contains` use exact substring comparisons; `not_equals` requires exact string inequality; `nfc` requires the output to equal its Unicode NFC normalization. Predicate values are nonempty strings. If `outputs` and predicates are both present, exact membership and every predicate must pass. This additive schema-v1 extension preserves suffix, substring, forbidden-token, inequality and normalization assertions without inventing full expected outputs.
 
 ## Grammar profiles
 
@@ -86,7 +90,7 @@ The validator is runtime-independent. Compare grammar profiles with Python `capa
 
 ## Validation and diagnostics
 
-The independent validator pipeline checks local schemas, manifest completeness, raw TOML, shallow defaults, effective requests, numeric lexemes, grammar constraints, duplicate IDs and duplicate requests. A duplicate request with conflicting outputs is an error. Identical request/output duplicates require a shared `migration-duplicate:` note, retained only when source mapping requires both records.
+The independent validator pipeline checks local schemas, manifest completeness, raw TOML, shallow defaults, effective requests, numeric lexemes, grammar constraints, duplicate IDs and duplicate requests. Duplicate requests with different exact outputs or predicates are errors. Identical expectation duplicates require a shared `migration-duplicate:` note, retained only when source mapping requires both records. File-scoped required IDs are checked in their named file and use that file's effective maturity.
 
 ```bash
 python -m conformance.tooling.validate
@@ -103,15 +107,20 @@ Taplo supports per-file `#:schema` directives and Draft 4 schemas. Case TOML fil
 ## Contributing and review checklist
 
 1. Choose a locale-family directory and add stable, descriptive case IDs.
-2. Add every file to `manifest.toml`; add named `required_ids` for specific coverage obligations. Do not infer request properties from paths.
-3. Keep input strings exact and record the full effective request. Use multiple outputs only when each is an approved exact alternative.
+2. Add every file to `manifest.toml`; add named `required_ids` or `required_ids_by_file` for specific obligations. Any stable per-file maturity override must include file-scoped IDs. Do not infer request properties from paths.
+3. Keep input strings exact and record the full effective request. Use multiple outputs only when each is an approved exact alternative; use output predicates only when they preserve the source assertion's exact comparison.
 4. Add or update a grammar profile only for its declared form/syntax scope. Do not infer runtime support or promote maturity from file presence.
 5. Run the standalone validator, then the stable pytest suite. Use explicit development/locale flags when reviewing draft behavior.
-6. For migrations, record source functions/locations and expanded assertion counts. Run old and new expectations together and compare exact outputs before removing redundant Python tests.
+6. For migrations, record source functions/locations and expanded assertion counts. Run old and new expectations together and compare exact outputs or identical predicate semantics before removing redundant Python tests.
 7. Keep API typing, metadata, exception, compatibility, runtime-isolation and invalid-input contracts as Python tests when they do not fit valid corpus cases.
 8. Review normalized request types, alternatives, expected outputs and locale/currency options. Verify no runtime dependencies or benchmark fixtures entered the wheel.
 
-Schema changes are versioned. Do not silently reinterpret v1 fields; create an additive or new schema version with migration guidance. Future non-Python adapters should consume the same exact strings and numeric semantics without Python expression data.
+
+### Python output literal audit
+
+CI runs `python -m conformance.tooling.audit_python_outputs`. This conservative AST guard flags equality assertions that compare supported renderer calls or their result text with string literals. It does not resolve aliases, parameterized expected variables, helper results or dynamic values, so it is not a complete detector. Reviewed exceptions are exact by test path, function and output string in `conformance/tooling/audit_python_outputs.py`, with a reason for each entry. The current allowlist covers only language-neutral `GenericLocaleRenderer` passthrough checks. New exceptions require review; portable linguistic outputs belong in TOML.
+
+Schema v1 accepts only additive optional fields that preserve existing manifest and case behavior. Do not silently reinterpret existing fields; any incompatible change requires a new schema version and migration guidance. Future non-Python adapters should consume the same exact strings, predicate semantics and numeric forms without Python expression data.
 
 Source mappings are in [`migrations/en-regional-v1.md`](migrations/en-regional-v1.md), [`migrations/rendering-en-baseline-v1.md`](migrations/rendering-en-baseline-v1.md), [`migrations/rendering-es-baseline-v1.md`](migrations/rendering-es-baseline-v1.md), [`migrations/rendering-pt-tens-v1.md`](migrations/rendering-pt-tens-v1.md), [`migrations/rendering-sv-ordinal-v1.md`](migrations/rendering-sv-ordinal-v1.md) and [`migrations/rendering-ru-gender-v1.md`](migrations/rendering-ru-gender-v1.md).
 

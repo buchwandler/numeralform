@@ -1,0 +1,40 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-cs-decimal-1-20-2fffb9306b"
+operation = "numeral"
+input_kind = "decimal"
+locale = "cs"
+form = "decimal"
+input = "1.20"
+outputs = ["jedna celá dvacet"]
+note = "tests/test_seed109_locale_regressions.py::test_czech_decimal_uses_cela_marker_and_keeps_sign:83:row1"
+
+[[test]]
+id = "p2-cs-decimal-negative-0-75-bb596b5c2a"
+operation = "numeral"
+input_kind = "decimal"
+locale = "cs"
+form = "decimal"
+input = "-0.75"
+outputs = ["mínus nula celá sedmdesát pět"]
+note = "tests/test_seed109_locale_regressions.py::test_czech_decimal_uses_cela_marker_and_keeps_sign:84:row1"
+[[test]]
+id = "p2-cs-cardinal-1000000-1b43e41fda"
+operation = "numeral"
+input_kind = "integer"
+locale = "cs"
+form = "cardinal"
+input = "1000000"
+outputs = ["jeden milion"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:622:row1"
+
+[[test]]
+id = "p2-cs-cardinal-31000000-5ea44e32f3"
+operation = "numeral"
+input_kind = "integer"
+locale = "cs"
+form = "cardinal"
+input = "31000000"
+outputs = ["třicet jedna milionů"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:465:row1"

@@ -1,0 +1,50 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-be-cardinal-21000-c1b7282eee"
+operation = "numeral"
+input_kind = "integer"
+locale = "be"
+form = "cardinal"
+input = "21000"
+outputs = ["дваццаць адна тысяча"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row6"
+
+[[test]]
+id = "p2-be-cardinal-21000000-5bd8d6e041"
+operation = "numeral"
+input_kind = "integer"
+locale = "be"
+form = "cardinal"
+input = "21000000"
+outputs = ["дваццаць адзін мільён"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row7"
+
+[[test]]
+id = "p2-be-decimal-1-20-160ee2191e"
+operation = "numeral"
+input_kind = "decimal"
+locale = "be"
+form = "decimal"
+input = "1.20"
+outputs = ["адзін коска дваццаць"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_decimals:293:row4"
+
+[[test]]
+id = "p2-be-decimal-0-079-625efba9df"
+operation = "numeral"
+input_kind = "decimal"
+locale = "be"
+form = "decimal"
+input = "0.079"
+outputs = ["нуль коска нуль семдзесят дзевяць"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_decimals:293:row5"
+[[test]]
+id = "p2-be-cardinal-2000000-011c47847d"
+operation = "numeral"
+input_kind = "integer"
+locale = "be"
+form = "cardinal"
+input = "2000000"
+outputs = ["два мільёны"]
+note = "tests/test_regressions.py::test_locale_owned_scale_forms:725:row1"

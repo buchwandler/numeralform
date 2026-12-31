@@ -10,3 +10,411 @@ id = "es-ordinal-20"
 input = "20"
 outputs = ["vigésimo"]
 note = "tests/test_rendering.py:test_reviewed_ordinal_boundaries:1"
+[[test]]
+id = "p2-es-co-ordinal-21-f24d1b2de0"
+operation = "numeral"
+input_kind = "integer"
+locale = "es-CO"
+form = "ordinal"
+input = "21"
+outputs = ["vigésimo primero"]
+note = "tests/test_regressions.py::test_spanish_regional_variants_compose_ordinals:84:row1"
+
+[[test]]
+id = "p2-es-co-ordinal-25-9bcc77589c"
+operation = "numeral"
+input_kind = "integer"
+locale = "es-CO"
+form = "ordinal"
+input = "25"
+outputs = ["vigésimo quinto"]
+note = "tests/test_regressions.py::test_spanish_regional_variants_compose_ordinals:83:row1"
+
+[[test]]
+id = "p2-es-cr-ordinal-21-12495a72a2"
+operation = "numeral"
+input_kind = "integer"
+locale = "es-CR"
+form = "ordinal"
+input = "21"
+outputs = ["vigésimo primero"]
+note = "tests/test_regressions.py::test_spanish_regional_variants_compose_ordinals:84:row2"
+
+[[test]]
+id = "p2-es-cr-ordinal-25-d201fa9c6e"
+operation = "numeral"
+input_kind = "integer"
+locale = "es-CR"
+form = "ordinal"
+input = "25"
+outputs = ["vigésimo quinto"]
+note = "tests/test_regressions.py::test_spanish_regional_variants_compose_ordinals:83:row2"
+
+[[test]]
+id = "p2-es-gt-ordinal-21-20cb07b646"
+operation = "numeral"
+input_kind = "integer"
+locale = "es-GT"
+form = "ordinal"
+input = "21"
+outputs = ["vigésimo primero"]
+note = "tests/test_regressions.py::test_spanish_regional_variants_compose_ordinals:84:row3"
+
+[[test]]
+id = "p2-es-gt-ordinal-25-b6e26e1067"
+operation = "numeral"
+input_kind = "integer"
+locale = "es-GT"
+form = "ordinal"
+input = "25"
+outputs = ["vigésimo quinto"]
+note = "tests/test_regressions.py::test_spanish_regional_variants_compose_ordinals:83:row3"
+
+[[test]]
+id = "p2-es-mx-ordinal-21-93534b2617"
+operation = "numeral"
+input_kind = "integer"
+locale = "es-MX"
+form = "ordinal"
+input = "21"
+outputs = ["vigésimo primero"]
+note = "tests/test_regressions.py::test_spanish_regional_variants_compose_ordinals:84:row4"
+
+[[test]]
+id = "p2-es-mx-ordinal-25-4ea7c88ec5"
+operation = "numeral"
+input_kind = "integer"
+locale = "es-MX"
+form = "ordinal"
+input = "25"
+outputs = ["vigésimo quinto"]
+note = "tests/test_regressions.py::test_spanish_regional_variants_compose_ordinals:83:row4"
+
+[[test]]
+id = "p2-es-ni-ordinal-21-88b76525fb"
+operation = "numeral"
+input_kind = "integer"
+locale = "es-NI"
+form = "ordinal"
+input = "21"
+outputs = ["vigésimo primero"]
+note = "tests/test_regressions.py::test_spanish_regional_variants_compose_ordinals:84:row5"
+
+[[test]]
+id = "p2-es-ni-ordinal-25-c01b6a58d2"
+operation = "numeral"
+input_kind = "integer"
+locale = "es-NI"
+form = "ordinal"
+input = "25"
+outputs = ["vigésimo quinto"]
+note = "tests/test_regressions.py::test_spanish_regional_variants_compose_ordinals:83:row5"
+
+[[test]]
+id = "p2-es-ordinal-100-b60cd898df"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "100"
+outputs = ["centésimo"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row8"
+
+[[test]]
+id = "p2-es-ordinal-1000-9837b29759"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "1000"
+outputs = ["milésimo"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row13"
+
+[[test]]
+id = "p2-es-ordinal-1000000-64e2f69fec"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "1000000"
+outputs = ["millonésimo"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row16"
+
+[[test]]
+id = "p2-es-ordinal-1001-04cd566c14"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "1001"
+outputs = ["milésimo primero"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row14"
+
+[[test]]
+id = "p2-es-ordinal-101-fb4d094905"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "101"
+outputs = ["centésimo primero"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row9"
+
+[[test]]
+id = "p2-es-ordinal-121-19d741a87e"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "121"
+gender = "feminine"
+syntax = "attributive"
+outputs = ["centésima vigésima primera"]
+note = "tests/test_regressions.py::test_spanish_compound_ordinal_gender_and_apocopation:100:row5"
+
+[[test]]
+id = "p2-es-ordinal-121-625a3349df"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "121"
+gender = "masculine"
+syntax = "attributive"
+outputs = ["centésimo vigésimo primer"]
+note = "tests/test_regressions.py::test_spanish_compound_ordinal_gender_and_apocopation:100:row6"
+
+[[test]]
+id = "p2-es-ordinal-121-d64477386e"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "121"
+outputs = ["centésimo vigésimo primero"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row10"
+
+[[test]]
+id = "p2-es-ordinal-13-3d6fca133d"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "13"
+outputs = ["decimotercero"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:612:row1"
+
+[[test]]
+id = "p2-es-ordinal-2-df2a23813e"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "2"
+gender = "feminine"
+syntax = "attributive"
+outputs = ["segunda"]
+note = "tests/test_regressions.py::test_seed_107_spanish_feminine_second_ordinal:626:row1"
+
+[[test]]
+id = "p2-es-ordinal-20-f80e65f3ea"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "20"
+gender = "feminine"
+syntax = "attributive"
+outputs = ["vigésima"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:608:row1"
+
+[[test]]
+id = "p2-es-ordinal-200-d9560ee572"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "200"
+outputs = ["ducentésimo"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row11"
+
+[[test]]
+id = "p2-es-ordinal-2024-465c356123"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "2024"
+gender = "feminine"
+syntax = "attributive"
+outputs = ["dosmilésima vigésima cuarta"]
+note = "tests/test_regressions.py::test_spanish_compound_ordinal_gender_and_apocopation:100:row7"
+
+[[test]]
+id = "p2-es-ordinal-2024-4bf12d4acf"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "2024"
+outputs = ["dosmilésimo vigésimo cuarto"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row15"
+
+[[test]]
+id = "p2-es-ordinal-21-12d0f2898e"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "21"
+gender = "masculine"
+syntax = "attributive"
+outputs = ["vigésimo primer"]
+note = "tests/test_regressions.py::test_spanish_compound_ordinal_gender_and_apocopation:100:row1"
+
+[[test]]
+id = "p2-es-ordinal-21-2de92b73ce"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "21"
+outputs = ["vigésimo primero"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row2"
+
+[[test]]
+id = "p2-es-ordinal-21-b8c8ec8ffa"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "21"
+gender = "feminine"
+syntax = "attributive"
+outputs = ["vigésima primera"]
+note = "tests/test_regressions.py::test_spanish_compound_ordinal_gender_and_apocopation:100:row2"
+
+[[test]]
+id = "p2-es-ordinal-23-64c9c2ba83"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "23"
+gender = "masculine"
+syntax = "attributive"
+outputs = ["vigésimo tercer"]
+note = "tests/test_regressions.py::test_spanish_compound_ordinal_gender_and_apocopation:100:row3"
+
+[[test]]
+id = "p2-es-ordinal-25-bbfa0e629f"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "25"
+outputs = ["vigésimo quinto"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row3"
+
+[[test]]
+id = "p2-es-ordinal-30-b61361583f"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "30"
+outputs = ["trigésimo"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row4"
+
+[[test]]
+id = "p2-es-ordinal-31-0da4cfb3b8"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "31"
+gender = "feminine"
+syntax = "attributive"
+outputs = ["trigésima primera"]
+note = "tests/test_regressions.py::test_spanish_compound_ordinal_gender_and_apocopation:100:row4"
+
+[[test]]
+id = "p2-es-ordinal-31-45ecc4768e"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "31"
+outputs = ["trigésimo primero"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row5"
+
+[[test]]
+id = "p2-es-ordinal-42-8ca101915d"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "42"
+outputs = ["cuadragésimo segundo"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row6"
+
+[[test]]
+id = "p2-es-ordinal-99-51054969f1"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "99"
+outputs = ["nonagésimo noveno"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row7"
+
+[[test]]
+id = "p2-es-ordinal-999-6d4cf850f5"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "999"
+outputs = ["noningentésimo nonagésimo noveno"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row12"
+
+[[test]]
+id = "p2-es-ordinal-999999999-1277323a54"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal"
+input = "999999999"
+outputs = ["novecientos noventa y nuevemillonésimo novecientos noventa y nuevemilésimo noningentésimo nonagésimo noveno"]
+note = "tests/test_regressions.py::test_spanish_ordinals_compose_above_twenty:76:row17"
+
+[[test]]
+id = "p2-es-ordinal-num-5-726c59bde4"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "ordinal_num"
+input = "5"
+gender = "feminine"
+outputs = ["5ª"]
+note = "tests/test_regressions.py::test_locale_owned_numeric_ordinals_match_capabilities:142:row1"
+
+[[test]]
+id = "p2-es-ve-ordinal-21-de4cac21e5"
+operation = "numeral"
+input_kind = "integer"
+locale = "es-VE"
+form = "ordinal"
+input = "21"
+outputs = ["vigésimo primero"]
+note = "tests/test_regressions.py::test_spanish_regional_variants_compose_ordinals:84:row6"
+
+[[test]]
+id = "p2-es-ve-ordinal-25-46dde646ae"
+operation = "numeral"
+input_kind = "integer"
+locale = "es-VE"
+form = "ordinal"
+input = "25"
+outputs = ["vigésimo quinto"]
+note = "tests/test_regressions.py::test_spanish_regional_variants_compose_ordinals:83:row6"

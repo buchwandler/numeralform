@@ -1,0 +1,31 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-it-currency-1-50-047acb185c"
+operation = "currency"
+input_kind = "decimal"
+locale = "it"
+input = "1.50"
+currency = "USD"
+outputs = ["un dollaro e cinquanta centesimi"]
+note = "tests/test_currency_api.py::test_italian_currency_lexemes_do_not_fall_back_to_english:116:row1"
+
+[[test]]
+id = "p2-it-currency-1-50-370d9c133d"
+operation = "currency"
+input_kind = "decimal"
+locale = "it"
+input = "1.50"
+currency = "CHF"
+outputs = ["un franco svizzero e cinquanta centesimi"]
+note = "tests/test_currency_api.py::test_italian_currency_lexemes_do_not_fall_back_to_english:122:row1"
+
+[[test]]
+id = "p2-it-currency-1-50-f62e558968"
+operation = "currency"
+input_kind = "decimal"
+locale = "it"
+input = "1.50"
+currency = "GBP"
+outputs = ["una sterlina e cinquanta pence"]
+note = "tests/test_currency_api.py::test_italian_currency_lexemes_do_not_fall_back_to_english:119:row1"

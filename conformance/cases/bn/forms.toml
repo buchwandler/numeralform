@@ -1,0 +1,30 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-bn-cardinal-1002-5594e4750f"
+operation = "numeral"
+input_kind = "integer"
+locale = "bn"
+form = "cardinal"
+input = "1002"
+outputs = ["এক হাজার দুই"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row55"
+[[test]]
+id = "p2-bn-cardinal-12345678-dfe310b94d"
+operation = "numeral"
+input_kind = "integer"
+locale = "bn"
+form = "cardinal"
+input = "12345678"
+outputs = ["এক কোটি তেইশ লাখ পঁয়তাল্লিশ হাজার ছয়শত আটাত্তর"]
+note = "tests/test_regressions.py::test_recursive_composition_reuses_reviewed_subnumbers:710:row2"
+
+[[test]]
+id = "p2-bn-ordinal-num-973-31fdcfd135"
+operation = "numeral"
+input_kind = "integer"
+locale = "bn"
+form = "ordinal_num"
+input = "973"
+outputs = ["৯৭৩তম"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row4"

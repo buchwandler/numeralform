@@ -1,0 +1,151 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-id-cardinal-1000-e82593daa6"
+operation = "numeral"
+input_kind = "integer"
+locale = "id"
+form = "cardinal"
+input = "1000"
+outputs = ["seribu"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_scale_contraction:68:row1"
+
+[[test]]
+id = "p2-id-cardinal-1001-b75137b871"
+operation = "numeral"
+input_kind = "integer"
+locale = "id"
+form = "cardinal"
+input = "1001"
+outputs = ["seribu satu"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_scale_contraction:68:row2"
+
+[[test]]
+id = "p2-id-cardinal-1005-f8a506a437"
+operation = "numeral"
+input_kind = "integer"
+locale = "id"
+form = "cardinal"
+input = "1005"
+outputs = ["seribu lima"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_scale_contraction:68:row3"
+
+[[test]]
+id = "p2-id-cardinal-1100-fd1438ca5d"
+operation = "numeral"
+input_kind = "integer"
+locale = "id"
+form = "cardinal"
+input = "1100"
+outputs = ["seribu seratus"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_scale_contraction:68:row4"
+
+[[test]]
+id = "p2-id-cardinal-2000-ee64d1ae1c"
+operation = "numeral"
+input_kind = "integer"
+locale = "id"
+form = "cardinal"
+input = "2000"
+outputs = ["dua ribu"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_scale_contraction:68:row5"
+
+[[test]]
+id = "p2-id-cardinal-21000-f54d5e4dba"
+operation = "numeral"
+input_kind = "integer"
+locale = "id"
+form = "cardinal"
+input = "21000"
+outputs = ["dua puluh satu ribu"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_scale_contraction:68:row6"
+
+[[test]]
+id = "p2-id-cardinal-1000000-12b01c0f61"
+operation = "numeral"
+input_kind = "integer"
+locale = "id"
+form = "cardinal"
+input = "1000000"
+outputs = ["satu juta"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_scale_contraction:68:row7"
+
+[[test]]
+id = "p2-id-cardinal-1001000-499e7f853e"
+operation = "numeral"
+input_kind = "integer"
+locale = "id"
+form = "cardinal"
+input = "1001000"
+outputs = ["satu juta satu ribu"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_scale_contraction:68:row8"
+
+[[test]]
+id = "p2-id-cardinal-1100000-93918741b1"
+operation = "numeral"
+input_kind = "integer"
+locale = "id"
+form = "cardinal"
+input = "1100000"
+outputs = ["satu juta seratus ribu"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_scale_contraction:68:row9"
+
+[[test]]
+id = "p2-id-cardinal-123456789-60253f1bdc"
+operation = "numeral"
+input_kind = "integer"
+locale = "id"
+form = "cardinal"
+input = "123456789"
+outputs = ["seratus dua puluh tiga juta empat ratus lima puluh enam ribu tujuh ratus delapan puluh sembilan"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_scale_contraction:68:row10"
+
+[[test]]
+id = "p2-id-cardinal-549001460-6f87e6abdf"
+operation = "numeral"
+input_kind = "integer"
+locale = "id"
+form = "cardinal"
+input = "549001460"
+outputs = ["lima ratus empat puluh sembilan juta satu ribu empat ratus enam puluh"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_scale_contraction:68:row11"
+
+[[test]]
+id = "p2-id-cardinal-693101356-0b8964c81d"
+operation = "numeral"
+input_kind = "integer"
+locale = "id"
+form = "cardinal"
+input = "693101356"
+outputs = ["enam ratus sembilan puluh tiga juta seratus satu ribu tiga ratus lima puluh enam"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_scale_contraction:68:row12"
+
+[[test]]
+id = "p2-id-cardinal-negative-1000-b598d90158"
+operation = "numeral"
+input_kind = "integer"
+locale = "id"
+form = "cardinal"
+input = "-1000"
+outputs = ["min seribu"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_negative_prefix_is_min:72:row1"
+
+[[test]]
+id = "p2-id-decimal-negative-2-5-a20dec69c5"
+operation = "numeral"
+input_kind = "decimal"
+locale = "id"
+form = "decimal"
+input = "-2.5"
+outputs = ["min dua koma lima"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_negative_prefix_is_min:73:row1"
+
+[[test]]
+id = "p2-id-year-1899-ce43f6eede"
+operation = "numeral"
+input_kind = "integer"
+locale = "id"
+form = "year"
+input = "1899"
+outputs = ["seribu delapan ratus sembilan puluh sembilan"]
+note = "tests/test_seed109_locale_regressions.py::test_indonesian_year_reads_thousands_with_contraction:77:row1"

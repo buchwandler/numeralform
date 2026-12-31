@@ -1,0 +1,41 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-lv-cardinal-21000-9d4ee05850"
+operation = "numeral"
+input_kind = "integer"
+locale = "lv"
+form = "cardinal"
+input = "21000"
+outputs = ["divdesmit viens tūkstotis"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row18"
+
+[[test]]
+id = "p2-lv-cardinal-101-073ced3d7e"
+operation = "numeral"
+input_kind = "integer"
+locale = "lv"
+form = "cardinal"
+input = "101"
+outputs = ["simtu viens"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row19"
+
+[[test]]
+id = "p2-lv-cardinal-110-0c48f9410a"
+operation = "numeral"
+input_kind = "integer"
+locale = "lv"
+form = "cardinal"
+input = "110"
+outputs = ["simts desmit"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row20"
+
+[[test]]
+id = "p2-lv-decimal-99-99-4e53a29596"
+operation = "numeral"
+input_kind = "decimal"
+locale = "lv"
+form = "decimal"
+input = "99.99"
+outputs = ["deviņdesmit deviņi komats deviņdesmit deviņi"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_decimals:293:row8"

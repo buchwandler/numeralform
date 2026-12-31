@@ -27,3 +27,12 @@ input_kind = "integer"
 form = "ordinal"
 outputs = ["двадцать девятый"]
 note = "tests/test_rendering.py:test_reviewed_ordinal_boundaries:2"
+[[test]]
+id = "p2-ru-decimal-32-11-aced4246bb"
+operation = "numeral"
+input_kind = "decimal"
+locale = "ru"
+form = "decimal"
+input = "32.11"
+outputs = ["тридцать две целых одиннадцать сотых"]
+note = "tests/test_regressions.py::test_audited_scale_and_morphology_regressions:510:row1"

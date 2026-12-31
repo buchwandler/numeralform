@@ -1,0 +1,21 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-az-cardinal-254658183-0742473d48"
+operation = "numeral"
+input_kind = "integer"
+locale = "az"
+form = "cardinal"
+input = "254658183"
+outputs = ["iki yüz əlli dörd milyon altı yüz əlli səkkiz min yüz səksən üç"]
+note = "tests/test_regressions.py::test_recursive_composition_reuses_reviewed_subnumbers:710:row1"
+
+[[test]]
+id = "p2-az-ordinal-num-974-ad5e1580c0"
+operation = "numeral"
+input_kind = "integer"
+locale = "az"
+form = "ordinal_num"
+input = "974"
+outputs = ["974cı"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row3"

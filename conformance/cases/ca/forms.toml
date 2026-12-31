@@ -1,0 +1,40 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-ca-cardinal-negative-3-0705b614bb"
+operation = "numeral"
+input_kind = "integer"
+locale = "ca"
+form = "cardinal"
+input = "-3"
+outputs = ["menys tres"]
+note = "tests/test_seed109_locale_regressions.py::test_catalan_negative_prefix_is_native:28:row1"
+
+[[test]]
+id = "p2-ca-cardinal-negative-1000-f0e027a3fb"
+operation = "numeral"
+input_kind = "integer"
+locale = "ca"
+form = "cardinal"
+input = "-1000"
+outputs = ["menys mil"]
+note = "tests/test_seed109_locale_regressions.py::test_catalan_negative_prefix_is_native:29:row1"
+
+[[test]]
+id = "p2-ca-decimal-negative-1-5-5112d36a73"
+operation = "numeral"
+input_kind = "decimal"
+locale = "ca"
+form = "decimal"
+input = "-1.5"
+outputs = ["menys un punt cinc"]
+note = "tests/test_seed109_locale_regressions.py::test_catalan_negative_prefix_is_native:30:row1"
+[[test]]
+id = "p2-ca-cardinal-2000000-e6e0d697ca"
+operation = "numeral"
+input_kind = "integer"
+locale = "ca"
+form = "cardinal"
+input = "2000000"
+outputs = ["dos milions"]
+note = "tests/test_regressions.py::test_locale_owned_scale_forms:725:row2"

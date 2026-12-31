@@ -1,0 +1,50 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-ro-cardinal-1000-f2219dbc8b"
+operation = "numeral"
+input_kind = "integer"
+locale = "ro"
+form = "cardinal"
+input = "1000"
+outputs = ["o mie"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row21"
+
+[[test]]
+id = "p2-ro-cardinal-21000-d7398d27f5"
+operation = "numeral"
+input_kind = "integer"
+locale = "ro"
+form = "cardinal"
+input = "21000"
+outputs = ["douăzeci și unu de mii"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row22"
+
+[[test]]
+id = "p2-ro-cardinal-2000000-02974b5148"
+operation = "numeral"
+input_kind = "integer"
+locale = "ro"
+form = "cardinal"
+input = "2000000"
+outputs = ["două milioane"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row23"
+
+[[test]]
+id = "p2-ro-cardinal-100000-74852eaaf1"
+operation = "numeral"
+input_kind = "integer"
+locale = "ro"
+form = "cardinal"
+input = "100000"
+outputs = ["o sută de mii"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row24"
+[[test]]
+id = "p2-ro-ordinal-num-1-bb503d3bc0"
+operation = "numeral"
+input_kind = "integer"
+locale = "ro"
+form = "ordinal_num"
+input = "1"
+outputs = ["1-lea"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row12"

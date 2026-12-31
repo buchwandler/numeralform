@@ -44,6 +44,18 @@ outputs = ["veintiún"]
 note = "tests/test_rendering.py:test_spanish_baseline_and_morphology:6"
 
 [[test]]
+id = "p2-es-mx-cardinal-21-masculine-attributive"
+operation = "numeral"
+input_kind = "integer"
+locale = "es-MX"
+form = "cardinal"
+input = "21"
+syntax = "attributive"
+gender = "masculine"
+outputs = ["veintiún"]
+note = "tests/test_rendering.py::test_exports_and_request_result"
+
+[[test]]
 id = "es-baseline-21-feminine-attributive"
 input = "21"
 syntax = "attributive"
@@ -66,3 +78,86 @@ syntax = "attributive"
 gender = "feminine"
 outputs = ["una"]
 note = "tests/test_rendering.py:test_spanish_baseline_and_morphology:9"
+[[test]]
+id = "p2-es-cardinal-1-f0d2b3c389"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "cardinal"
+input = "1"
+gender = "masculine"
+syntax = "attributive"
+outputs = ["un"]
+note = "tests/test_regressions.py::test_spanish_masculine_apocopation_composes:130:row1"
+
+[[test]]
+id = "p2-es-cardinal-1001-10d0cb2912"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "cardinal"
+input = "1001"
+gender = "masculine"
+syntax = "attributive"
+outputs = ["mil un"]
+note = "tests/test_regressions.py::test_spanish_masculine_apocopation_composes:130:row8"
+
+[[test]]
+id = "p2-es-cardinal-101-64e6298c9d"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "cardinal"
+input = "101"
+gender = "masculine"
+syntax = "attributive"
+outputs = ["ciento un"]
+note = "tests/test_regressions.py::test_spanish_masculine_apocopation_composes:130:row4"
+
+[[test]]
+id = "p2-es-cardinal-1021-b9bc7d9d45"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "cardinal"
+input = "1021"
+gender = "masculine"
+syntax = "attributive"
+outputs = ["mil veintiún"]
+note = "tests/test_regressions.py::test_spanish_masculine_apocopation_composes:130:row9"
+
+[[test]]
+id = "p2-es-cardinal-121-e1ccd11a24"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "cardinal"
+input = "121"
+gender = "masculine"
+syntax = "attributive"
+outputs = ["ciento veintiún"]
+note = "tests/test_regressions.py::test_spanish_masculine_apocopation_composes:130:row5"
+
+[[test]]
+id = "p2-es-cardinal-131-1b54f0390d"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "cardinal"
+input = "131"
+gender = "masculine"
+syntax = "attributive"
+outputs = ["ciento treinta y un"]
+note = "tests/test_regressions.py::test_spanish_masculine_apocopation_composes:130:row6"
+
+[[test]]
+id = "p2-es-cardinal-221-2ee9f5aee6"
+operation = "numeral"
+input_kind = "integer"
+locale = "es"
+form = "cardinal"
+input = "221"
+gender = "masculine"
+syntax = "attributive"
+outputs = ["doscientos veintiún"]
+note = "tests/test_regressions.py::test_spanish_masculine_apocopation_composes:130:row7"

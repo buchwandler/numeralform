@@ -1,0 +1,30 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-uk-cardinal-22000-c606f85e23"
+operation = "numeral"
+input_kind = "integer"
+locale = "uk"
+form = "cardinal"
+input = "22000"
+outputs = ["двадцять дві тисячі"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row8"
+
+[[test]]
+id = "p2-uk-cardinal-101000000-69b202dff9"
+operation = "numeral"
+input_kind = "integer"
+locale = "uk"
+form = "cardinal"
+input = "101000000"
+outputs = ["сто один мільйон"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row9"
+[[test]]
+id = "p2-uk-cardinal-2000000-acf1f3041e"
+operation = "numeral"
+input_kind = "integer"
+locale = "uk"
+form = "cardinal"
+input = "2000000"
+outputs = ["два мільйони"]
+note = "tests/test_regressions.py::test_locale_owned_scale_forms:725:row6"

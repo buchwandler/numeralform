@@ -1,0 +1,50 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-tet-cardinal-5000-4f7676ab04"
+operation = "numeral"
+input_kind = "integer"
+locale = "tet"
+form = "cardinal"
+input = "5000"
+outputs = ["rihun lima"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row10"
+
+[[test]]
+id = "p2-tet-cardinal-1005-b1ffa4b124"
+operation = "numeral"
+input_kind = "integer"
+locale = "tet"
+form = "cardinal"
+input = "1005"
+outputs = ["rihun ida lima"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row11"
+
+[[test]]
+id = "p2-tet-cardinal-15001-57e3783756"
+operation = "numeral"
+input_kind = "integer"
+locale = "tet"
+form = "cardinal"
+input = "15001"
+outputs = ["rihun sanulu resin lima resin ida"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row12"
+
+[[test]]
+id = "p2-tet-cardinal-2000000-df95a56970"
+operation = "numeral"
+input_kind = "integer"
+locale = "tet"
+form = "cardinal"
+input = "2000000"
+outputs = ["miliaun rua"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row13"
+[[test]]
+id = "p2-tet-ordinal-num-973-c0ee01596d"
+operation = "numeral"
+input_kind = "integer"
+locale = "tet"
+form = "ordinal_num"
+input = "973"
+outputs = ["973º"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row14"

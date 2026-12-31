@@ -1,0 +1,31 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-he-cardinal-3000-b06ed6ee5d"
+operation = "numeral"
+input_kind = "integer"
+locale = "he"
+form = "cardinal"
+input = "3000"
+outputs = ["שלושת אלפים"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row29"
+
+[[test]]
+id = "p2-he-cardinal-2001-97cfa34b53"
+operation = "numeral"
+input_kind = "integer"
+locale = "he"
+form = "cardinal"
+input = "2001"
+outputs = ["אלפיים ואחת"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row30"
+
+[[test]]
+id = "p2-he-cardinal-3000000-8948ccc24f"
+operation = "numeral"
+input_kind = "integer"
+locale = "he"
+form = "cardinal"
+input = "3000000"
+outputs = ["שלושה מיליון"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row31"

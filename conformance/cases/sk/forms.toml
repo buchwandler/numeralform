@@ -1,0 +1,61 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-sk-cardinal-3000-488df6cae1"
+operation = "numeral"
+input_kind = "integer"
+locale = "sk"
+form = "cardinal"
+input = "3000"
+outputs = ["tritisíc"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row25"
+
+[[test]]
+id = "p2-sk-cardinal-22000-ff83651681"
+operation = "numeral"
+input_kind = "integer"
+locale = "sk"
+form = "cardinal"
+input = "22000"
+outputs = ["dvadsaťdvatisíc"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row26"
+
+[[test]]
+id = "p2-sk-cardinal-2000000-420542565f"
+operation = "numeral"
+input_kind = "integer"
+locale = "sk"
+form = "cardinal"
+input = "2000000"
+outputs = ["dva milióny"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row27"
+
+[[test]]
+id = "p2-sk-cardinal-23000000-4f594ce27e"
+operation = "numeral"
+input_kind = "integer"
+locale = "sk"
+form = "cardinal"
+input = "23000000"
+outputs = ["dvadsaťtri miliónov"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row28"
+
+[[test]]
+id = "p2-sk-decimal-1-10-52207ef455"
+operation = "numeral"
+input_kind = "decimal"
+locale = "sk"
+form = "decimal"
+input = "1.10"
+outputs = ["jeden celých desať"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_decimals:293:row6"
+
+[[test]]
+id = "p2-sk-decimal-9-99-6fc27a1a1e"
+operation = "numeral"
+input_kind = "decimal"
+locale = "sk"
+form = "decimal"
+input = "9.99"
+outputs = ["deväť celých deväťdesiatdeväť"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_decimals:293:row7"

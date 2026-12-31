@@ -1,0 +1,60 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-kn-cardinal-1000-ddac3b7f39"
+operation = "numeral"
+input_kind = "integer"
+locale = "kn"
+form = "cardinal"
+input = "1000"
+outputs = ["ಒಂದು ಸಾವಿರ"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row51"
+
+[[test]]
+id = "p2-kn-cardinal-2001-e08a401d2c"
+operation = "numeral"
+input_kind = "integer"
+locale = "kn"
+form = "cardinal"
+input = "2001"
+outputs = ["ಎರಡು ಸಾವಿರದ ಒಂದು"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row52"
+
+[[test]]
+id = "p2-kn-cardinal-1074-7fb8721e0c"
+operation = "numeral"
+input_kind = "integer"
+locale = "kn"
+form = "cardinal"
+input = "1074"
+outputs = ["ಒಂದು ಸಾವಿರದ ಎಪ್ಪತ್ತ್ ನಾಲ್ಕು"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row53"
+
+[[test]]
+id = "p2-kn-cardinal-100001-52b9849cae"
+operation = "numeral"
+input_kind = "integer"
+locale = "kn"
+form = "cardinal"
+input = "100001"
+outputs = ["ಒಂದು ಲಕ್ಷದ ಒಂದು"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_cardinals:275:row54"
+
+[[test]]
+id = "p2-kn-year-1074-d03163ac30"
+operation = "numeral"
+input_kind = "integer"
+locale = "kn"
+form = "year"
+input = "1074"
+outputs = ["ಒಂದು ಸಾವಿರದ ಎಪ್ಪತ್ತ್ ನಾಲ್ಕು"]
+note = "tests/test_seed109_locale_regressions.py::test_morphology_renderer_years_follow_cardinal_composition:301:row1"
+[[test]]
+id = "p2-kn-ordinal-num-973-5e156171e8"
+operation = "numeral"
+input_kind = "integer"
+locale = "kn"
+form = "ordinal_num"
+input = "973"
+outputs = ["೯೭೩ನೆಯ"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row9"

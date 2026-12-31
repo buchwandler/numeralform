@@ -10,3 +10,12 @@ id = "es-digits-0042"
 input = "0042"
 outputs = ["cero cero cuatro dos"]
 note = "tests/test_rendering.py:test_digits_and_precision:2"
+[[test]]
+id = "p2-es-mx-digits-118-72a9bd33e7"
+operation = "numeral"
+input_kind = "digits"
+locale = "es-MX"
+form = "digits"
+input = "118"
+outputs = ["uno uno ocho"]
+note = "tests/test_spokenform_contract.py::test_identifier_digit_contract:160:row3"

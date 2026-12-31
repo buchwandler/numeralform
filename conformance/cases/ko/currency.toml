@@ -1,0 +1,21 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-ko-currency-1-20-59e1055891"
+operation = "currency"
+input_kind = "decimal"
+locale = "ko"
+input = "1.20"
+currency = "USD"
+outputs = ["일달러 이십센트"]
+note = "tests/test_regressions.py::test_currency_locale_morphology_and_joining:308:row1"
+
+[[test]]
+id = "p2-ko-currency-negative-99-00-1daad30f9a"
+operation = "currency"
+input_kind = "decimal"
+locale = "ko"
+input = "-99.00"
+currency = "JPY"
+outputs = ["마이너스 구십구엔"]
+note = "tests/test_regressions.py::test_audited_currency_sign_gender_regional_and_attachment_fixes:566:row1"

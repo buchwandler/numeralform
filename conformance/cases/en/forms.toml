@@ -33,3 +33,102 @@ form = "cardinal"
 style = "british-and"
 outputs = ["one hundred and five"]
 note = "migration-duplicate:en-style-british-and-105; source=tests/test_english_regional.py:test_english_regional_boundaries_and_styles:11,tests/test_rendering.py:test_forms:4"
+[[test]]
+id = "p2-en-fraction-1-2-902562e87b"
+operation = "numeral"
+input_kind = "fraction"
+locale = "en"
+form = "fraction"
+input = "1/2"
+outputs = ["one half"]
+note = "tests/test_rendering.py::test_primitive_convenience_inputs:46:row1"
+
+[[test]]
+id = "p2-en-gb-ordinal-113-d3ed3def47"
+operation = "numeral"
+input_kind = "integer"
+locale = "en-GB"
+form = "ordinal"
+input = "113"
+outputs = ["one hundred and thirteenth"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:593:row1"
+
+[[test]]
+id = "p2-en-gb-ordinal-3048-2ea82a99da"
+operation = "numeral"
+input_kind = "integer"
+locale = "en-GB"
+form = "ordinal"
+input = "3048"
+outputs = ["three thousand and forty-eighth"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:594:row1"
+
+[[test]]
+id = "p2-en-gb-ordinal-4685-14a84d0286"
+operation = "numeral"
+input_kind = "integer"
+locale = "en-GB"
+form = "ordinal"
+input = "4685"
+outputs = ["four thousand six hundred and eighty-fifth"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:598:row1"
+
+[[test]]
+id = "p2-en-gb-year-3000-a3dcfff509"
+operation = "numeral"
+input_kind = "integer"
+locale = "en-GB"
+form = "year"
+input = "3000"
+outputs = ["three thousand"]
+note = "tests/test_regressions.py::test_01_todo_runtime_examples:519:row1"
+
+[[test]]
+id = "p2-en-in-cardinal-100000-e8e7ea6494"
+operation = "numeral"
+input_kind = "integer"
+locale = "en-IN"
+form = "cardinal"
+input = "100000"
+outputs = ["one lakh"]
+note = "tests/test_compatibility.py::test_indian_english_uses_lakh_and_crore:124:row1"
+
+[[test]]
+id = "p2-en-in-cardinal-10000000-0d0601f761"
+operation = "numeral"
+input_kind = "integer"
+locale = "en-IN"
+form = "cardinal"
+input = "10000000"
+outputs = ["one crore"]
+note = "tests/test_compatibility.py::test_indian_english_uses_lakh_and_crore:125:row1"
+
+[[test]]
+id = "p2-en-in-cardinal-1000001-c03bd25514"
+operation = "numeral"
+input_kind = "integer"
+locale = "en-IN"
+form = "cardinal"
+input = "1000001"
+outputs = ["ten lakh and one"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:601:row1"
+
+[[test]]
+id = "p2-en-ng-year-5000-9004d43145"
+operation = "numeral"
+input_kind = "integer"
+locale = "en-NG"
+form = "year"
+input = "5000"
+outputs = ["five thousand"]
+note = "tests/test_regressions.py::test_01_todo_runtime_examples:520:row1"
+
+[[test]]
+id = "p2-en-ordinal-num-5-41642eca6c"
+operation = "numeral"
+input_kind = "integer"
+locale = "en"
+form = "ordinal_num"
+input = "5"
+outputs = ["5th"]
+note = "tests/test_regressions.py::test_locale_owned_numeric_ordinals_match_capabilities:139:row1"

@@ -1,0 +1,201 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-fr-be-cardinal-70-6df129070f"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr-BE"
+form = "cardinal"
+input = "70"
+outputs = ["septante"]
+note = "tests/test_compatibility.py::test_belgian_and_swiss_french_have_regional_tens:130:row1"
+
+[[test]]
+id = "p2-fr-be-cardinal-90-13b082229a"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr-BE"
+form = "cardinal"
+input = "90"
+outputs = ["nonante"]
+note = "tests/test_compatibility.py::test_belgian_and_swiss_french_have_regional_tens:131:row1"
+
+[[test]]
+id = "p2-fr-be-ordinal-31-71ae5125b3"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr-BE"
+form = "ordinal"
+input = "31"
+outputs = ["trente et unième"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:475:row1"
+
+[[test]]
+id = "p2-fr-be-ordinal-871-69868c4638"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr-BE"
+form = "ordinal"
+input = "871"
+outputs = ["huit cent septante et unième"]
+note = "tests/test_regressions.py::test_audited_scale_and_morphology_regressions:514:row1"
+
+[[test]]
+id = "p2-fr-cardinal-480000000-3f4d0b59c1"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr"
+form = "cardinal"
+input = "480000000"
+outputs = ["quatre cent quatre-vingts millions"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:615:row1"
+
+[[test]]
+id = "p2-fr-ch-cardinal-70-5ef18ffaf1"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr-CH"
+form = "cardinal"
+input = "70"
+outputs = ["septante"]
+note = "tests/test_compatibility.py::test_belgian_and_swiss_french_have_regional_tens:132:row1"
+
+[[test]]
+id = "p2-fr-ch-cardinal-80-1759255894"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr-CH"
+form = "cardinal"
+input = "80"
+outputs = ["huitante"]
+note = "tests/test_compatibility.py::test_belgian_and_swiss_french_have_regional_tens:133:row1"
+
+[[test]]
+id = "p2-fr-ch-cardinal-90-36d76cbe2f"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr-CH"
+form = "cardinal"
+input = "90"
+outputs = ["nonante"]
+note = "tests/test_compatibility.py::test_belgian_and_swiss_french_have_regional_tens:134:row1"
+
+[[test]]
+id = "p2-fr-digits-118-acbb92cf4a"
+operation = "numeral"
+input_kind = "digits"
+locale = "fr"
+form = "digits"
+input = "118"
+outputs = ["un un huit"]
+note = "tests/test_spokenform_contract.py::test_identifier_digit_contract:160:row4"
+
+[[test]]
+id = "p2-fr-ordinal-101-b61affdba2"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr"
+form = "ordinal"
+input = "101"
+outputs = ["cent unième"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:614:row1"
+
+[[test]]
+id = "p2-fr-ordinal-2209-f3fa1b542a"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr"
+form = "ordinal"
+input = "2209"
+outputs = ["deux mille deux cent neuvième"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:476:row1"
+
+[[test]]
+id = "p2-fr-ordinal-3-ff88818e0a"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr"
+form = "ordinal"
+input = "3"
+outputs = ["troisième"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:473:row1"
+
+[[test]]
+id = "p2-fr-ordinal-54-4b2b968d0b"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr"
+form = "ordinal"
+input = "54"
+outputs = ["cinquante-quatrième"]
+note = "tests/test_regressions.py::test_canonical_ordinal_stems_and_compounds:364:row1"
+
+[[test]]
+id = "p2-fr-ordinal-76-864f7a4c3b"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr"
+form = "ordinal"
+input = "76"
+outputs = ["soixante-seizième"]
+note = "tests/test_regressions.py::test_audited_scale_and_morphology_regressions:513:row1"
+
+[[test]]
+id = "p2-fr-ordinal-77-7b2798f9dd"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr"
+form = "ordinal"
+input = "77"
+outputs = ["soixante-dix-septième"]
+note = "tests/test_regressions.py::test_01_todo_runtime_examples:529:row1"
+
+[[test]]
+id = "p2-fr-ordinal-84-0919c66f12"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr"
+form = "ordinal"
+input = "84"
+outputs = ["quatre-vingt-quatrième"]
+note = "tests/test_regressions.py::test_audited_locale_grammar_fixes:613:row1"
+
+[[test]]
+id = "p2-fr-ordinal-9-1b9ce05982"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr"
+form = "ordinal"
+input = "9"
+outputs = ["neuvième"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:474:row1"
+
+[[test]]
+id = "p2-fr-ordinal-99-103e9958c3"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr"
+form = "ordinal"
+input = "99"
+outputs = ["quatre-vingt-dix-neuvième"]
+note = "tests/test_regressions.py::test_01_todo_runtime_examples:530:row1"
+
+[[test]]
+id = "p2-fr-ordinal-num-1-a1bebea0f2"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr"
+form = "ordinal_num"
+input = "1"
+outputs = ["1er"]
+note = "tests/test_regressions.py::test_locale_owned_numeric_ordinals_match_capabilities:140:row1"
+
+[[test]]
+id = "p2-fr-ordinal-num-5-0ff40ebf35"
+operation = "numeral"
+input_kind = "integer"
+locale = "fr"
+form = "ordinal_num"
+input = "5"
+outputs = ["5me"]
+note = "tests/test_regressions.py::test_locale_owned_numeric_ordinals_match_capabilities:141:row1"

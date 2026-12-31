@@ -1,0 +1,91 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-de-currency-1-01-0a0b7037d7"
+operation = "currency"
+input_kind = "decimal"
+locale = "de"
+input = "1.01"
+currency = "EUR"
+outputs = ["ein Euro und ein Cent"]
+note = "tests/test_regressions.py::test_german_currency_uses_attributive_terminal_ein:346:row1"
+
+[[test]]
+id = "p2-de-currency-101-11-4d479f7ac9"
+operation = "currency"
+input_kind = "decimal"
+locale = "de"
+input = "101.11"
+currency = "EUR"
+outputs = ["einhundertein Euro und elf Cent"]
+note = "tests/test_regressions.py::test_german_currency_uses_attributive_terminal_ein:354:row1"
+
+[[test]]
+id = "p2-de-currency-1341-01-3b5d471260"
+operation = "currency"
+input_kind = "decimal"
+locale = "de"
+input = "1341.01"
+currency = "EUR"
+outputs = ["eintausenddreihunderteinundvierzig Euro und ein Cent"]
+note = "tests/test_regressions.py::test_german_currency_uses_attributive_terminal_ein:330:row1"
+
+[[test]]
+id = "p2-de-currency-21-21-f42e6d8163"
+operation = "currency"
+input_kind = "decimal"
+locale = "de"
+input = "21.21"
+currency = "EUR"
+outputs = ["einundzwanzig Euro und einundzwanzig Cent"]
+note = "tests/test_regressions.py::test_german_currency_uses_attributive_terminal_ein:350:row1"
+
+[[test]]
+id = "p2-de-currency-301-58-82ff53032b"
+operation = "currency"
+input_kind = "decimal"
+locale = "de"
+input = "301.58"
+currency = "EUR"
+outputs = ["dreihundertein Euro und achtundfünfzig Cent"]
+note = "tests/test_regressions.py::test_german_currency_uses_attributive_terminal_ein:326:row1"
+
+[[test]]
+id = "p2-de-currency-4216-01-db42da2478"
+operation = "currency"
+input_kind = "decimal"
+locale = "de"
+input = "4216.01"
+currency = "GBP"
+outputs = ["viertausendzweihundertsechzehn Pfund und ein Penny"]
+note = "tests/test_regressions.py::test_german_currency_uses_attributive_terminal_ein:338:row1"
+
+[[test]]
+id = "p2-de-currency-501-72-571b8c42a4"
+operation = "currency"
+input_kind = "decimal"
+locale = "de"
+input = "501.72"
+currency = "GBP"
+outputs = ["fünfhundertein Pfund und zweiundsiebzig Pence"]
+note = "tests/test_regressions.py::test_german_currency_uses_attributive_terminal_ein:334:row1"
+
+[[test]]
+id = "p2-de-currency-6401-30-68e8ddd862"
+operation = "currency"
+input_kind = "decimal"
+locale = "de"
+input = "6401.30"
+currency = "USD"
+outputs = ["sechstausendvierhundertein Dollar und dreißig Cent"]
+note = "tests/test_regressions.py::test_german_currency_uses_attributive_terminal_ein:342:row1"
+
+[[test]]
+id = "p2-de-currency-negative-2-01-da163a6bb2"
+operation = "currency"
+input_kind = "decimal"
+locale = "de"
+input = "-2.01"
+currency = "USD"
+outputs = ["minus zwei Dollar und ein Cent"]
+note = "tests/test_regressions.py::test_audited_currency_sign_gender_regional_and_attachment_fixes:560:row1"

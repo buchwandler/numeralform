@@ -1,0 +1,21 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-vi-cardinal-101-ee5679d0ad"
+operation = "numeral"
+input_kind = "integer"
+locale = "vi"
+form = "cardinal"
+input = "101"
+outputs = ["một trăm lẻ một"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:491:row1"
+
+[[test]]
+id = "p2-vi-cardinal-1050-474d674046"
+operation = "numeral"
+input_kind = "integer"
+locale = "vi"
+form = "cardinal"
+input = "1050"
+outputs = ["một nghìn lẻ năm mươi"]
+note = "tests/test_regressions.py::test_01_todo_renderer_regressions:492:row1"

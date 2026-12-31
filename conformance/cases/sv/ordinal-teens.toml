@@ -64,3 +64,12 @@ id = "sv-ordinal-19"
 input = "19"
 outputs = ["nittonde"]
 note = "tests/test_rendering.py:test_swedish_ordinal_teens:10"
+[[test]]
+id = "p2-sv-ordinal-42-ce2dfd1ef1"
+operation = "numeral"
+input_kind = "integer"
+locale = "sv"
+form = "ordinal"
+input = "42"
+outputs = ["fyrtioandra"]
+note = "tests/test_regressions.py::test_canonical_ordinal_stems_and_compounds:369:row1"

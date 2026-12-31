@@ -1,0 +1,20 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-am-decimal-negative-0-01-8c7a5557b8"
+operation = "numeral"
+input_kind = "decimal"
+locale = "am"
+form = "decimal"
+input = "-0.01"
+outputs = ["አሉታዊ ዜሮ ነጥብ ዜሮ አንድ"]
+note = "tests/test_seed109_locale_regressions.py::test_amharic_decimal_negative_uses_native_prefix:22:row1"
+[[test]]
+id = "p2-am-ordinal-num-973-38eeaf553c"
+operation = "numeral"
+input_kind = "integer"
+locale = "am"
+form = "ordinal_num"
+input = "973"
+outputs = ["973ኛ"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row1"

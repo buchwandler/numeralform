@@ -1,0 +1,40 @@
+#:schema ../../schemas/cases.taplo.schema.json
+
+[[test]]
+id = "p2-tg-cardinal-99876-b35e219f9d"
+operation = "numeral"
+input_kind = "integer"
+locale = "tg"
+form = "cardinal"
+input = "99876"
+outputs = ["наваду нӯҳ ҳазору ҳаштсаду ҳафтоду шаш"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row14"
+
+[[test]]
+id = "p2-tg-cardinal-8100-201352dc60"
+operation = "numeral"
+input_kind = "integer"
+locale = "tg"
+form = "cardinal"
+input = "8100"
+outputs = ["ҳашт ҳазору яксад"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row15"
+
+[[test]]
+id = "p2-tg-cardinal-451278482-52e7b9e1f3"
+operation = "numeral"
+input_kind = "integer"
+locale = "tg"
+form = "cardinal"
+input = "451278482"
+outputs = ["чорсаду панҷову як миллиону дусаду ҳафтоду ҳашт ҳазору чорсаду ҳаштоду ду"]
+note = "tests/test_seed109_locale_regressions.py::test_join_order_renderer_cardinals:348:row16"
+[[test]]
+id = "p2-tg-ordinal-num-973-8907e5848f"
+operation = "numeral"
+input_kind = "integer"
+locale = "tg"
+form = "ordinal_num"
+input = "973"
+outputs = ["973юм"]
+note = "tests/test_regressions.py::test_advertised_numeric_ordinal_strategies:750:row15"

@@ -18,3 +18,22 @@ input_kind = "decimal"
 form = "decimal"
 outputs = ["one point two zero zero"]
 note = "tests/test_rendering.py:test_digits_and_precision:3"
+[[test]]
+id = "p2-en-decimal-1-20-39e051edb1"
+operation = "numeral"
+input_kind = "decimal"
+locale = "en"
+form = "decimal"
+input = "1.20"
+outputs = ["one point two zero"]
+note = "tests/test_english_regional.py::test_english_decimal_form_is_inferred_by_the_public_api:7:row1; tests/test_rendering.py::test_primitive_convenience_inputs:45:row1"
+
+[[test]]
+id = "p2-en-us-digits-118-7d69bc29cf"
+operation = "numeral"
+input_kind = "digits"
+locale = "en-US"
+form = "digits"
+input = "118"
+outputs = ["one one eight"]
+note = "tests/test_spokenform_contract.py::test_identifier_digit_contract:160:row2"
