@@ -5,9 +5,10 @@ from __future__ import annotations
 import hashlib
 import inspect
 import json
-import tomllib
 from pathlib import Path
 from typing import Any
+
+import tomllib
 
 from .oracle.num2words import NUM2WORDS_COMMIT, oracle_module
 

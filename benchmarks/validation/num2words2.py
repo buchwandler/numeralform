@@ -3,10 +3,11 @@
 from __future__ import annotations
 
 import subprocess
-import tomllib
 from collections.abc import Callable
 from pathlib import Path
 from typing import Any
+
+import tomllib
 
 CONFIG_PATH = Path(__file__).resolve().parents[1] / "config" / "num2words2.toml"
 

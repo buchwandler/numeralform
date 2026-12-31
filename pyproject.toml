@@ -64,4 +64,5 @@ fail_under = 90
 show_missing = true
 
 [tool.ruff]
+target-version = "py310"
 exclude = ["benchmarks/data"]
